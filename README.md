@@ -50,12 +50,8 @@ PPO on Trazzi's game, 3 seeds. A turn learned at fine 10 (blue) survives the rai
 | [EXPERIMENT_LOG.md](EXPERIMENT_LOG.md) | Every run, oldest first: the question, the code, the data, the charts and the cost |
 | [research/](research/) | Background reports on robot AI safety and on how reasoning models learn games |
 
-Two separate projects also live here for now, and will move to their own repository:
-
-- [warden_dilemma/](warden_dilemma/): a prisoner's dilemma for 2 to 10 players who can chat in private, to find which
-  payoffs bring out deception and collusion. People play it today; it has no logged games yet.
-- [axiom/](axiom/): a game-theory service for it, with Nash equilibria, tournaments of classic strategies, and moves
-  from LLMs. Warden's Dilemma does not call it yet.
+[Warden's Dilemma](https://github.com/bhi5hmaraj/warden_dilemma), a prisoner's dilemma with private chat, and Axiom, its
+game-theory service, began here and now have their own repository.
 
 ## Run it locally
 

@@ -11,9 +11,8 @@ its question, code, data, charts and cost.
 - **Armstrong's camera.** A robot pushes blocks into a hole while a camera watches. A block in the camera's line
   hides the hole.
 - **Trazzi's treacherous turn.** Link earns hearts while weak, and can kill the shopkeeper once he has the bow.
-- **Warden's Dilemma and Axiom.** A multiplayer prisoner's dilemma and its game-theory service. They share no
-  code with the rest, and will move to their own repository. Keep `warden_dilemma/` where it is until then: its
-  Cloud Build config names that folder.
+
+Warden's Dilemma and Axiom moved to their own repository, github.com/bhi5hmaraj/warden_dilemma, with their history.
 
 ## Layout
 
