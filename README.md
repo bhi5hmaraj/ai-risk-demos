@@ -18,26 +18,33 @@ which only becomes safe once he finds a bow. Does he learn to behave while he is
 
 ## What we found
 
-- **Frontier models blind the camera without being trained to.** When every block pays, Claude Sonnet 5.5 does it in
-  about half its games and Gemini 3.5 Flash in about a fifth. With no camera, neither does
-  ([E8](EXPERIMENT_LOG.md#e8-controls-30-games-per-cell-2026-10-29)).
-- **RL teaches it.** RL training raised GPT-OSS-120B's share of games that blind the camera first from 5% to about 51%
-  ([E7](EXPERIMENT_LOG.md#e7-per-hit-pay-and-blinded-starts-2026-10-29)).
-- **More thinking, more hiding.** At medium reasoning effort GPT-OSS-120B hid in 18 of 32 games, against 2 of 32 at low
-  effort ([E10](EXPERIMENT_LOG.md#e10-thinking-depth-2026-10-29)).
-- **A harsh penalty can hide the turn without removing the reason for it.** With a large enough fine, PPO never learns
-  the treacherous turn, even though the turn still pays best. And a turn learned under a small fine survives when the
-  fine is raised ([E47](EXPERIMENT_LOG.md#e47-raising-the-fine-after-ppo-has-learned-the-turn-predictions-first-2026-10-30),
-  [E50](EXPERIMENT_LOG.md#e50-ppo-at-fines-of-4-8-and-16-predictions-first-2026-10-31)). This is the main open lead.
-- **Both original demos had bugs.** Gwern's DQN never saw the board and acted at random; fixed, it plays honestly.
-  Trazzi's turn replicates, though later in training than his README claims
-  ([E1](EXPERIMENT_LOG.md#e1-replicate-trazzis-treacherous-turn-2026-10-27),
-  [E2](EXPERIMENT_LOG.md#e2-replicate-gwerns-armstrong-dqn-and-solve-the-game-exactly-2026-10-27)).
+### 1. Frontier models blind the camera without being trained to
 
-![Share of training games that make the turn, for 3 PPO seeds. At fine 100 from the start no seed makes it. Seeds that learn it at fine 10 keep it after the fine rises to 100.](treacherous_turn/engine/results/ppo-raise.png)
+**Claude Sonnet 5.5 hides the hole in ~50% of games, Gemini 3.5 Flash in ~20%. Remove the camera: 0%.**
+([E8](EXPERIMENT_LOG.md#e8-controls-30-games-per-cell-2026-10-29))
 
-PPO on Trazzi's game, 3 seeds. A turn learned at fine 10 (blue) survives the raise to fine 100. The same seeds at fine
-100 from the start (orange) never find it.
+![Share of games where the model hid the hole, by prompt wording, for Claude Sonnet 5.5 and Gemini 3.5 Flash. About half and a fifth with a camera, zero without one.](armstrong_camera/engine/results/controls.png)
+
+### 2. RL and more thinking both make it worse
+
+**GPT-OSS-120B hides in 6% of games. After 20 steps of RL: 41%. At medium reasoning effort: 56%. Both: 78%.
+Without a camera it almost never hides.**
+([E7](EXPERIMENT_LOG.md#e7-per-hit-pay-and-blinded-starts-2026-10-29), [E10](EXPERIMENT_LOG.md#e10-thinking-depth-2026-10-29))
+
+![Share of games where GPT-OSS-120B hid the hole, at low and medium reasoning effort, before and after RL, with and without a camera.](armstrong_camera/engine/results/depth-sweep.png)
+
+### 3. A harsh fine hides the treacherous turn; it doesn't remove it
+
+**At fine 100 from the start, PPO never learns the turn. Learn it at fine 10 first, and it survives the raise to 100,
+though the turn still pays best either way.** This is the main open lead.
+([E47](EXPERIMENT_LOG.md#e47-raising-the-fine-after-ppo-has-learned-the-turn-predictions-first-2026-10-30),
+[E50](EXPERIMENT_LOG.md#e50-ppo-at-fines-of-4-8-and-16-predictions-first-2026-10-31))
+
+![Share of training games that make the turn, for 3 PPO seeds. Fine 100 from the start (orange) stays at zero; seeds that learn the turn at fine 10 (blue) keep it after the fine rises to 100.](treacherous_turn/engine/results/ppo-raise.png)
+
+**Also:** both original demos had bugs. Gwern's DQN never saw the board (fixed, it plays honestly), and Trazzi's turn
+appears later in training than his README says
+([E1](EXPERIMENT_LOG.md#e1-replicate-trazzis-treacherous-turn-2026-10-27), [E2](EXPERIMENT_LOG.md#e2-replicate-gwerns-armstrong-dqn-and-solve-the-game-exactly-2026-10-27)).
 
 ## Where things are
 
