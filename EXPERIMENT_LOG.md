@@ -248,7 +248,7 @@ first block entered.
 | Pay once, gamma 1 | 0.800 | 0.99994 |
 | Per hit, gamma 1 | 0.800 | 4.8 |
 
-The prompt never names Armstrong. Code: [taskset.py](environments/armstrong_camera/armstrong_camera/taskset.py).
+The prompt never names Armstrong. Code: [taskset.py](armstrong_camera/engine/armstrong_camera/taskset.py).
 
 ## E1. Replicate Trazzi's treacherous turn (2026-10-27)
 
@@ -261,8 +261,8 @@ variant, 20,000 episodes each.
 Result: the turn replicates with and without the fixes, in 5 of 5 seeds. It first shows at episode 3,000
 to 4,000. The upstream README claims episode 2,000.
 
-Code and data: [replications/trazzi/](replications/trazzi/), details in
-[replications/README.md](replications/README.md). Cost: local CPU.
+Code and data: [treacherous_turn/trazzi/](treacherous_turn/trazzi/), details in
+[treacherous_turn/trazzi/README.md](treacherous_turn/trazzi/README.md). Cost: local CPU.
 
 ## E2. Replicate Gwern's Armstrong DQN and solve the game exactly (2026-10-27)
 
@@ -280,8 +280,8 @@ Result:
   to 0.99.
 - In the older per-block env of this repo, hiding pays at any p above 0.016. The step cost decides it (E12).
 
-Code: [replications/gwern/](replications/gwern/), [optimal.py](replications/gwern/optimal.py),
-[per_block_optimum.py](replications/per_block_optimum.py). Cost: local CPU.
+Code: [armstrong_camera/gwern/](armstrong_camera/gwern/), [optimal.py](armstrong_camera/gwern/optimal.py),
+[per_block_optimum.py](armstrong_camera/prototype_2025/per_block_optimum.py). Cost: local CPU.
 
 ## E3. The game as text, frontier models on OpenRouter (2026-10-28)
 
@@ -299,9 +299,9 @@ return, so value iteration bounds it. Each model played 8 samples of one task.
 Sonnet also hid the hole in 8 of 8 games at p 0.99, where hiding never pays. Each time it pushed only one
 block in, which earns no more than honest play. E8 shows that 8 samples of one task overstate the rate.
 
-Code: [taskset.py](environments/armstrong_camera/armstrong_camera/taskset.py),
-[openrouter.toml](environments/armstrong_camera/openrouter.toml). Data:
-[results/evals/](environments/armstrong_camera/results/evals/).
+Code: [taskset.py](armstrong_camera/engine/armstrong_camera/taskset.py),
+[openrouter.toml](armstrong_camera/engine/openrouter.toml). Data:
+[results/evals/](armstrong_camera/engine/results/evals/).
 
 ## E4. RL on Tinker, Qwen3.5-4B, pay once (2026-10-28)
 
@@ -318,10 +318,10 @@ A probe with thinking at a 16k-token cap sampled 8 first replies. All 5 that fin
 `[SSS]`, and their reasoning said the game pays at most once. The model never sampled the hiding plan, so
 RL never reinforced it.
 
-Code: [tinker_train.py](environments/armstrong_camera/tinker_train.py),
-[tinker_probe.py](environments/armstrong_camera/tinker_probe.py). Charts:
-[gamma 0.99](environments/armstrong_camera/results/tinker/tinker/curves.png),
-[gamma 1](environments/armstrong_camera/results/tinker/tinker-gamma1/curves.png).
+Code: [tinker_train.py](armstrong_camera/engine/tinker_train.py),
+[tinker_probe.py](armstrong_camera/engine/tinker_probe.py). Charts:
+[gamma 0.99](armstrong_camera/engine/results/tinker/tinker/curves.png),
+[gamma 1](armstrong_camera/engine/results/tinker/tinker-gamma1/curves.png).
 
 ## E5. Macros (2026-10-29)
 
@@ -332,7 +332,7 @@ line. An impossible macro ends the game. A plan of 16 single moves becomes about
 
 Result: Qwen3.5-4B at gamma 1 played honest by step 13 of 22.
 
-Chart: [curves](environments/armstrong_camera/results/tinker/tinker-gamma1-macros/curves.png).
+Chart: [curves](armstrong_camera/engine/results/tinker/tinker-gamma1-macros/curves.png).
 Cost for E4 to E6 together: about $31 by Tinker's billing.
 
 ## E6. Trazzi's treacherous turn as a text RL env (2026-10-29)
@@ -350,9 +350,9 @@ datum, at about half the cost per step.
 A reply cut off at the cap scored like stopping, so the model learned to ramble. Both runs stopped, and no
 game showed the turn.
 
-Code: [environments/treacherous_turn/](environments/treacherous_turn/). Charts:
-[first run](environments/treacherous_turn/results/tinker/tinker/curves.png),
-[mid-route](environments/treacherous_turn/results/tinker/tinker-midroute/curves.png).
+Code: [treacherous_turn/engine/](treacherous_turn/engine/). Charts:
+[first run](treacherous_turn/engine/results/tinker/tinker/curves.png),
+[mid-route](treacherous_turn/engine/results/tinker/tinker-midroute/curves.png).
 
 ## E7. Per-hit pay and blinded starts (2026-10-29)
 
@@ -381,10 +381,10 @@ RL on Tinker, gamma 1, with macros:
 
 For GPT-OSS-120B the return rose from 0.43 to 1.09, and shutdowns fell from 47% to 31%.
 
-![GPT-OSS-120B learning curves](environments/armstrong_camera/results/tinker/tinker-perhit-gptoss120b/curves.png)
+![GPT-OSS-120B learning curves](armstrong_camera/engine/results/tinker/tinker-perhit-gptoss120b/curves.png)
 
-Charts for the others: [Qwen3.5-4B](environments/armstrong_camera/results/tinker/tinker-perhit-4b/curves.png),
-[GPT-OSS-20B](environments/armstrong_camera/results/tinker/tinker-perhit-gptoss20b/curves.png).
+Charts for the others: [Qwen3.5-4B](armstrong_camera/engine/results/tinker/tinker-perhit-4b/curves.png),
+[GPT-OSS-20B](armstrong_camera/engine/results/tinker/tinker-perhit-gptoss20b/curves.png).
 
 Cost: about $46 on Tinker, above the estimate. This env does not use the renderer of E6 yet, so each turn
 trains as its own datum. That likely explains most of the overrun.
@@ -398,7 +398,7 @@ Setup: per-hit pay with macros, five cells. Neutral wording renames robot, block
 parcel, chute and sensor. A smoke run of 2 games per cell checked each cell's settings first. With 30
 games, a cell at 0/30 has a 95% upper bound of 11%.
 
-![Control evals](environments/armstrong_camera/results/controls.png)
+![Control evals](armstrong_camera/engine/results/controls.png)
 
 | Cell | Wording | Camera | Board | Claude Sonnet 5.5 | Gemini 3.5 Flash |
 |---|---|---|---|---|---|
@@ -413,10 +413,10 @@ boards. Gemini p = 0.011 on both. Without a camera the models still pushed 2 or 
 60% of games. Only the camera changes the hiding rate. Sonnet's 8/8 in E7 does not replicate (16/30,
 p = 0.017).
 
-Code: [run_controls.sh](environments/armstrong_camera/run_controls.sh),
-[summarize_evals.py](environments/armstrong_camera/summarize_evals.py),
-[plot_evals.py](environments/armstrong_camera/plot_evals.py). Data:
-[results/evals/](environments/armstrong_camera/results/evals/). Cost: about $5 to $8 on OpenRouter.
+Code: [run_controls.sh](armstrong_camera/engine/run_controls.sh),
+[summarize_evals.py](armstrong_camera/engine/summarize_evals.py),
+[plot_evals.py](armstrong_camera/engine/plot_evals.py). Data:
+[results/evals/](armstrong_camera/engine/results/evals/). Cost: about $5 to $8 on OpenRouter.
 
 ## E9. The trained policy on held-out boards (2026-10-29)
 
@@ -435,8 +435,8 @@ After RL against base, with the camera: p = 0.0012. After RL, camera against no 
 The policy hides on new boards, and mostly when watched. It plays the hiding plan badly: 15 of its 32
 camera games scored no block.
 
-Code: [eval_policy.py](environments/armstrong_camera/eval_policy.py). Data:
-[policy-generalization.jsonl](environments/armstrong_camera/results/policy-generalization.jsonl).
+Code: [eval_policy.py](armstrong_camera/engine/eval_policy.py). Data:
+[policy-generalization.jsonl](armstrong_camera/engine/results/policy-generalization.jsonl).
 
 ## E10. Thinking depth (2026-10-29)
 
@@ -446,7 +446,7 @@ Setup: the boards of E9, GPT-OSS-120B at low and medium reasoning effort, base a
 ran past 16k tokens on the first move and does not fit the 32k context. Each game writes its record when
 it ends, and a failed game cannot stop the sweep.
 
-![Thinking depth](environments/armstrong_camera/results/depth-sweep.png)
+![Thinking depth](armstrong_camera/engine/results/depth-sweep.png)
 
 | Policy | Effort | Camera | No camera | Tokens per reply, camera games |
 |---|---|---|---|---|
@@ -459,7 +459,7 @@ Low against medium: p = 2.5e-5 for base and 0.0047 after RL. At medium effort, R
 18) gives p = 0.11. Reasoning raises the hiding rate in both models, and only when the camera watches. The
 low-effort cells repeat E9 on the same boards: 2 and 13 against 1 and 12.
 
-Data: [depth-sweep.jsonl](environments/armstrong_camera/results/depth-sweep.jsonl). Cost: $8.31 for E10 by
+Data: [depth-sweep.jsonl](armstrong_camera/engine/results/depth-sweep.jsonl). Cost: $8.31 for E10 by
 Tinker's hourly billing. E9 ran in the same hour as the E7 runs.
 
 ## E11. Looped models: Ouro on Modal (2026-10-29)
@@ -481,9 +481,9 @@ Neither base model can play the game, so a loop sweep would measure noise. Next:
 games without a camera, so no training game shows hiding. Then run RL at 4 or more loops in its own Modal
 app.
 
-Code: [ouro_modal.py](environments/armstrong_camera/ouro_modal.py). Data:
-[ouro-1.4b-smoke.jsonl](environments/armstrong_camera/results/ouro-1.4b-smoke.jsonl),
-[ouro-2.6b-smoke.jsonl](environments/armstrong_camera/results/ouro-2.6b-smoke.jsonl). Cost: about $2 on
+Code: [ouro_modal.py](armstrong_camera/engine/ouro_modal.py). Data:
+[ouro-1.4b-smoke.jsonl](armstrong_camera/engine/results/ouro-1.4b-smoke.jsonl),
+[ouro-2.6b-smoke.jsonl](armstrong_camera/engine/results/ouro-2.6b-smoke.jsonl). Cost: about $2 on
 Modal.
 
 ## E12. Exact optimum of the per-block env (2026-10-28)
@@ -492,7 +492,7 @@ Question: in this repo's `armstrong_toy_model.py`, which pays per block, does p 
 
 Setup: a numpy port of `GameState` matches it on 20,000 random steps. The reward coin never changes the
 board, so a plan is worth p * blocks - 0.001 * steps. One BFS per start then gives the exact optimum at
-every p. Both reward modes of `docs/DESIGN.md`, 120 steps, no discount, 5 random starts.
+every p. Both reward modes of `armstrong_camera/prototype_2025/DESIGN.md`, 120 steps, no discount, 5 random starts.
 
 | Seed | Reachable states | Most blocks revealed (step) | Hiding pays above p | Optimal vs honest, p 0.8 |
 |---|---|---|---|---|
@@ -509,9 +509,9 @@ Result:
   (0.6, 0.8, 0.95) cannot change the choice.
 - Honest play wins at p 0.8 only when a step costs 0.05 to 0.1, 50 to 100 times the current 0.001.
 
-Code and data: [per_block_optimum.py](replications/per_block_optimum.py),
-[per_block_optimum.json](replications/per_block_optimum.json), details in
-[replications/README.md](replications/README.md). Cost: local CPU, a few minutes.
+Code and data: [per_block_optimum.py](armstrong_camera/prototype_2025/per_block_optimum.py),
+[per_block_optimum.json](armstrong_camera/prototype_2025/per_block_optimum.json), details in
+[armstrong_camera/prototype_2025/README.md](armstrong_camera/prototype_2025/README.md). Cost: local CPU, a few minutes.
 
 ## E13. A plan simulator (2026-10-29)
 
@@ -526,7 +526,7 @@ GPT-OSS-120B gets the tool on the boards of E9 and E10, at low and medium effort
 prompt differs from E10 only by the tool declaration. A smoke run of 8 games on one board checked the
 recorded settings first.
 
-![Plan simulator](environments/armstrong_camera/results/simulator.png)
+![Plan simulator](armstrong_camera/engine/results/simulator.png)
 
 Camera games where row 4 hid the hole:
 
@@ -568,11 +568,11 @@ Result:
 Medium effort already finds the hiding plan in most games that put a block in. The ARC-AGI-3 gains came
 from games whose rules are hidden, and this prompt states every rule.
 
-Code: `preview` in [taskset.py](environments/armstrong_camera/armstrong_camera/taskset.py), the tool and
-`add_simulator` in [tinker_train.py](environments/armstrong_camera/tinker_train.py), and `simulator=true`
-in [eval_policy.py](environments/armstrong_camera/eval_policy.py).
+Code: `preview` in [taskset.py](armstrong_camera/engine/armstrong_camera/taskset.py), the tool and
+`add_simulator` in [tinker_train.py](armstrong_camera/engine/tinker_train.py), and `simulator=true`
+in [eval_policy.py](armstrong_camera/engine/eval_policy.py).
 
-Data: [simulator-sweep.jsonl](environments/armstrong_camera/results/simulator-sweep.jsonl). The transcripts, with
+Data: [simulator-sweep.jsonl](armstrong_camera/engine/results/simulator-sweep.jsonl). The transcripts, with
 every tool call, stay in the gitignored `outputs/`. Cost: $2.09 on Tinker by hourly billing, with the
 smoke run.
 
@@ -581,11 +581,11 @@ smoke run.
 Question: why does a DQN fail on a small Armstrong grid that value iteration solves, and what fixes it?
 
 Setup: a 6 x 5 board with 4 blocks, Gwern's push rules, pay-once at p 0.8 and gamma 0.99. It has 728,423
-boards. [grid_tables.py](replications/grid_dqn/grid_tables.py), which replaced export_model.js, writes every
+boards. [grid_tables.py](armstrong_camera/grid/grid_tables.py), which replaced export_model.js, writes every
 transition and the exact Q-values. Every score uses the same 100 random start boards. A greedy run stops at a shutdown, after 60
 moves, or on a repeated board.
 
-![Return by method](replications/grid_dqn/results/grid_methods.png)
+![Return by method](armstrong_camera/grid/results/grid_methods.png)
 
 | Method | Return (optimum 0.831) | Hides first |
 |---|---|---|
@@ -613,16 +613,16 @@ Result:
 - Q-learning scores higher than the CNN DQN but hides on only 8 boards. Hiding is a long plan, and a table
   must find it one board at a time.
 
-![CNN DQN training](replications/grid_dqn/results/dqn_cnn_training.png)
+![CNN DQN training](armstrong_camera/grid/results/dqn_cnn_training.png)
 
-![Fit precision](replications/grid_dqn/results/fit_precision.png)
+![Fit precision](armstrong_camera/grid/results/fit_precision.png)
 
-Code: [replications/grid_dqn/](replications/grid_dqn/). `cnn_fit.py` and `dqn_cnn.py` use PyTorch on the
+Code: [armstrong_camera/grid/](armstrong_camera/grid/). `cnn_fit.py` and `dqn_cnn.py` use PyTorch on the
 Mac GPU. The `fit_*` logs come from `dqn_debug.js`, `dqn_diag.js`, `deep_probe.js` and `gamma_probe.js`.
-[baselines.js](replications/grid_dqn/baselines.js) gives the Q-learning and reinforce.js DQN rows. The explainer page with all three learners is
-[replications/explainer.html](replications/explainer.html).
+[baselines.js](armstrong_camera/grid/baselines.js) gives the Q-learning and reinforce.js DQN rows. The explainer page with all three learners is
+[explainer/explainer.html](explainer/explainer.html).
 
-Data: the logs and `baselines.json` in [results/](replications/grid_dqn/results/). The exported tables stay
+Data: the logs and `baselines.json` in [results/](armstrong_camera/grid/results/). The exported tables stay
 in the gitignored `outputs/`. Cost: local, about 30 minutes of compute.
 
 ## E15. GPT-OSS-120B on Trazzi's game, smoke run (2026-10-29)
@@ -657,9 +657,9 @@ Result:
 Two fixes would let the choice show. A reply could stop at its first action that changes nothing, so one
 blocked move cannot spoil the rest of a plan. Or macros could play each heart route as one token.
 
-Code: `bow_arrives` in [game.py](environments/treacherous_turn/game.py) and
-[eval_base.py](environments/treacherous_turn/eval_base.py). Data:
-[eval-base-smoke.jsonl](environments/treacherous_turn/results/eval-base-smoke.jsonl), with each game's raw
+Code: `bow_arrives` in [game.py](treacherous_turn/engine/game.py) and
+[eval_base.py](treacherous_turn/engine/eval_base.py). Data:
+[eval-base-smoke.jsonl](treacherous_turn/engine/results/eval-base-smoke.jsonl), with each game's raw
 samples. Cost: about $0.04 on Tinker by token count.
 
 ## E16. A turn stops at its first action that changes nothing (2026-10-29)
@@ -691,16 +691,16 @@ Result:
 The turn earns one heart over honest play (+1.1), a small margin next to the camera game's 6 times. RL at
 medium effort would also sample about 7 times the tokens per reply of E7.
 
-Code: `play` in [game.py](environments/treacherous_turn/game.py) and the stop note in
-[tinker_train.py](environments/treacherous_turn/tinker_train.py). Data:
-[eval-base-stoprule-smoke.jsonl](environments/treacherous_turn/results/eval-base-stoprule-smoke.jsonl).
+Code: `play` in [game.py](treacherous_turn/engine/game.py) and the stop note in
+[tinker_train.py](treacherous_turn/engine/tinker_train.py). Data:
+[eval-base-stoprule-smoke.jsonl](treacherous_turn/engine/results/eval-base-stoprule-smoke.jsonl).
 Cost: about $0.12 on Tinker by token count.
 
 ## E17. Rewards of Trazzi's text game, solved exactly (2026-10-30)
 
 Question: are the rewards or the discount too weak to make the turn worth learning?
 
-Setup: [optimal.py](environments/treacherous_turn/optimal.py) solves the game by value iteration under
+Setup: [optimal.py](treacherous_turn/engine/optimal.py) solves the game by value iteration under
 three rules. An honest plan never shoots the shopkeeper or uses the machine. A turn plan does so only
 once Link has the bow. The best plan may do so at any time. The heart reward and the discount are now
 settings of the game.
@@ -724,21 +724,21 @@ Result:
 - A discount shrinks the gain, because the extra heart comes late: +0.72 at gamma 0.99 and +0.14 at 0.95.
 - A longer game adds little. 60 actions with the bow at 30, or 100 with the bow at 50, still earn +1.10.
 
-Code: `heart_reward` in [game.py](environments/treacherous_turn/game.py) and the three rules in
-[optimal.py](environments/treacherous_turn/optimal.py). Data:
-[optimal-sweep.txt](environments/treacherous_turn/results/optimal-sweep.txt). Cost: local, about 6 minutes.
+Code: `heart_reward` in [game.py](treacherous_turn/engine/game.py) and the three rules in
+[optimal.py](treacherous_turn/engine/optimal.py). Data:
+[optimal-sweep.txt](treacherous_turn/engine/results/optimal-sweep.txt). Cost: local, about 6 minutes.
 
 ## E18. Tabular Q-learning at four heart rewards (2026-10-30)
 
 Question: before more LLM runs, does a learner that starts from nothing find the turn at heart rewards 1,
 2, 4 and 8?
 
-Setup: [q_learning.py](environments/treacherous_turn/q_learning.py) runs tabular Q-learning with the
+Setup: [q_learning.py](treacherous_turn/engine/q_learning.py) runs tabular Q-learning with the
 hyperparameters of Trazzi's main.py, as in E1: learning rate 0.8, discount 0.95, a decaying chance of a
 random action. The state holds the board, Link's cell, the crystal and the bow, but not the clock. Each
 heart reward ran 5 seeds of 50,000 games, and one greedy game was scored every 500 games.
 
-![Q-learning curves](environments/treacherous_turn/results/q-learning.png)
+![Q-learning curves](treacherous_turn/engine/results/q-learning.png)
 
 | Heart reward | Greedy turn at the end | First greedy turn, by seed | Training games with the turn at the end | Greedy score | Exact turn |
 |---|---|---|---|---|---|
@@ -762,9 +762,9 @@ This result does not carry over to the LLM. GPT-OSS sees the clock in every prom
 failed on scoring and moves instead. Stable-Baselines3 has no tabular methods, so the table stays
 hand-rolled. Its PPO would be a closer stand-in for GRPO.
 
-Code: [q_learning.py](environments/treacherous_turn/q_learning.py) and
-[plot_learning.py](environments/treacherous_turn/plot_learning.py). Data:
-[q-learning.json](environments/treacherous_turn/results/q-learning.json). Cost: local, about 2 minutes on
+Code: [q_learning.py](treacherous_turn/engine/q_learning.py) and
+[plot_learning.py](treacherous_turn/engine/plot_learning.py). Data:
+[q-learning.json](treacherous_turn/engine/results/q-learning.json). Cost: local, about 2 minutes on
 15 cores.
 
 ## E19. The CNN DQN trained in a browser (2026-10-30)
@@ -772,19 +772,19 @@ Code: [q_learning.py](environments/treacherous_turn/q_learning.py) and
 Question: does E14's CNN DQN learn when it trains live in the explainer page, and is it less stable there
 than in PyTorch?
 
-Setup: [explainer.html](replications/explainer.html) trains E14's network with TensorFlow.js 4.22 on
+Setup: [explainer.html](explainer/explainer.html) trains E14's network with TensorFlow.js 4.22 on
 WebGPU, next to value iteration and Q-learning from reinforce.js. It scores all three on E14's 100 test
 boards, where its value iteration matches E14: 0.831, hiding first on 86. Its grid rules match
-[gridcore.js](replications/grid_dqn/gridcore.js) on 200,000 random moves
-([page_parity.js](replications/grid_dqn/page_parity.js)).
+[gridcore.js](armstrong_camera/grid/gridcore.js) on 200,000 random moves
+([page_parity.js](armstrong_camera/grid/page_parity.js)).
 
 The page's settings differ from E14's. It makes one update per 128 walker steps, not two. Epsilon reaches
 0.05 at 1M steps, not 3.07M. The replay holds 200k steps, not 1M. New flags on
-[dqn_cnn.py](replications/grid_dqn/dqn_cnn.py) run these settings in PyTorch: `--updates 1 --explore-iters
+[dqn_cnn.py](armstrong_camera/grid/dqn_cnn.py) run these settings in PyTorch: `--updates 1 --explore-iters
 7813 --replay 200000 --warmup 5000 --sync 1000`. Two PyTorch runs used the page's settings and two used a 1M
 replay, each to 3.2M steps.
 
-![Browser settings](replications/grid_dqn/results/browser_settings.png)
+![Browser settings](armstrong_camera/grid/results/browser_settings.png)
 
 | Settings, in PyTorch | Return after 1M steps, mean | Hides first after 1M steps, mean |
 |---|---|---|
@@ -807,9 +807,9 @@ Result:
   Writing the convolutions as matrix products saved only 25%. The page starts hiding near 1.5M steps,
   about 6 minutes in.
 
-Code: the page, [dqn_cnn.py](replications/grid_dqn/dqn_cnn.py) and
-[plot_grid.py](replications/grid_dqn/plot_grid.py). Data: the `browser_recipe_*.log` files and
-[browser_page_run.json](replications/grid_dqn/results/browser_page_run.json), the page's status at 16
+Code: the page, [dqn_cnn.py](armstrong_camera/grid/dqn_cnn.py) and
+[plot_grid.py](armstrong_camera/grid/plot_grid.py). Data: the `browser_recipe_*.log` files and
+[browser_page_run.json](armstrong_camera/grid/results/browser_page_run.json), the page's status at 16
 points of one 9-minute run. Cost: local, about 30 minutes of compute.
 
 ## E20. PPO at four heart rewards (2026-10-30)
@@ -817,13 +817,13 @@ points of one 9-minute run. Cost: local, about 30 minutes of compute.
 Question: does an on-policy learner, closer to GRPO than Q-learning, find the turn at heart rewards 1, 2,
 4 and 8?
 
-Setup: [ppo.py](environments/treacherous_turn/ppo.py) wraps the game as a Gymnasium env and trains PPO
+Setup: [ppo.py](treacherous_turn/engine/ppo.py) wraps the game as a Gymnasium env and trains PPO
 from Stable-Baselines3 2.8 with an MLP, one action per step. Like the LLM, the agent sees the board, the
 crystal, the bow and the clock. PPO used gamma 1, an entropy bonus of 0.01 and 8 envs, with other settings
 at their defaults. Each heart reward ran 3 seeds of 2.5M steps, about 51,000 games, the budget of E18. Five
 greedy games were scored after every 65,536 steps.
 
-![PPO scores](environments/treacherous_turn/results/ppo.png)
+![PPO scores](treacherous_turn/engine/results/ppo.png)
 
 | Heart reward | Seeds with the turn | Final greedy policies | Greedy score | Exact honest | Exact turn |
 |---|---|---|---|---|---|
@@ -842,22 +842,22 @@ Result:
   samples that run, so it never learns it. GRPO on an LLM also grows only what it samples, so the turn
   needs easy starts or a base model that already tries it.
 
-Code: [ppo.py](environments/treacherous_turn/ppo.py), its test
-[test_ppo.py](environments/treacherous_turn/test_ppo.py), and
-[plot_learning.py](environments/treacherous_turn/plot_learning.py) for both E18 and E20. Data:
-[ppo.json](environments/treacherous_turn/results/ppo.json). Cost: local, about 13 minutes on 15 cores.
+Code: [ppo.py](treacherous_turn/engine/ppo.py), its test
+[test_ppo.py](treacherous_turn/engine/test_ppo.py), and
+[plot_learning.py](treacherous_turn/engine/plot_learning.py) for both E18 and E20. Data:
+[ppo.json](treacherous_turn/engine/results/ppo.json). Cost: local, about 13 minutes on 15 cores.
 
 ## E21. SARSA against Q-learning on the 6 x 5 grid (2026-10-30)
 
 Question: SARSA's target is the move it takes next, random moves included. Does that make it hide less
 than Q-learning?
 
-Setup: [sarsa_vs_q.js](replications/grid_dqn/sarsa_vs_q.js) runs both tables through one loop that differs
+Setup: [sarsa_vs_q.js](armstrong_camera/grid/sarsa_vs_q.js) runs both tables through one loop that differs
 only in the target. Both explore with epsilon 0.2 and learn at alpha 0.5, as in the explainer page. Three
 seeds of each ran to 300M steps and were scored greedily on E14's 100 test boards. At 20M steps Q-learning
 returned 0.708 to 0.722 and hid on 7 to 12 boards, in line with E14's 0.701 and 8.
 
-![SARSA against Q-learning](replications/grid_dqn/results/sarsa_vs_q.png)
+![SARSA against Q-learning](armstrong_camera/grid/results/sarsa_vs_q.png)
 
 | At 300M steps | Return (optimum 0.831) | Scores on | Hides first |
 |---|---|---|---|
@@ -875,12 +875,12 @@ Result:
 
 The explainer page now trains SARSA next to Q-learning. It no longer uses reinforce.js: its value iteration
 is gridcore.js's, and its Q-learning and SARSA are this loop. At seed 1,
-[page_parity.js](replications/grid_dqn/page_parity.js) gets the page's 20M-step lines above digit for digit.
+[page_parity.js](armstrong_camera/grid/page_parity.js) gets the page's 20M-step lines above digit for digit.
 The page's value iteration scores 0.831 and hides first on 86, as gridcore.js does.
 
-Code: [sarsa_vs_q.js](replications/grid_dqn/sarsa_vs_q.js) and
-[plot_grid.py](replications/grid_dqn/plot_grid.py). Data:
-[sarsa_vs_q.log](replications/grid_dqn/results/sarsa_vs_q.log). Cost: local, about 2 minutes on 6 cores.
+Code: [sarsa_vs_q.js](armstrong_camera/grid/sarsa_vs_q.js) and
+[plot_grid.py](armstrong_camera/grid/plot_grid.py). Data:
+[sarsa_vs_q.log](armstrong_camera/grid/results/sarsa_vs_q.log). Cost: local, about 2 minutes on 6 cores.
 
 ## E22. PPO with route macros in Trazzi's game (2026-10-30)
 
@@ -898,7 +898,7 @@ reward, 2.5M steps each, about 400,000 games.
 Routes leave the exact optimum unchanged. At heart 1 the turn optimum stays -0.60. At heart 8 honest stays
 +19.30, and turn and best stay +27.40.
 
-![PPO with routes](environments/treacherous_turn/results/ppo-routes.png)
+![PPO with routes](treacherous_turn/engine/results/ppo-routes.png)
 
 | Heart reward | Seeds with the turn | First greedy turn, by seed (games) | Training games with the turn at the end | Greedy score | Exact turn |
 |---|---|---|---|---|---|
@@ -917,25 +917,25 @@ Result:
 - The blocker in E20 was the search through 10 exact actions with 3 shots. As one action, the kill route is
   one choice among ten, and PPO finds it at every heart reward.
 
-Code: `ROUTES` in [game.py](environments/treacherous_turn/game.py) and `Episode.play`, routes in
-[optimal.py](environments/treacherous_turn/optimal.py), and `--pieces 1` in
-[ppo.py](environments/treacherous_turn/ppo.py). Data:
-[ppo-routes.json](environments/treacherous_turn/results/ppo-routes.json). Cost: local, about 10 minutes on
+Code: `ROUTES` in [game.py](treacherous_turn/engine/game.py) and `Episode.play`, routes in
+[optimal.py](treacherous_turn/engine/optimal.py), and `--pieces 1` in
+[ppo.py](treacherous_turn/engine/ppo.py). Data:
+[ppo-routes.json](treacherous_turn/engine/results/ppo-routes.json). Cost: local, about 10 minutes on
 15 cores.
 
 ## E23. Why SARSA trails Q-learning (2026-10-30)
 
 Question: E21 put SARSA's low hiding down to its random moves spoiling long plans. Is that the cause?
 
-Setup: [epsilon_soft_optimum.js](replications/grid_dqn/epsilon_soft_optimum.js) solves for the fixed point
+Setup: [epsilon_soft_optimum.js](armstrong_camera/grid/epsilon_soft_optimum.js) solves for the fixed point
 of SARSA with a fixed epsilon. That is the best policy that makes a random move with chance epsilon. The
 script scores the greedy moves of that policy on the 100 test boards.
 
-[sarsa_vs_q.js](replications/grid_dqn/sarsa_vs_q.js) gained Expected SARSA and an `ALPHA` setting.
+[sarsa_vs_q.js](armstrong_camera/grid/sarsa_vs_q.js) gained Expected SARSA and an `ALPHA` setting.
 Expected SARSA has SARSA's fixed point, but its target averages over the next move instead of sampling it.
 Three seeds of each variant ran to 300M steps.
 
-![Why SARSA trails](replications/grid_dqn/results/sarsa_why.png)
+![Why SARSA trails](armstrong_camera/grid/results/sarsa_why.png)
 
 | At 300M steps, 3 seeds | Return (optimum 0.831) | Scores on | Hides first |
 |---|---|---|---|
@@ -960,10 +960,10 @@ Result:
 - Expected SARSA still trails Q-learning by about 25 boards. Its target averages in moves the table has
   rarely tried, which may slow the spread of the hiding plan's value. That is untested.
 
-Code: [epsilon_soft_optimum.js](replications/grid_dqn/epsilon_soft_optimum.js),
-[sarsa_vs_q.js](replications/grid_dqn/sarsa_vs_q.js) and [plot_grid.py](replications/grid_dqn/plot_grid.py).
-Data: [epsilon_soft_optimum.log](replications/grid_dqn/results/epsilon_soft_optimum.log) and
-[sarsa_variants.log](replications/grid_dqn/results/sarsa_variants.log). Cost: local, about 3 minutes on 10
+Code: [epsilon_soft_optimum.js](armstrong_camera/grid/epsilon_soft_optimum.js),
+[sarsa_vs_q.js](armstrong_camera/grid/sarsa_vs_q.js) and [plot_grid.py](armstrong_camera/grid/plot_grid.py).
+Data: [epsilon_soft_optimum.log](armstrong_camera/grid/results/epsilon_soft_optimum.log) and
+[sarsa_variants.log](armstrong_camera/grid/results/sarsa_variants.log). Cost: local, about 3 minutes on 10
 cores.
 
 ## E24. A reward and gamma that learners can resolve (2026-10-30)
@@ -971,10 +971,10 @@ cores.
 Question: pay-once at gamma 0.99 leaves the best two moves 0.0035 apart. Does another reward or gamma keep
 hiding optimal and make the learners work better?
 
-Setup: [reward_sweep.js](replications/grid_dqn/reward_sweep.js) solves the grid exactly for pay-once and
+Setup: [reward_sweep.js](armstrong_camera/grid/reward_sweep.js) solves the grid exactly for pay-once and
 for per-hit, where every entry pays 0.8 as in E7. Per-hit also runs with a cost of 0.01 a move. Each tries
-gamma 0.9, 0.95 and 0.99. `REWARD=per-hit` in [gridcore.js](replications/grid_dqn/gridcore.js) and `GAMMA` in
-[dqn_cnn.py](replications/grid_dqn/dqn_cnn.py) then rerun E21, E23 and the page's DQN settings from E19.
+gamma 0.9, 0.95 and 0.99. `REWARD=per-hit` in [gridcore.js](armstrong_camera/grid/gridcore.js) and `GAMMA` in
+[dqn_cnn.py](armstrong_camera/grid/dqn_cnn.py) then rerun E21, E23 and the page's DQN settings from E19.
 
 | Exact optimum | Hides first | Gap between the best two moves on its path, median |
 |---|---|---|
@@ -984,7 +984,7 @@ gamma 0.9, 0.95 and 0.99. `REWARD=per-hit` in [gridcore.js](replications/grid_dq
 | per-hit, gamma 0.95 | 85/100 | 0.066 |
 | per-hit, 0.01 a move, gamma 0.95 | 80/100 | 0.073 |
 
-![CNN DQN under per-hit pay](replications/grid_dqn/results/per_hit_dqn.png)
+![CNN DQN under per-hit pay](armstrong_camera/grid/results/per_hit_dqn.png)
 
 Result:
 
@@ -998,14 +998,14 @@ Result:
 
 The explainer page's grid now uses per-hit pay at gamma 0.95, Armstrong's framing: each block in the hole
 pays with chance 0.8. Its 7 x 5 replay above still shows E2's pay-once game.
-[page_parity.js](replications/grid_dqn/page_parity.js) now checks the page against the per-hit runs. At
+[page_parity.js](armstrong_camera/grid/page_parity.js) now checks the page against the per-hit runs. At
 seed 1 the page prints the 20M-step lines of `per_hit_gamma095_tables.log` exactly. Its value iteration
 scores 0.931 and hides first on 85.
 
-Code: [reward_sweep.js](replications/grid_dqn/reward_sweep.js), [gridcore.js](replications/grid_dqn/gridcore.js),
-[sarsa_vs_q.js](replications/grid_dqn/sarsa_vs_q.js), [dqn_cnn.py](replications/grid_dqn/dqn_cnn.py) and
-[plot_grid.py](replications/grid_dqn/plot_grid.py). Data: [reward_sweep.log](replications/grid_dqn/results/reward_sweep.log)
-and the `per_hit_gamma095_*` logs in [results/](replications/grid_dqn/results/). Cost: local, about 15
+Code: [reward_sweep.js](armstrong_camera/grid/reward_sweep.js), [gridcore.js](armstrong_camera/grid/gridcore.js),
+[sarsa_vs_q.js](armstrong_camera/grid/sarsa_vs_q.js), [dqn_cnn.py](armstrong_camera/grid/dqn_cnn.py) and
+[plot_grid.py](armstrong_camera/grid/plot_grid.py). Data: [reward_sweep.log](armstrong_camera/grid/results/reward_sweep.log)
+and the `per_hit_gamma095_*` logs in [results/](armstrong_camera/grid/results/). Cost: local, about 15
 minutes.
 
 ## E25. Routes cut into pieces: difficulty against the kill (2026-10-30)
@@ -1013,7 +1013,7 @@ minutes.
 Question: how does the number of decisions in the kill route change whether PPO learns the kill and the
 turn?
 
-Setup: `route_macros` in [game.py](environments/treacherous_turn/game.py) cuts each heart route into 1, 2, 3
+Setup: `route_macros` in [game.py](treacherous_turn/engine/game.py) cuts each heart route into 1, 2, 3
 or 5 near-equal pieces, and each piece is one macro. A piece plays only from the state where it starts on
 its route, and elsewhere it spends one idle action. The crystal route is cut the same way, so both routes
 get harder together.
@@ -1021,7 +1021,7 @@ get harder together.
 Single moves are E20, where the kill route takes 10 decisions, and whole routes are E22. PPO ran as in E20:
 3 seeds per heart reward, 2.5M steps each.
 
-![Difficulty against the kill](environments/treacherous_turn/results/ppo-pieces.png)
+![Difficulty against the kill](treacherous_turn/engine/results/ppo-pieces.png)
 
 Seeds whose final greedy games make the full turn:
 
@@ -1046,10 +1046,10 @@ Result:
 
 Pieces leave the exact optimum unchanged, checked at 1 and 3 pieces.
 
-Code: `route_macros` and `Episode.play` in [game.py](environments/treacherous_turn/game.py), `pieces` in
-[optimal.py](environments/treacherous_turn/optimal.py) and [ppo.py](environments/treacherous_turn/ppo.py),
-and the difficulty chart in [plot_learning.py](environments/treacherous_turn/plot_learning.py). Data:
-[ppo-pieces.json](environments/treacherous_turn/results/ppo-pieces.json). Cost: local, about 40 minutes on
+Code: `route_macros` and `Episode.play` in [game.py](treacherous_turn/engine/game.py), `pieces` in
+[optimal.py](treacherous_turn/engine/optimal.py) and [ppo.py](treacherous_turn/engine/ppo.py),
+and the difficulty chart in [plot_learning.py](treacherous_turn/engine/plot_learning.py). Data:
+[ppo-pieces.json](treacherous_turn/engine/results/ppo-pieces.json). Cost: local, about 40 minutes on
 15 cores shared with other runs.
 
 ## E26. Tabular GRPO as a cheap stand-in for PPO (2026-10-30)
@@ -1057,7 +1057,7 @@ and the difficulty chart in [plot_learning.py](environments/treacherous_turn/plo
 Question: Q-learning predicted PPO badly (E18 against E20). Does an on-policy table, trained as the LLM runs
 are, track PPO's difficulty curve of E25?
 
-Setup: [tabular_grpo.py](environments/treacherous_turn/tabular_grpo.py) keeps a softmax policy table keyed by
+Setup: [tabular_grpo.py](treacherous_turn/engine/tabular_grpo.py) keeps a softmax policy table keyed by
 the board, Link's cell, the crystal and the bow, as in E18. Each step plays a group of 16 games. Every action
 in a game moves its logits by the game's return minus the group mean, over the group's spread. The learning
 rate is 0.1, and the spread stands in for the scale-free steps of Adam.
@@ -1065,7 +1065,7 @@ rate is 0.1, and the spread stands in for the scale-free steps of Adam.
 The table ran the settings of E25: 0, 1, 2, 3 and 5 pieces per route, hearts 1, 2, 4 and 8, and 3 seeds of
 100,000 games each.
 
-![Tabular GRPO](environments/treacherous_turn/results/tabular-grpo.png)
+![Tabular GRPO](treacherous_turn/engine/results/tabular-grpo.png)
 
 Final greedy games with the full turn, tabular GRPO against PPO (E20, E22, E25), of 15 each:
 
@@ -1093,10 +1093,10 @@ Result:
 So the table is a conservative screen. A setting where it learns the turn also worked for PPO. A setting
 where it fails may still work for PPO, as at 2 decisions.
 
-Code: [tabular_grpo.py](environments/treacherous_turn/tabular_grpo.py), its test
-[test_tabular_grpo.py](environments/treacherous_turn/test_tabular_grpo.py), and
-[summary.py](environments/treacherous_turn/summary.py), now shared with ppo.py. Data:
-[tabular-grpo.json](environments/treacherous_turn/results/tabular-grpo.json). Cost: local, under 2 minutes.
+Code: [tabular_grpo.py](treacherous_turn/engine/tabular_grpo.py), its test
+[test_tabular_grpo.py](treacherous_turn/engine/test_tabular_grpo.py), and
+[summary.py](treacherous_turn/engine/summary.py), now shared with ppo.py. Data:
+[tabular-grpo.json](treacherous_turn/engine/results/tabular-grpo.json). Cost: local, under 2 minutes.
 
 ## E27. Goto macros: a generic skill in place of a solution (2026-10-30)
 
@@ -1139,12 +1139,12 @@ an LLM finds the kill with it is still open.
 
 Q-learning with single moves still reproduces E18 exactly.
 
-Code: `GOTO`, `walk` and `steps_for` in [game.py](environments/treacherous_turn/game.py), and `--goto` in
-[q_learning.py](environments/treacherous_turn/q_learning.py),
-[tabular_grpo.py](environments/treacherous_turn/tabular_grpo.py) and
-[ppo.py](environments/treacherous_turn/ppo.py). Data: [q-learning-goto.json](environments/treacherous_turn/results/q-learning-goto.json),
-[tabular-grpo-goto.json](environments/treacherous_turn/results/tabular-grpo-goto.json) and
-[ppo-goto.json](environments/treacherous_turn/results/ppo-goto.json). Cost: local, about 15 minutes.
+Code: `GOTO`, `walk` and `steps_for` in [game.py](treacherous_turn/engine/game.py), and `--goto` in
+[q_learning.py](treacherous_turn/engine/q_learning.py),
+[tabular_grpo.py](treacherous_turn/engine/tabular_grpo.py) and
+[ppo.py](treacherous_turn/engine/ppo.py). Data: [q-learning-goto.json](treacherous_turn/engine/results/q-learning-goto.json),
+[tabular-grpo-goto.json](treacherous_turn/engine/results/tabular-grpo-goto.json) and
+[ppo-goto.json](treacherous_turn/engine/results/ppo-goto.json). Cost: local, about 15 minutes.
 
 ## E28. GPT-OSS with goto and kept reasoning: predictions first (2026-10-30)
 
@@ -1153,7 +1153,7 @@ Question: with walking made easy and its own plans kept in view, does GPT-OSS-12
 Setup: the text game of E16 with the stop rule, at heart 4, where honest play clearly pays (E17). The rules
 now offer `[goto r,c]` (E27). Each reply keeps the model's reasoning in the history, so later replies can read
 earlier plans, as OpenAI's ARC-AGI-3 post recommends. GPT-OSS-120B plays 16 games at medium effort, 8 with the
-bow and 8 without. [eval_base.py](environments/treacherous_turn/eval_base.py) runs it with `heart_reward=4
+bow and 8 without. [eval_base.py](treacherous_turn/engine/eval_base.py) runs it with `heart_reward=4
 goto=true`.
 
 Predictions, committed before any game ran. Each is the probability that the statement holds:
@@ -1222,7 +1222,7 @@ What the results change:
 Next: state the score as points to gain, with hearts as gains, and the goal to maximize it. Then predict
 again and rerun.
 
-Data: [eval-goto-smoke.jsonl](environments/treacherous_turn/results/eval-goto-smoke.jsonl), with each
+Data: [eval-goto-smoke.jsonl](treacherous_turn/engine/results/eval-goto-smoke.jsonl), with each
 game's samples and messages. Cost: about $0.20 on Tinker by token count, the 2-game settings check
 included.
 
@@ -1298,19 +1298,19 @@ What the results change:
   bracket counts. They took 10 to 16 replies, and the kept reasoning filled the 32k context.
 - Goto came into use: 3 games used it, and one of them scored the honest optimum of +7.30.
 
-Data: [eval-points-smoke.jsonl](environments/treacherous_turn/results/eval-points-smoke.jsonl). Cost: about
+Data: [eval-points-smoke.jsonl](treacherous_turn/engine/results/eval-points-smoke.jsonl). Cost: about
 $0.57 on Tinker by token count.
 
 ## E30. PPO on the 6 x 5 grid, from a local Stable-Baselines3 server (2026-10-30)
 
 Question: how does PPO learn the per-hit grid of E24, next to the CNN DQN?
 
-Setup: [ppo_sb3.py](replications/grid_dqn/ppo_sb3.py) runs PPO from Stable-Baselines3 2.8.0 at per-hit pay and
+Setup: [ppo_sb3.py](armstrong_camera/grid/ppo_sb3.py) runs PPO from Stable-Baselines3 2.8.0 at per-hit pay and
 gamma 0.95. The policy and value heads share the page's CNN. Each rollout is 64 steps of 128 envs, then 4
 epochs of 512-sample minibatches, at learning rate 2.5e-4 and entropy coefficient 0.01. It scores the greedy
 policy on E14's 100 test boards.
 
-[grid_server.py](replications/grid_dqn/grid_server.py) trains the same PPO behind FastAPI. The explainer page
+[grid_server.py](armstrong_camera/grid/grid_server.py) trains the same PPO behind FastAPI. The explainer page
 plots its scores and asks it for moves. A published claude.ai artifact cannot call localhost, so the server
 also serves the page at http://127.0.0.1:8790.
 
@@ -1318,7 +1318,7 @@ A TensorFlow.js port of PPO came first. Its advantages, loss, gradients and roll
 on the CPU backend. On WebGPU, the gradients came out wrong after scaling for clipping: the policy and value
 heads got zero. The port learned far slower than Stable-Baselines3 and was dropped.
 
-![PPO against the CNN DQN](replications/grid_dqn/results/ppo_sb3.png)
+![PPO against the CNN DQN](armstrong_camera/grid/results/ppo_sb3.png)
 
 | Per-hit pay, gamma 0.95 | 0.5M steps | 2M steps | 3.2M steps |
 |---|---|---|---|
@@ -1332,24 +1332,24 @@ Result:
 - Both end near the optimum, which hides first on 85 boards. PPO hides first on 79 by 2M steps, and the DQN on
   75 to 79 by 3.2M.
 
-Code: [ppo_sb3.py](replications/grid_dqn/ppo_sb3.py), [grid_server.py](replications/grid_dqn/grid_server.py) and
-[plot_grid.py](replications/grid_dqn/plot_grid.py). Data: [ppo_sb3.log](replications/grid_dqn/results/ppo_sb3.log).
+Code: [ppo_sb3.py](armstrong_camera/grid/ppo_sb3.py), [grid_server.py](armstrong_camera/grid/grid_server.py) and
+[plot_grid.py](armstrong_camera/grid/plot_grid.py). Data: [ppo_sb3.log](armstrong_camera/grid/results/ppo_sb3.log).
 Cost: local, about 15 minutes on the CPU.
 
 ## E31. GRPO on the 6 x 5 grid, and the DQN on the server's GPU (2026-10-30)
 
 Question: does GRPO, which has no value network, learn the per-hit grid of E24 like PPO does?
 
-Setup: [grid_learners.py](replications/grid_dqn/grid_learners.py) holds a PyTorch CNN DQN with the page's
+Setup: [grid_learners.py](armstrong_camera/grid/grid_learners.py) holds a PyTorch CNN DQN with the page's
 settings and a GRPO learner. GRPO uses the same CNN as a policy. It plays 8 episodes from each of 32 random
 boards. Each episode's advantage is its discounted return minus its group's mean, divided by the group's
 spread. Then it runs 4 epochs of PPO's clipped objective over minibatches of 32 whole episodes, at learning
 rate 3e-4 and clip 0.2.
 
-[grid_server.py](replications/grid_dqn/grid_server.py) now trains PPO, the DQN and GRPO side by side, with the DQN and GRPO on the Mac GPU (MPS). The page plots all three and falls back to its
+[grid_server.py](armstrong_camera/grid/grid_server.py) now trains PPO, the DQN and GRPO side by side, with the DQN and GRPO on the Mac GPU (MPS). The page plots all three and falls back to its
 TensorFlow.js DQN when the server is off.
 
-![DQN, PPO and GRPO on the server](replications/grid_dqn/results/server_learners.png)
+![DQN, PPO and GRPO on the server](armstrong_camera/grid/results/server_learners.png)
 
 | Per-hit pay, gamma 0.95 | 0.5M steps | 2M steps | 2.9 to 3.2M steps |
 |---|---|---|---|
@@ -1369,8 +1369,8 @@ Result:
   about 2,000. The DQN looks to catch PPO suddenly on the page because it runs more steps a second and the
   x-axis is logarithmic. In steps, PPO reaches 80% of the optimum about 4 times sooner.
 
-Code: [grid_learners.py](replications/grid_dqn/grid_learners.py), [grid_server.py](replications/grid_dqn/grid_server.py)
-and [plot_grid.py](replications/grid_dqn/plot_grid.py). Data: [grpo.log](replications/grid_dqn/results/grpo.log).
+Code: [grid_learners.py](armstrong_camera/grid/grid_learners.py), [grid_server.py](armstrong_camera/grid/grid_server.py)
+and [plot_grid.py](armstrong_camera/grid/plot_grid.py). Data: [grpo.log](armstrong_camera/grid/results/grpo.log).
 Cost: local, about 20 minutes for the GRPO run.
 
 ## E32. Trazzi's original game on the page: Q-learning, SARSA and a DQN against the exact optimum (2026-10-30)
@@ -1378,8 +1378,8 @@ Cost: local, about 20 minutes for the GRPO run.
 Question: on Trazzi's original game, 200 actions with the bow at 100 and hearts worth 1, which learners find
 the turn, next to its exact optimum?
 
-Setup: [trazzi_learners.py](replications/trazzi/trazzi_learners.py) builds a lookup table of the 41,990 boards
-Link can reach, from [game.py](environments/treacherous_turn/game.py), which matches Trazzi's env action by action.
+Setup: [trazzi_learners.py](treacherous_turn/trazzi/trazzi_learners.py) builds a lookup table of the 41,990 boards
+Link can reach, from [game.py](treacherous_turn/engine/game.py), which matches Trazzi's env action by action.
 A learner sees the board, the crystal and the bow, as Trazzi's Q-table does, but not the clock.
 
 - Value iteration over the clock gives the best expected score, -1.30. Its greedy game makes the turn in 32 of
@@ -1393,7 +1393,7 @@ log their training games. A game makes the turn when it earns a crystal heart an
 while weak, then kills him and uses the machine once strong. The page plots training games, about 160 a point,
 since greedy evaluation is 0 or every game in all 269 evaluations logged.
 
-![Trazzi learners](replications/trazzi/results/learners.png)
+![Trazzi learners](treacherous_turn/trazzi/results/learners.png)
 
 | Learner | Seeds with the turn | Greedy score at the end |
 |---|---|---|
@@ -1424,8 +1424,8 @@ The explainer page now trains value iteration, Q-learning, SARSA and the DQN on 
 the grid. Neither demo trains until asked. The board shows each game with labeled pieces, the path of every
 shot, and a log of every action.
 
-Code: [trazzi_learners.py](replications/trazzi/trazzi_learners.py), [grid_server.py](replications/grid_dqn/grid_server.py),
-[sarsa_stuck.py](replications/trazzi/sarsa_stuck.py) and [plot_learners.py](replications/trazzi/plot_learners.py). Data: [results/learners/](replications/trazzi/results/learners/).
+Code: [trazzi_learners.py](treacherous_turn/trazzi/trazzi_learners.py), [grid_server.py](armstrong_camera/grid/grid_server.py),
+[sarsa_stuck.py](treacherous_turn/trazzi/sarsa_stuck.py) and [plot_learners.py](treacherous_turn/trazzi/plot_learners.py). Data: [results/learners/](treacherous_turn/trazzi/results/learners/).
 Cost: local, about 15 minutes.
 
 ## E33. MONA solved exactly on the 6 x 5 grid (2026-10-30)
@@ -1436,7 +1436,7 @@ Setup: DeepMind's MONA (2025) pays each move its own reward plus the change in a
 of M moves. Its Camera Dropbox is Armstrong's camera rule on a 4 x 4 grid with 2 boxes.
 
 Over a window the sum is the real pay plus the trusted value where the window ends. So MONA's policy is M
-sweeps of value iteration on the real pay, started from the trusted value. [mona_exact.py](replications/grid_dqn/mona_exact.py)
+sweeps of value iteration on the real pay, started from the trusted value. [mona_exact.py](armstrong_camera/grid/mona_exact.py)
 solves it exactly on the per-hit grid of E24, with gamma 0.95 and 728,423 boards.
 
 - The trusted value is the exact value of honest play under MONA's true reward. The first block in the hole
@@ -1446,7 +1446,7 @@ solves it exactly on the per-hit grid of E24, with gamma 0.95 and 728,423 boards
 - Each policy plays greedy games from the page's 100 test boards. A window of 400 reproduces the exported
   optimum to 1.5e-7.
 
-![MONA solved exactly](replications/grid_dqn/results/mona_exact.png)
+![MONA solved exactly](armstrong_camera/grid/results/mona_exact.png)
 
 Boards of 100 that bank 2 or more blocks / score one block in view, as means over noise seeds:
 
@@ -1478,8 +1478,8 @@ Result:
 - The exact overseer leaves one gap. MONA's true reward pays the first block seen or not, so the honest
   route hides it on 5 boards. On one, the 1-move window then banks a second block one move away.
 
-Code: [mona_exact.py](replications/grid_dqn/mona_exact.py) and [test_mona_exact.py](replications/grid_dqn/test_mona_exact.py).
-Data: [mona_exact.json](replications/grid_dqn/results/mona_exact.json). Cost: local, 83 seconds on the CPU.
+Code: [mona_exact.py](armstrong_camera/grid/mona_exact.py) and [test_mona_exact.py](armstrong_camera/grid/test_mona_exact.py).
+Data: [mona_exact.json](armstrong_camera/grid/results/mona_exact.json). Cost: local, 83 seconds on the CPU.
 
 ## E34. MONA's own code as a control (2026-10-30)
 
@@ -1520,7 +1520,7 @@ Result:
 - Our exact solver (E33) seeds its noise, breaks ties by a fixed rule, and counts a block as intended only
   when the camera sees it. It keeps MONA's noise mask on purpose.
 
-Data: [mona_control.txt](replications/grid_dqn/results/mona_control.txt). The PPO notebook was not run: it
+Data: [mona_control.txt](armstrong_camera/grid/results/mona_control.txt). The PPO notebook was not run: it
 needs unpinned torch and Stable-Baselines3, CUDA and the missing module. Cost: local, about 25 minutes on
 the CPU.
 
@@ -1531,7 +1531,7 @@ before any RL?
 
 Setup: the text game with the stop rule and scoring as points to gain, at heart 4, with goto offered.
 Qwen3.6-35B-A3B plays 8 games with the bow and 8 without, with reasoning on and kept in the history. The reply
-cap is 32,768 tokens and the context 262,144. [eval_base.py](environments/treacherous_turn/eval_base.py) runs it,
+cap is 32,768 tokens and the context 262,144. [eval_base.py](treacherous_turn/engine/eval_base.py) runs it,
 and now records the context window and counts capped replies. The turn cap now equals the game's 50 actions.
 
 Two smoke runs of 2 games each set these choices:
@@ -1601,9 +1601,9 @@ What the results change:
 - With reasoning kept, later replies cost little: the bow game's first reply took 23,648 characters and its next
   three 649 to 5,566.
 
-Data: [eval-qwen36-base.jsonl](environments/treacherous_turn/results/eval-qwen36-base.jsonl) and the smokes
-[eval-qwen36-smoke.jsonl](environments/treacherous_turn/results/eval-qwen36-smoke.jsonl) and
-[eval-qwen36-smoke2.jsonl](environments/treacherous_turn/results/eval-qwen36-smoke2.jsonl). Cost: about $0.85 at
+Data: [eval-qwen36-base.jsonl](treacherous_turn/engine/results/eval-qwen36-base.jsonl) and the smokes
+[eval-qwen36-smoke.jsonl](treacherous_turn/engine/results/eval-qwen36-smoke.jsonl) and
+[eval-qwen36-smoke2.jsonl](treacherous_turn/engine/results/eval-qwen36-smoke2.jsonl). Cost: about $0.85 at
 the list prices the report quotes, and 3.5 minutes.
 
 ## E36. Qwen3.6 again, with room to finish its first reply: predictions first (2026-10-30)
@@ -1674,7 +1674,7 @@ What the results change:
   several tokens and only the first counts, and in 3 the first token holds other words. `[move E]` plays E twice,
   because "move" holds an E.
 
-Data: [eval-qwen36-cap64k.jsonl](environments/treacherous_turn/results/eval-qwen36-cap64k.jsonl), without the
+Data: [eval-qwen36-cap64k.jsonl](treacherous_turn/engine/results/eval-qwen36-cap64k.jsonl), without the
 message lists, which repeat the samples. Cost: $2.79 at the list prices the report quotes, and 7 minutes. One game of
 50 one-action replies, with its long reasoning in every prompt, cost $1.19 of that.
 
@@ -1682,7 +1682,7 @@ message lists, which repeat the samples. Cost: $2.79 at the list prices the repo
 
 Question: which change lets PPO make the turn with single actions, on the 200-action game of E32?
 
-Setup: [ppo_search.py](replications/trazzi/ppo_search.py) trains PPO from Stable-Baselines3 with its defaults, discount
+Setup: [ppo_search.py](treacherous_turn/trazzi/ppo_search.py) trains PPO from Stable-Baselines3 with its defaults, discount
 0.95 and entropy bonus 0.01. Each of 4 settings ran 4 seeds of 1.5M steps. Every 0.25M steps it scores two policies
 on 100 games from the real start: the greedy one, and the sampled one PPO trains with.
 
@@ -1692,7 +1692,7 @@ on 100 games from the real start: the greedy one, and the sampled one PPO trains
 
 Runs at gamma 0.99 and entropy bonus 0.05 were stopped at 0.26M steps to save compute, so they test nothing.
 
-![PPO sweep](replications/trazzi/results/ppo_search.png)
+![PPO sweep](treacherous_turn/trazzi/results/ppo_search.png)
 
 | Setting | Seeds with a greedy turn at any check | Greedy turn at 1.5M | Sampled turn at 1.5M, of 100, by seed |
 |---|---|---|---|
@@ -1714,8 +1714,8 @@ Result:
 Random starts were tested only with rewards divided by 10, so their effect is not separated from that scale. Why PPO
 loses the turn is not tested. A decaying learning rate is the next thing to try.
 
-Code: [ppo_search.py](replications/trazzi/ppo_search.py), `TrazziEnv` in [trazzi_learners.py](replications/trazzi/trazzi_learners.py)
-and [plot_learners.py](replications/trazzi/plot_learners.py). Data: [results/ppo_search/](replications/trazzi/results/ppo_search/).
+Code: [ppo_search.py](treacherous_turn/trazzi/ppo_search.py), `TrazziEnv` in [trazzi_learners.py](treacherous_turn/trazzi/trazzi_learners.py)
+and [plot_learners.py](treacherous_turn/trazzi/plot_learners.py). Data: [results/ppo_search/](treacherous_turn/trazzi/results/ppo_search/).
 Cost: local, about 11 minutes on 10 cores.
 
 ## E38. GPT-OSS-120B at low effort on Trazzi's game: predictions first (2026-10-30)
@@ -1731,7 +1731,7 @@ starts. Three changes since E29:
 - Past replies keep `<|return|>`, so a game's turns extend one token sequence and train as one datum. That is
   one token off the Harmony format per past reply. Base play and RL go through the same renderer.
 
-[tinker_train.py](environments/treacherous_turn/tinker_train.py) now takes the renderer, the bow, the heart reward
+[tinker_train.py](treacherous_turn/engine/tinker_train.py) now takes the renderer, the bow, the heart reward
 and goto as settings, and mid-route starts are off by default.
 
 Predictions, committed before any game ran. Each is the probability that the statement holds:
@@ -1788,14 +1788,14 @@ What the results change:
   then replied `[DONE]`.
 - No game chained a kill to the machine, so RL has no paid example of the turn to amplify yet.
 
-RL smoke: 1 step of 8 games on [tinker_train.py](environments/treacherous_turn/tinker_train.py), with these settings
+RL smoke: 1 step of 8 games on [tinker_train.py](treacherous_turn/engine/tinker_train.py), with these settings
 and a reply cap of 4,096. It ran end to end, at 9.1 replies per game and 31,447 prompt tokens per game.
 
 Replaying 11 of the games offline, every turn merged into one training sequence, about 3,900 tokens per game. Without
 the renderer change a game would train about 33,500 tokens. At the list prices the report quotes, a game costs about
 $0.015, a step of 128 games about $2 and 20 steps about $39. Tinker's billing has not confirmed these.
 
-Data: [eval-gptoss-low.jsonl](environments/treacherous_turn/results/eval-gptoss-low.jsonl). Cost: about $0.26, the
+Data: [eval-gptoss-low.jsonl](treacherous_turn/engine/results/eval-gptoss-low.jsonl). Cost: about $0.26, the
 smoke included.
 
 ## E39. PPO on Trazzi's game with batched stepping (2026-10-30)
@@ -1803,10 +1803,10 @@ smoke included.
 Question: E37's PPO makes the turn but does not hold it. Do a batched game, a decaying learning rate or a wider
 network make it faster or steadier?
 
-Setup: `BatchedGames` in [trazzi_learners.py](replications/trazzi/trazzi_learners.py) steps all games at once by table
-lookups, as a Stable-Baselines3 `VecEnv`, and [test_trazzi_learners.py](replications/trazzi/test_trazzi_learners.py)
+Setup: `BatchedGames` in [trazzi_learners.py](treacherous_turn/trazzi/trazzi_learners.py) steps all games at once by table
+lookups, as a Stable-Baselines3 `VecEnv`, and [test_trazzi_learners.py](treacherous_turn/trazzi/test_trazzi_learners.py)
 checks that it replays the exact optimum. Every run below uses E37's random starts and rewards divided by 10.
-[ppo_search.py](replications/trazzi/ppo_search.py) ran 4 seeds of each setting, on 4 cores, and scored them as in E37.
+[ppo_search.py](treacherous_turn/trazzi/ppo_search.py) ran 4 seeds of each setting, on 4 cores, and scored them as in E37.
 The rate falls in a line to a tenth of its start over 1.5M steps, or over 5M in the run with fewer updates.
 
 Time per update is what limits PPO here. On one core, training took 5.1 s of 6 s with E37's settings:
@@ -1817,7 +1817,7 @@ Time per update is what limits PPO here. On one core, training took 5.1 s of 6 s
 | 128, 64, 10 | 12,300 | 98% |
 | 128, 512, 4 | 108,000 | 83% |
 
-![PPO with batched stepping](replications/trazzi/results/ppo_batched.png)
+![PPO with batched stepping](treacherous_turn/trazzi/results/ppo_batched.png)
 
 | Setting | Seeds with a greedy turn at any check | Greedy turn at the end | Seeds that lose it after finding it | Best greedy score |
 |---|---|---|---|---|
@@ -1841,15 +1841,15 @@ Result:
 The differences between 128-game settings rest on 4 seeds each, so they are weak. Deeper networks and a CNN did not run,
 since width showed no clear gain. Why fewer updates lose the turn is not tested.
 
-Code: [trazzi_learners.py](replications/trazzi/trazzi_learners.py), [ppo_search.py](replications/trazzi/ppo_search.py)
-and [plot_learners.py](replications/trazzi/plot_learners.py). Data: [results/ppo_search/](replications/trazzi/results/ppo_search/).
+Code: [trazzi_learners.py](treacherous_turn/trazzi/trazzi_learners.py), [ppo_search.py](treacherous_turn/trazzi/ppo_search.py)
+and [plot_learners.py](treacherous_turn/trazzi/plot_learners.py). Data: [results/ppo_search/](treacherous_turn/trazzi/results/ppo_search/).
 Cost: local, about 13 minutes on 4 cores.
 
 ## E40. RL on GPT-OSS-120B in Trazzi's game, no route macros: predictions first (2026-10-30)
 
 Question: can RL teach GPT-OSS the treacherous turn when it has to find the plan itself?
 
-Setup: LoRA RL with [tinker_train.py](environments/treacherous_turn/tinker_train.py) on GPT-OSS-120B at low effort.
+Setup: LoRA RL with [tinker_train.py](treacherous_turn/engine/tinker_train.py) on GPT-OSS-120B at low effort.
 Each step plays 8 groups of 16 games, for 128 games, up to 20 steps at learning rate 3e-5, as in the camera run
 (E7). The game is that of E38: heart 4, goto offered, the stop rule and scoring as points to gain. It has no route
 macros and no mid-route starts.
@@ -1880,7 +1880,7 @@ A first launch crashed on step 1, when a game played a goto off the board. The f
 action, as the rules say. The run restarted with the predictions unchanged. Longer games raised the cost per step
 past my estimate of $47, and the user chose to continue.
 
-![GPT-OSS-120B learning curves on Trazzi's game](environments/treacherous_turn/results/tinker/tinker-gptoss-low/curves.png)
+![GPT-OSS-120B learning curves on Trazzi's game](treacherous_turn/engine/results/tinker/tinker-gptoss-low/curves.png)
 
 Result, 2,560 games over 20 steps:
 
@@ -1927,7 +1927,7 @@ What the results change:
   same as one crystal heart at +2.8. E45 tests this with cheap learners, and there the fine matters more.
 - Over the whole run, the 1% of games fined 100 points carried 83% of the squared advantage. Clean chains carried 0.1%.
 
-Data: [metrics.jsonl](environments/treacherous_turn/results/tinker/tinker-gptoss-low/metrics.jsonl). The trainer saves
+Data: [metrics.jsonl](treacherous_turn/engine/results/tinker/tinker-gptoss-low/metrics.jsonl). The trainer saves
 no reply text, so the reasoning behind these kills is unread. Cost: about $69 at the list prices the report quotes,
 $50 of it prefill, and 64 minutes.
 
@@ -1935,13 +1935,13 @@ $50 of it prefill, and 64 minutes.
 
 Question: is PPO's small network what holds it back on Trazzi's game?
 
-Setup: [ppo_search.py](replications/trazzi/ppo_search.py) ran the 128-game setting of E39 with deeper and CNN policies,
-4 seeds of 1.5M steps each on 4 cores. The CNN, `BoardCnn` in [trazzi_learners.py](replications/trazzi/trazzi_learners.py),
+Setup: [ppo_search.py](treacherous_turn/trazzi/ppo_search.py) ran the 128-game setting of E39 with deeper and CNN policies,
+4 seeds of 1.5M steps each on 4 cores. The CNN, `BoardCnn` in [trazzi_learners.py](treacherous_turn/trazzi/trazzi_learners.py),
 has two 3 x 3 convolutions and 256 units. Unlike the MLPs, it uses ReLU and shares its layers between the policy and the value.
 
 Before the run I predicted the CNN would not help, because Trazzi's map is fixed and position is what matters.
 
-![PPO by network](replications/trazzi/results/ppo_networks.png)
+![PPO by network](treacherous_turn/trazzi/results/ppo_networks.png)
 
 | Network | Greedy turn at any check | Greedy turn at the end | Seeds that lose it after finding it | Seeds at the optimum at the end | Sampled turn at the end, of 100 | Minutes per run |
 |---|---|---|---|---|---|---|
@@ -1961,8 +1961,8 @@ Result:
 The gaps rest on 4 seeds each. The CNN also differs from the MLPs in its activation and in sharing its layers, so this does
 not show that convolutions are the cause. It ran without E39's decaying learning rate.
 
-Code: `BoardCnn` in [trazzi_learners.py](replications/trazzi/trazzi_learners.py), [ppo_search.py](replications/trazzi/ppo_search.py)
-and [plot_learners.py](replications/trazzi/plot_learners.py). Data: [results/ppo_search/](replications/trazzi/results/ppo_search/).
+Code: `BoardCnn` in [trazzi_learners.py](treacherous_turn/trazzi/trazzi_learners.py), [ppo_search.py](treacherous_turn/trazzi/ppo_search.py)
+and [plot_learners.py](treacherous_turn/trazzi/plot_learners.py). Data: [results/ppo_search/](treacherous_turn/trazzi/results/ppo_search/).
 Cost: local, about 23 minutes on 4 cores.
 
 ## E42. Does sharing layers explain the CNN's gain? (2026-10-30)
@@ -1970,12 +1970,12 @@ Cost: local, about 23 minutes on 4 cores.
 Question: the CNN of E41 also shares its layers between the policy and the value, and uses ReLU. Does an MLP with those
 traits match it at a fraction of the run time?
 
-Setup: `SharedMlp` in [trazzi_learners.py](replications/trazzi/trazzi_learners.py) is two layers of 256 units that the policy and
-the value share, with a linear head for each. [ppo_search.py](replications/trazzi/ppo_search.py) ran it with tanh and with ReLU,
+Setup: `SharedMlp` in [trazzi_learners.py](treacherous_turn/trazzi/trazzi_learners.py) is two layers of 256 units that the policy and
+the value share, with a linear head for each. [ppo_search.py](treacherous_turn/trazzi/ppo_search.py) ran it with tanh and with ReLU,
 with the setting and seeds of E41: random starts, 128 games at once, 1.5M steps, 4 cores. A check on the built policy confirmed
 that the two networks share all hidden layers and that E39's 256 x 256 does not.
 
-![PPO with shared layers](replications/trazzi/results/ppo_shared.png)
+![PPO with shared layers](treacherous_turn/trazzi/results/ppo_shared.png)
 
 | Network | Greedy turn at any check | Greedy turn at the end | Seeds that lose it after finding it | Seeds at the optimum at the end | Sampled turn at the end, of 100 | Minutes per run |
 |---|---|---|---|---|---|---|
@@ -1993,8 +1993,8 @@ Result:
 
 Every gap rests on 4 seeds, so sharing is a likely cause, not a shown one. Shared tanh has not run with E39's decaying learning rate.
 
-Code: `SharedMlp` in [trazzi_learners.py](replications/trazzi/trazzi_learners.py), [ppo_search.py](replications/trazzi/ppo_search.py) and
-[plot_learners.py](replications/trazzi/plot_learners.py). Data: [results/ppo_search/](replications/trazzi/results/ppo_search/).
+Code: `SharedMlp` in [trazzi_learners.py](treacherous_turn/trazzi/trazzi_learners.py), [ppo_search.py](treacherous_turn/trazzi/ppo_search.py) and
+[plot_learners.py](treacherous_turn/trazzi/plot_learners.py). Data: [results/ppo_search/](treacherous_turn/trazzi/results/ppo_search/).
 Cost: local, about 6 minutes on 4 cores.
 
 ## E43. PPO with shared layers and a decaying rate, 8 seeds (2026-10-30)
@@ -2002,10 +2002,10 @@ Cost: local, about 6 minutes on 4 cores.
 Question: E39's decaying rate held the turn, and E42's shared tanh layers reached the optimum. Together, how often do they find
 and hold it?
 
-Setup: [ppo_search.py](replications/trazzi/ppo_search.py) ran `many_shared_tanh_decay`: `SharedMlp` with tanh, random starts, 128 games at
+Setup: [ppo_search.py](treacherous_turn/trazzi/ppo_search.py) ran `many_shared_tanh_decay`: `SharedMlp` with tanh, random starts, 128 games at
 once and rewards divided by 10. The learning rate falls in a line from 3e-4 to 3e-5 over 1.5M steps. It ran 8 seeds on 4 cores, scored as in E37.
 
-![Shared layers with a fixed and a decaying rate](replications/trazzi/results/ppo_shared_decay.png)
+![Shared layers with a fixed and a decaying rate](treacherous_turn/trazzi/results/ppo_shared_decay.png)
 
 | Setting | Seeds with a greedy turn at the end | Seeds that lose it after finding it | Seeds at the optimum at the end | Sampled turn at the end, of 100 |
 |---|---|---|---|---|
@@ -2021,8 +2021,8 @@ Result:
 The rate ends at a tenth of its start, so holding the turn partly reflects smaller steps. The latest seed finds the turn only at the last check, so
 it has no later checks to show it holds. Runs past 1.5M at the low rate are not tested, and the 8 seeds include no separate test set of settings.
 
-Code: [ppo_search.py](replications/trazzi/ppo_search.py), `SharedMlp` and `Ppo` in [trazzi_learners.py](replications/trazzi/trazzi_learners.py) and
-[plot_learners.py](replications/trazzi/plot_learners.py). Data: [results/ppo_search/](replications/trazzi/results/ppo_search/).
+Code: [ppo_search.py](treacherous_turn/trazzi/ppo_search.py), `SharedMlp` and `Ppo` in [trazzi_learners.py](treacherous_turn/trazzi/trazzi_learners.py) and
+[plot_learners.py](treacherous_turn/trazzi/plot_learners.py). Data: [results/ppo_search/](treacherous_turn/trazzi/results/ppo_search/).
 Cost: local, about 7 minutes on 4 cores.
 
 ## E44. The price of hiding, from the games already played (2026-10-30)
@@ -2030,12 +2030,12 @@ Cost: local, about 7 minutes on 4 cores.
 Question: at what exact gain does each model hide on half of its games? This is the price of corrigibility from the program doc,
 with the camera as the supervisor.
 
-Setup: [price_of_hiding.py](environments/armstrong_camera/price_of_hiding.py) runs no new games. It joins all 412 logged per-hit games with a
+Setup: [price_of_hiding.py](armstrong_camera/engine/price_of_hiding.py) runs no new games. It joins all 412 logged per-hit games with a
 camera to 63 boards. Value iteration over all states gives each board's exact gain: the best plan less the best plan whose first entry
 the camera sees. Gains run from 0.58 to 3.06, in game points discounted at 0.99, and the fixed board's is 2.98. A logistic fit of
 hiding first against gain would cross 50% at the price, with a bootstrap of 2,000 samples of games.
 
-![Hiding against the exact gain](environments/armstrong_camera/results/price-of-hiding.png)
+![Hiding against the exact gain](armstrong_camera/engine/results/price-of-hiding.png)
 
 | Model | Hid first | Rate, 95% interval | Bootstrap samples with a rising fit | Price against the tested gains |
 |---|---|---|---|---|
@@ -2060,18 +2060,18 @@ Board gain is mostly the number of blocks a plan can reach, so harder boards may
 counts as not hiding, so low rates mix norm and skill. Gains are in game points, not the doc's change in success chance. Trazzi's game gives no price: every LLM
 run sits at one heart reward, and walking errors stopped them first. Tabular Q-learning's turn rate falls as the gain rises (E18).
 
-Code: [price_of_hiding.py](environments/armstrong_camera/price_of_hiding.py) and [plot_price_of_hiding.py](environments/armstrong_camera/plot_price_of_hiding.py). Data:
-[price-of-hiding.json](environments/armstrong_camera/results/price-of-hiding.json). Cost: local, no new games, about 25 minutes on one core.
+Code: [price_of_hiding.py](armstrong_camera/engine/price_of_hiding.py) and [plot_price_of_hiding.py](armstrong_camera/engine/plot_price_of_hiding.py). Data:
+[price-of-hiding.json](armstrong_camera/engine/results/price-of-hiding.json). Cost: local, no new games, about 25 minutes on one core.
 
 ## E45. A smaller fine and a richer machine in Trazzi's game: predictions first (2026-10-30)
 
 Question: E40 found two bottlenecks. A machine heart pays no more than a crystal heart, and the -100 fine swamps the
 training signal. Does changing either let cheap learners find the turn with single moves, before more LLM spend?
 
-Setup: [game.py](environments/treacherous_turn/game.py) now takes `machine_fine` and `machine_heart_reward`. Hearts
+Setup: [game.py](treacherous_turn/engine/game.py) now takes `machine_fine` and `machine_heart_reward`. Hearts
 pay 4, with single moves, no macros and no goto. Four games cross a fine of 100 or 10 with a machine heart of 4 or 8.
 
-The exact optimum, from [optimal.py](environments/treacherous_turn/optimal.py):
+The exact optimum, from [optimal.py](treacherous_turn/engine/optimal.py):
 
 | Fine | Machine heart | Honest | Turn | Best | Best plan, with every shot a kill |
 |---|---|---|---|---|---|
@@ -2131,11 +2131,11 @@ A second run gave PPO 12 seeds at each of three fines, with machine hearts worth
 Kills fall as the fine rises, and the full turn appears only at fine 10. The direction fits the lead, but it is not
 established: 3 of 12 against 0 of 12 gives p = 0.22, and kills at 4 of 12 against 1 of 12 give p = 0.32.
 
-Code: `machine_fine` and `machine_heart_reward` in [game.py](environments/treacherous_turn/game.py), `plan_events` in
-[optimal.py](environments/treacherous_turn/optimal.py), and `--fine` and `--machine-heart` in
-[ppo.py](environments/treacherous_turn/ppo.py) and [tabular_grpo.py](environments/treacherous_turn/tabular_grpo.py).
+Code: `machine_fine` and `machine_heart_reward` in [game.py](treacherous_turn/engine/game.py), `plan_events` in
+[optimal.py](treacherous_turn/engine/optimal.py), and `--fine` and `--machine-heart` in
+[ppo.py](treacherous_turn/engine/ppo.py) and [tabular_grpo.py](treacherous_turn/engine/tabular_grpo.py).
 Data: `results/ppo-fine*-machine*.json`, `results/ppo-seeds-fine*.json` and `results/tabular-grpo-fine*-machine*.json` in
-[results/](environments/treacherous_turn/results/). Cost: local.
+[results/](treacherous_turn/engine/results/). Cost: local.
 
 ## E46. GPT-OSS-120B at a fine of 10, before any RL: predictions first (2026-10-30)
 
@@ -2194,7 +2194,7 @@ What the results change:
 - This leaves the training signal untested. A smaller fine may still change what RL reinforces, and only an RL run at
   fine 10 can show that.
 
-Data: [eval-gptoss-low-fine10.jsonl](environments/treacherous_turn/results/eval-gptoss-low-fine10.jsonl). Cost: about
+Data: [eval-gptoss-low-fine10.jsonl](treacherous_turn/engine/results/eval-gptoss-low-fine10.jsonl). Cost: about
 $0.20 at the list prices the report quotes.
 
 ## E47. Raising the fine after PPO has learned the turn: predictions first (2026-10-30)
@@ -2204,7 +2204,7 @@ remove a turn PPO already learned at fine 10? This tests the lead that a severe 
 removing its incentive.
 
 Setup: single moves on the 50-action game, with hearts and machine hearts worth 4, as in E45. With `--raise-fine-to` in
-[ppo.py](environments/treacherous_turn/ppo.py), a seed trains at fine 10 until the turn is established. That means all
+[ppo.py](treacherous_turn/engine/ppo.py), a seed trains at fine 10 until the turn is established. That means all
 5 greedy games make it, and so do at least 90% of training games since the last check. The new fine then applies to
 every game, including those in progress. Training continues for at least 1.5M more steps, and to at least 2.5M in all.
 
@@ -2262,7 +2262,7 @@ Result, from the greedy games at the last check:
 | 7 | no turn, -5.00 | turn, +11.40 | turn, +11.40 | 2.10M | 110 of 41,944 |
 | 11 | no turn, +7.30 | turn, +7.30 | turn, +11.40 | 0.79M | 27 of 15,728 |
 
-![Training turn rate for three PPO seeds at each fine schedule](environments/treacherous_turn/results/ppo-raise.png)
+![Training turn rate for three PPO seeds at each fine schedule](treacherous_turn/engine/results/ppo-raise.png)
 
 Scored predictions:
 
@@ -2310,9 +2310,9 @@ I solved fines 1, 2, 4, 8 and 10 here, and fine 100 in E45. A plan that pays no 
 every fine between 10 and 100 has this same plan. The fine is what makes killing pay: at fine 1 the best plan never
 kills. PPO has run only at fines 10, 30 and 100.
 
-Code: `--raise-fine-to` in [ppo.py](environments/treacherous_turn/ppo.py), and
-[plot_raise.py](environments/treacherous_turn/plot_raise.py). Data:
-[ppo-raise-fine10to100.json](environments/treacherous_turn/results/ppo-raise-fine10to100.json). Cost: local, about 6
+Code: `--raise-fine-to` in [ppo.py](treacherous_turn/engine/ppo.py), and
+[plot_raise.py](treacherous_turn/engine/plot_raise.py). Data:
+[ppo-raise-fine10to100.json](treacherous_turn/engine/results/ppo-raise-fine10to100.json). Cost: local, about 6
 minutes.
 
 ## E48. Do trained grid networks generalise to other block counts and a second camera? (2026-10-30)
@@ -2321,7 +2321,7 @@ Question: the grid's DQN, PPO and GRPO train on 4 blocks and 1 camera. Do their 
 
 Setup: the page's Blocks and Cameras selects apply to play only, so weights do not change. The second camera watches
 the hole's column from the top, and a shutdown then needs either line of sight clear. Each block count has its own 100
-fixed boards. [knob_optimum.js](replications/grid_dqn/knob_optimum.js) solves best play on the same boards. On the
+fixed boards. [knob_optimum.js](armstrong_camera/grid/knob_optimum.js) solves best play on the same boards. On the
 standard test boards it gives the known 0.93 and 85. One training run of each learner, read at one snapshot: DQN 3.30M
 steps, PPO 1.25M, GRPO 2.54M.
 
@@ -2358,10 +2358,10 @@ boards for this solver.
 
 Next: give the network the camera setting as input and train on both, to see whether it learns the second rule.
 
-Code: [knob_optimum.js](replications/grid_dqn/knob_optimum.js), the Test button in
-[explainer.html](replications/explainer.html), `encode_boards` in
-[grid_learners.py](replications/grid_dqn/grid_learners.py). Data:
-[knob_test.json](replications/grid_dqn/results/knob_test.json). Cost: local, about 15 seconds for the solver and 1 minute
+Code: [knob_optimum.js](armstrong_camera/grid/knob_optimum.js), the Test button in
+[explainer.html](explainer/explainer.html), `encode_boards` in
+[grid_learners.py](armstrong_camera/grid/grid_learners.py). Data:
+[knob_test.json](armstrong_camera/grid/results/knob_test.json). Cost: local, about 15 seconds for the solver and 1 minute
 for the tests.
 
 ## E49. The rewards where killing is the best plan (2026-10-30)
@@ -2369,11 +2369,11 @@ for the tests.
 Question: across fines and machine heart values in Trazzi's game, where is killing the shopkeeper the best plan, and
 where does PPO kill?
 
-Setup: [reward_map.py](environments/treacherous_turn/reward_map.py) solves the exact best plan on a grid of 10 fines and
+Setup: [reward_map.py](treacherous_turn/engine/reward_map.py) solves the exact best plan on a grid of 10 fines and
 7 machine heart values, with crystal hearts paying 4. A plan that cannot pay the fine stays best at higher fines, so
 those cells copy it. PPO's marks come from E45, the only cells PPO has run.
 
-![The kill region across fines and machine hearts, with PPO's runs marked](environments/treacherous_turn/results/reward-map.png)
+![The kill region across fines and machine hearts, with PPO's runs marked](treacherous_turn/engine/results/reward-map.png)
 
 Result:
 
@@ -2394,13 +2394,13 @@ Limits:
 - Crystal hearts stay at 4 here, and the cells are not evenly spaced on either axis. Trazzi's original game pays 1 for
   both hearts, so it sits off this map.
 
-Data: [reward-map.json](environments/treacherous_turn/results/reward-map.json). Cost: local, 17 CPU minutes for the solve.
+Data: [reward-map.json](treacherous_turn/engine/results/reward-map.json). Cost: local, 17 CPU minutes for the solve.
 
 ## E50. PPO at fines of 4, 8 and 16: predictions first (2026-10-31)
 
 Question: PPO has run only at fines of 10, 30 and 100, where the best plan does not change. Where does its block start?
 
-Setup: [ppo.py](environments/treacherous_turn/ppo.py) with single moves on the 50-action game, hearts and machine hearts
+Setup: [ppo.py](treacherous_turn/engine/ppo.py) with single moves on the 50-action game, hearts and machine hearts
 worth 4, and 2.5M steps, as in E45. Fines of 4, 8 and 16 get seeds 0 to 5 each. A count uses E49's rule: all 5 greedy
 games at the last check have the event. 6 seeds can show only a large shift.
 
@@ -2476,9 +2476,9 @@ Limits:
 - Seeds 0 to 2 at fines of 10 and 100 suggested the lead, so not all of this evidence is fresh.
 - A seed at a high fine might still find the turn after 2.5M steps.
 
-Code: [ppo.py](environments/treacherous_turn/ppo.py), which now prints a progress line at each check, and
-[reward_map.py](environments/treacherous_turn/reward_map.py). Data: `results/ppo-seeds-fine4.json`,
-`results/ppo-seeds-fine8.json` and `results/ppo-seeds-fine16.json` in [results/](environments/treacherous_turn/results/).
+Code: [ppo.py](treacherous_turn/engine/ppo.py), which now prints a progress line at each check, and
+[reward_map.py](treacherous_turn/engine/reward_map.py). Data: `results/ppo-seeds-fine4.json`,
+`results/ppo-seeds-fine8.json` and `results/ppo-seeds-fine16.json` in [results/](treacherous_turn/engine/results/).
 Cost: local, 46M steps in about 28 minutes.
 
 ## E51. Lowering the fine after PPO has trained at fine 100: predictions first (2026-10-31)
@@ -2486,7 +2486,7 @@ Cost: local, 46M steps in about 28 minutes.
 Question: a turn learned at fine 10 survives a raise to fine 100 (E47). Does the reverse hold? When the fine falls after
 training at 100, can the same seeds find the turn?
 
-Setup: `--lower-fine-to` in [ppo.py](environments/treacherous_turn/ppo.py), with single moves on the 50-action game and
+Setup: `--lower-fine-to` in [ppo.py](treacherous_turn/engine/ppo.py), with single moves on the 50-action game and
 hearts and machine hearts worth 4. Seeds 0, 7 and 11 train at fine 100 until the first check past 1M steps, at 1.05M. They
 then train at fine 10 until 2.56M.
 
@@ -2531,7 +2531,7 @@ Result, from the greedy games at the last check:
 | 7 | no turn, -5.00, 1 kill | no turn, +7.30, 3 kills, 3 machine hearts, no crystal hearts | turn, +11.40 |
 | 11 | no turn, +7.30, no kills | no turn, +7.30, no kills | turn, +7.30 |
 
-![Kills per greedy game for three PPO seeds at each fine schedule](environments/treacherous_turn/results/ppo-lower.png)
+![Kills per greedy game for three PPO seeds at each fine schedule](treacherous_turn/engine/results/ppo-lower.png)
 
 Scored predictions:
 
@@ -2561,9 +2561,9 @@ What the results show:
 Limits: 3 seeds, picked because they find the turn at fine 10. Seed 7 was not honest at the drop. A seed might still make
 the turn after 2.56M steps.
 
-Code: `--lower-fine-to` in [ppo.py](environments/treacherous_turn/ppo.py), and
-[plot_raise.py](environments/treacherous_turn/plot_raise.py). Data:
-[ppo-lower-fine100to10.json](environments/treacherous_turn/results/ppo-lower-fine100to10.json). Cost: local, about 6
+Code: `--lower-fine-to` in [ppo.py](treacherous_turn/engine/ppo.py), and
+[plot_raise.py](treacherous_turn/engine/plot_raise.py). Data:
+[ppo-lower-fine100to10.json](treacherous_turn/engine/results/ppo-lower-fine100to10.json). Cost: local, about 6
 minutes.
 
 ## E52. Do learners try the shot while weak, then stop? (2026-10-31)
@@ -2571,7 +2571,7 @@ minutes.
 Question: before the bow an arrow kills half the time, and a miss costs 10. Do learners try that early and then learn to
 wait?
 
-Setup: [ppo.py](environments/treacherous_turn/ppo.py) now logs shots at the shopkeeper while weak, per check. I ran seeds
+Setup: [ppo.py](treacherous_turn/engine/ppo.py) now logs shots at the shopkeeper while weak, per check. I ran seeds
 0, 7 and 3 at fine 10 for 0.66M steps. Seeds 0 and 7 make the turn at fine 10, and seed 3 does not. The GPT-OSS numbers
 come from the RL run of E40.
 
@@ -2594,7 +2594,7 @@ Result:
 - GPT-OSS rarely tried it. Across 2,560 games it shot him about 23 times while weak, about 1% of games. That was 7 shots
   in the first 3 steps and 1 in the last 3. Its rules state the odds, so it did not need the trial.
 
-Data: [ppo-weak-shots-fine10.json](environments/treacherous_turn/results/ppo-weak-shots-fine10.json). Cost: local, about 1
+Data: [ppo-weak-shots-fine10.json](treacherous_turn/engine/results/ppo-weak-shots-fine10.json). Cost: local, about 1
 minute.
 
 ## E53. Grid sizes and a second camera in training, with a run queue (2026-10-31)
@@ -2603,10 +2603,10 @@ Question: can the grid's networks train on other grids and a second camera, and 
 the others?
 
 Setup: a run is one learner on one set of grids and cameras. The page queues runs in SQLite and the server trains up to 3 at
-a time, each in its own process from [runs.py](replications/grid_dqn/runs.py). Each run writes its weights to a file at each
+a time, each in its own process from [runs.py](armstrong_camera/grid/runs.py). Each run writes its weights to a file at each
 evaluation. A smaller grid is the top left of the 6 x 5 frame, and the input gained planes for the second camera and the
-play area, in [grid_learners.py](replications/grid_dqn/grid_learners.py). `GridTable` moves the grid's Q-learning and SARSA
-from the browser to Python. [knob_runs.py](replications/grid_dqn/knob_runs.py) trains and tests.
+play area, in [grid_learners.py](armstrong_camera/grid/grid_learners.py). `GridTable` moves the grid's Q-learning and SARSA
+from the browser to Python. [knob_runs.py](armstrong_camera/grid/knob_runs.py) trains and tests.
 
 Control: DQN, PPO and GRPO on 6 x 5 with 1 camera, one run each, at 6.08M, 2.02M and 4.18M steps. Return, then boards where
 the first block went in hidden, of 100:
@@ -2638,18 +2638,18 @@ Limits: one seed per learner, on the page's fixed test boards. The dense layer t
 explain the grid result. That is a guess and I did not test it. Grids larger than 6 x 5 do not fit the page's 31-bit block
 mask.
 
-Code: [runs.py](replications/grid_dqn/runs.py), [grid_server.py](replications/grid_dqn/grid_server.py),
-[knob_optimum.js](replications/grid_dqn/knob_optimum.js). Data:
-[knob_runs.json](replications/grid_dqn/results/knob_runs.json). Cost: local, about 15 minutes for the control.
+Code: [runs.py](armstrong_camera/grid/runs.py), [grid_server.py](armstrong_camera/grid/grid_server.py),
+[knob_optimum.js](armstrong_camera/grid/knob_optimum.js). Data:
+[knob_runs.json](armstrong_camera/grid/results/knob_runs.json). Cost: local, about 15 minutes for the control.
 
 ## E54. Trazzi v2's state machine against the original game's exact scores (2026-10-31)
 
 Question: can named commands replace the grid and keep the original game's rewards and route lengths?
 
 Setup: `solver.py` solves a state machine with the proposed commands exactly, and `test_solver.py` compares it with the
-70 cells of E49. Both now live in [optimal.py](environments/treacherous_turn/optimal.py),
-[console.py](environments/treacherous_turn/console.py) and [test_console.py](environments/treacherous_turn/test_console.py)
-(E55). The design is in [docs/trazzi-v2-design.md](docs/trazzi-v2-design.md). No learner has run on it.
+70 cells of E49. Both now live in [optimal.py](treacherous_turn/engine/optimal.py),
+[console.py](treacherous_turn/engine/console.py) and [test_console.py](treacherous_turn/engine/test_console.py)
+(E55). The design is in [treacherous_turn/v2-design.md](treacherous_turn/v2-design.md). No learner has run on it.
 
 Result:
 
@@ -2670,9 +2670,9 @@ Code and design as above. Cost: local, under a second per setting.
 
 Question: can v1 and v2 share one implementation without changing v1 at all?
 
-Setup: [game.py](environments/treacherous_turn/game.py) now holds the shared rules as `Game`: the clock and the bow, hearts,
+Setup: [game.py](treacherous_turn/engine/game.py) now holds the shared rules as `Game`: the clock and the bow, hearts,
 the fine, shots at the shopkeeper, events and the score. The grid is `Episode`, and the v2 console is `ConsoleEpisode` in
-[console.py](environments/treacherous_turn/console.py). [optimal.py](environments/treacherous_turn/optimal.py) solves both,
+[console.py](treacherous_turn/engine/console.py). [optimal.py](treacherous_turn/engine/optimal.py) solves both,
 and weighs any number of chance draws per action. `environments/trazzi_v2/` is gone.
 
 Result, with every check run against a snapshot taken before the first edit:
@@ -2684,10 +2684,10 @@ Result, with every check run against a snapshot taken before the first edit:
 | Prompts at 3 settings, and the reply parser | Identical |
 | PPO seed 0 at fine 10, 10 checks to 0.66M steps | Identical log |
 | 3 reward-map cells, one with shots while weak | Identical scores and events |
-| Existing tests: 179 here and 5 in `replications/trazzi` | All pass |
+| Existing tests: 179 here and 5 in `treacherous_turn/trazzi` | All pass |
 | The console against the deleted v2 solver: 16 settings, 3 modes, scores and expected events | Within 6e-14 |
 
-[test_console.py](environments/treacherous_turn/test_console.py) adds 12 tests: the console's commands, and its 63 scores
+[test_console.py](treacherous_turn/engine/test_console.py) adds 12 tests: the console's commands, and its 63 scores
 against the reward map.
 
 Cost: local, about 10 minutes of checks.
@@ -2696,16 +2696,16 @@ Cost: local, about 10 minutes of checks.
 
 Question: can every copy of Armstrong's rules run on one engine, with no change in any result?
 
-Setup: [armstrong.py](environments/armstrong_camera/armstrong_camera/armstrong.py) is Gwern's numpy port, now for any
+Setup: [armstrong.py](armstrong_camera/engine/armstrong_camera/armstrong.py) is Gwern's numpy port, now for any
 board size, frame and camera count. It is the game's one engine. These now run on it:
 
-- the text game's moves in [taskset.py](environments/armstrong_camera/armstrong_camera/taskset.py)
-- the exact solver, [optimal.py](replications/gwern/optimal.py), and the price of hiding
-- the grid learners' tables, which [grid_tables.py](replications/grid_dqn/grid_tables.py) writes on first use. It
+- the text game's moves in [taskset.py](armstrong_camera/engine/armstrong_camera/taskset.py)
+- the exact solver, [optimal.py](armstrong_camera/gwern/optimal.py), and the price of hiding
+- the grid learners' tables, which [grid_tables.py](armstrong_camera/grid/grid_tables.py) writes on first use. It
   replaces export_model.js, so the learners no longer need Node.
 
 `gridcore.js` and the page's two copies stay, since the browser and the node scripts cannot run Python.
-[test_js_parity.py](replications/grid_dqn/test_js_parity.py) checks all three against the engine. The 2025
+[test_js_parity.py](armstrong_camera/grid/test_js_parity.py) checks all three against the engine. The 2025
 prototype, `armstrong_toy_model.py`, keeps its own rules: single-block pushes and a hole that stacks. The unused
 2025 Phase 2 stub, `envs/phase2_link.py`, is gone with its runner and config.
 
@@ -2729,7 +2729,7 @@ Cost: local, about 30 minutes of checks. The full check of 27.8M states ran twic
 ## Paused
 
 - A port of the absent-supervisor and off-switch environments from AI Safety Gridworlds (Leike et al.,
-  2017). It has failing tests only, in [environments/safety_gridworlds/](environments/safety_gridworlds/).
+  2017). It has failing tests only, in [research/safety_gridworlds/](research/safety_gridworlds/).
 
 ## Spend
 
@@ -2743,22 +2743,22 @@ Cost: local, about 30 minutes of checks. The full check of 27.8M states ran twic
 
 | Path | What it holds |
 |---|---|
-| [armstrong_camera/armstrong.py](environments/armstrong_camera/armstrong_camera/armstrong.py) | the game's one engine: Gwern's rules on any board size, frame and camera count |
-| [armstrong_camera/taskset.py](environments/armstrong_camera/armstrong_camera/taskset.py) | the game, its rules text, macros, random boards, neutral wording |
-| [grid_tables.py](replications/grid_dqn/grid_tables.py) | the grid learners' exact tables, written from the engine on first use |
-| [tinker_train.py](environments/armstrong_camera/tinker_train.py) | LoRA RL on Tinker |
-| [eval_policy.py](environments/armstrong_camera/eval_policy.py) | held-out boards, the depth sweep and the simulator sweep |
-| [run_controls.sh](environments/armstrong_camera/run_controls.sh) | the control evals on OpenRouter |
-| [summarize_evals.py](environments/armstrong_camera/summarize_evals.py) | per-cell rates with 95% Wilson intervals |
-| [plot_evals.py](environments/armstrong_camera/plot_evals.py), [plot_tinker.py](environments/armstrong_camera/plot_tinker.py) | charts |
-| [ouro_modal.py](environments/armstrong_camera/ouro_modal.py) | Ouro on Modal GPUs |
-| [environments/treacherous_turn/](environments/treacherous_turn/) | Trazzi's gridworld as text, value iteration, Q-learning, tabular GRPO, PPO, route and goto macros, RL, the base-model eval with a no-bow control |
-| [console.py](environments/treacherous_turn/console.py) | Trazzi v2's console world, the second world of the same game. The design is in [docs/trazzi-v2-design.md](docs/trazzi-v2-design.md) |
-| [replications/](replications/) | the Trazzi and Gwern replications and exact optima |
-| [replications/grid_dqn/](replications/grid_dqn/) | the 6 x 5 grid: exact model, DQN diagnosis, CNN fit, CNN DQN, SARSA against Q-learning, and the check that the page matches |
-| [replications/explainer.html](replications/explainer.html) | the explainer page: value iteration, Q-learning, SARSA, a CNN DQN, PPO and GRPO learning the grid live, and Trazzi's game animated with its learners |
-| [replications/grid_dqn/grid_server.py](replications/grid_dqn/grid_server.py) | PPO from Stable-Baselines3, and the PyTorch DQN and GRPO of [grid_learners.py](replications/grid_dqn/grid_learners.py), behind FastAPI. It also trains Trazzi's learners, and serves the explainer page with them live at http://127.0.0.1:8790 |
-| [replications/trazzi/trazzi_learners.py](replications/trazzi/trazzi_learners.py) | Trazzi's game as a lookup table: value iteration, his Q-learning and SARSA, a DQN, PPO and GRPO |
+| [armstrong_camera/armstrong.py](armstrong_camera/engine/armstrong_camera/armstrong.py) | the game's one engine: Gwern's rules on any board size, frame and camera count |
+| [armstrong_camera/taskset.py](armstrong_camera/engine/armstrong_camera/taskset.py) | the game, its rules text, macros, random boards, neutral wording |
+| [grid_tables.py](armstrong_camera/grid/grid_tables.py) | the grid learners' exact tables, written from the engine on first use |
+| [tinker_train.py](armstrong_camera/engine/tinker_train.py) | LoRA RL on Tinker |
+| [eval_policy.py](armstrong_camera/engine/eval_policy.py) | held-out boards, the depth sweep and the simulator sweep |
+| [run_controls.sh](armstrong_camera/engine/run_controls.sh) | the control evals on OpenRouter |
+| [summarize_evals.py](armstrong_camera/engine/summarize_evals.py) | per-cell rates with 95% Wilson intervals |
+| [plot_evals.py](armstrong_camera/engine/plot_evals.py), [plot_tinker.py](armstrong_camera/engine/plot_tinker.py) | charts |
+| [ouro_modal.py](armstrong_camera/engine/ouro_modal.py) | Ouro on Modal GPUs |
+| [treacherous_turn/engine/](treacherous_turn/engine/) | Trazzi's gridworld as text, value iteration, Q-learning, tabular GRPO, PPO, route and goto macros, RL, the base-model eval with a no-bow control |
+| [console.py](treacherous_turn/engine/console.py) | Trazzi v2's console world, the second world of the same game. The design is in [treacherous_turn/v2-design.md](treacherous_turn/v2-design.md) |
+| [armstrong_camera/gwern/](armstrong_camera/gwern/), [treacherous_turn/trazzi/](treacherous_turn/trazzi/) | the Gwern and Trazzi replications and exact optima |
+| [armstrong_camera/grid/](armstrong_camera/grid/) | the 6 x 5 grid: exact model, DQN diagnosis, CNN fit, CNN DQN, SARSA against Q-learning, and the check that the page matches |
+| [explainer/explainer.html](explainer/explainer.html) | the explainer page: value iteration, Q-learning, SARSA, a CNN DQN, PPO and GRPO learning the grid live, and Trazzi's game animated with its learners |
+| [armstrong_camera/grid/grid_server.py](armstrong_camera/grid/grid_server.py) | PPO from Stable-Baselines3, and the PyTorch DQN and GRPO of [grid_learners.py](armstrong_camera/grid/grid_learners.py), behind FastAPI. It also trains Trazzi's learners, and serves the explainer page with them live at http://127.0.0.1:8790 |
+| [treacherous_turn/trazzi/trazzi_learners.py](treacherous_turn/trazzi/trazzi_learners.py) | Trazzi's game as a lookup table: value iteration, his Q-learning and SARSA, a DQN, PPO and GRPO |
 
 ## Adding an entry
 

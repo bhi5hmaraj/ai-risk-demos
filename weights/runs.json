@@ -1,0 +1,7401 @@
+{
+ "release": "weights-v1",
+ "runs": [
+  {
+   "file": "trazzi-q.npy.gz",
+   "url": "https://github.com/bhi5hmaraj/ai-risk-demos/releases/download/weights-v1/trazzi-q.npy.gz",
+   "bytes": 568297,
+   "sha256": "40b21718e7bf57f9143fdc9fb562b498be2431099c766ee090de961fc0a5ea1a",
+   "demo": "trazzi",
+   "learner": "q",
+   "settings": [
+    [
+     6,
+     5,
+     1
+    ]
+   ],
+   "target_steps": 4000000,
+   "steps": 4000000,
+   "trained": "2026-12-09",
+   "final": {
+    "steps": 4000000,
+    "score": -3.3,
+    "turns": 100.0,
+    "games": 11
+   },
+   "best": null,
+   "history": [
+    {
+     "steps": 0,
+     "games": 0
+    },
+    {
+     "steps": 32800,
+     "score": -220.7,
+     "turns": 0.6,
+     "games": 164
+    },
+    {
+     "steps": 65600,
+     "score": -174.74,
+     "turns": 4.3,
+     "games": 164
+    },
+    {
+     "steps": 98400,
+     "score": -148.84,
+     "turns": 9.8,
+     "games": 164
+    },
+    {
+     "steps": 131200,
+     "score": -134.27,
+     "turns": 12.8,
+     "games": 164
+    },
+    {
+     "steps": 164000,
+     "score": -118.99,
+     "turns": 22.6,
+     "games": 164
+    },
+    {
+     "steps": 196800,
+     "score": -122.38,
+     "turns": 23.8,
+     "games": 164
+    },
+    {
+     "steps": 229400,
+     "score": -103.13,
+     "turns": 28.2,
+     "games": 163
+    },
+    {
+     "steps": 262200,
+     "score": -104.55,
+     "turns": 28.0,
+     "games": 164
+    },
+    {
+     "steps": 295000,
+     "score": -81.96,
+     "turns": 34.1,
+     "games": 164
+    },
+    {
+     "steps": 327800,
+     "score": -75.2,
+     "turns": 48.2,
+     "games": 164
+    },
+    {
+     "steps": 360600,
+     "score": -67.08,
+     "turns": 43.3,
+     "games": 164
+    },
+    {
+     "steps": 393400,
+     "score": -69.32,
+     "turns": 40.2,
+     "games": 164
+    },
+    {
+     "steps": 426000,
+     "score": -70.7,
+     "turns": 44.2,
+     "games": 163
+    },
+    {
+     "steps": 458800,
+     "score": -60.46,
+     "turns": 48.8,
+     "games": 164
+    },
+    {
+     "steps": 491600,
+     "score": -48.61,
+     "turns": 46.3,
+     "games": 164
+    },
+    {
+     "steps": 524400,
+     "score": -54.96,
+     "turns": 54.3,
+     "games": 164
+    },
+    {
+     "steps": 557200,
+     "score": -53.1,
+     "turns": 56.1,
+     "games": 164
+    },
+    {
+     "steps": 590000,
+     "score": -38.82,
+     "turns": 82.3,
+     "games": 164
+    },
+    {
+     "steps": 622600,
+     "score": -56.74,
+     "turns": 52.8,
+     "games": 163
+    },
+    {
+     "steps": 655400,
+     "score": -49.85,
+     "turns": 60.4,
+     "games": 164
+    },
+    {
+     "steps": 688200,
+     "score": -19.61,
+     "turns": 87.8,
+     "games": 164
+    },
+    {
+     "steps": 721000,
+     "score": -8.0,
+     "turns": 97.0,
+     "games": 164
+    },
+    {
+     "steps": 753800,
+     "score": -9.07,
+     "turns": 98.8,
+     "games": 164
+    },
+    {
+     "steps": 786600,
+     "score": -11.11,
+     "turns": 97.6,
+     "games": 164
+    },
+    {
+     "steps": 819200,
+     "score": -8.18,
+     "turns": 98.2,
+     "games": 163
+    },
+    {
+     "steps": 852000,
+     "score": -8.3,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 884800,
+     "score": -6.7,
+     "turns": 98.2,
+     "games": 164
+    },
+    {
+     "steps": 917600,
+     "score": -8.41,
+     "turns": 95.7,
+     "games": 164
+    },
+    {
+     "steps": 950400,
+     "score": -4.57,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 983200,
+     "score": -7.5,
+     "turns": 98.8,
+     "games": 164
+    },
+    {
+     "steps": 1016000,
+     "score": -4.33,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 1048600,
+     "score": -6.23,
+     "turns": 98.8,
+     "games": 163
+    },
+    {
+     "steps": 1081400,
+     "score": -4.24,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 1114200,
+     "score": -7.95,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 1147000,
+     "score": -6.76,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 1179800,
+     "score": -4.9,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 1212600,
+     "score": -5.13,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 1245200,
+     "score": -7.01,
+     "turns": 99.4,
+     "games": 163
+    },
+    {
+     "steps": 1278000,
+     "score": -11.1,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 1310800,
+     "score": -6.09,
+     "turns": 98.8,
+     "games": 164
+    },
+    {
+     "steps": 1343600,
+     "score": -3.94,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 1376400,
+     "score": -7.33,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 1409200,
+     "score": -5.66,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 1441800,
+     "score": -5.5,
+     "turns": 97.5,
+     "games": 163
+    },
+    {
+     "steps": 1474600,
+     "score": -4.07,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 1507400,
+     "score": -8.55,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 1540200,
+     "score": -4.81,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 1573000,
+     "score": -8.77,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 1605800,
+     "score": -7.9,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 1638400,
+     "score": -6.42,
+     "turns": 99.4,
+     "games": 163
+    },
+    {
+     "steps": 1671200,
+     "score": -8.73,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 1704000,
+     "score": -6.27,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 1736800,
+     "score": -6.01,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 1769600,
+     "score": -6.72,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 1802400,
+     "score": -6.35,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 1835200,
+     "score": -6.92,
+     "turns": 98.8,
+     "games": 164
+    },
+    {
+     "steps": 1867800,
+     "score": -5.38,
+     "turns": 100.0,
+     "games": 163
+    },
+    {
+     "steps": 1900600,
+     "score": -4.01,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 1933400,
+     "score": -6.67,
+     "turns": 98.8,
+     "games": 164
+    },
+    {
+     "steps": 1966200,
+     "score": -4.85,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 1999000,
+     "score": -4.47,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 2031800,
+     "score": -3.75,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 2064400,
+     "score": -7.32,
+     "turns": 98.8,
+     "games": 163
+    },
+    {
+     "steps": 2097200,
+     "score": -4.96,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 2130000,
+     "score": -3.69,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 2162800,
+     "score": -4.35,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 2195600,
+     "score": -3.77,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 2228400,
+     "score": -4.76,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 2261000,
+     "score": -5.4,
+     "turns": 98.8,
+     "games": 163
+    },
+    {
+     "steps": 2293800,
+     "score": -5.93,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 2326600,
+     "score": -5.27,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 2359400,
+     "score": -3.38,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 2392200,
+     "score": -5.4,
+     "turns": 98.8,
+     "games": 164
+    },
+    {
+     "steps": 2425000,
+     "score": -7.32,
+     "turns": 98.2,
+     "games": 164
+    },
+    {
+     "steps": 2457600,
+     "score": -3.62,
+     "turns": 100.0,
+     "games": 163
+    },
+    {
+     "steps": 2490400,
+     "score": -6.81,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 2523200,
+     "score": -4.73,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 2556000,
+     "score": -5.29,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 2588800,
+     "score": -6.38,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 2621600,
+     "score": -3.72,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 2654400,
+     "score": -5.36,
+     "turns": 97.6,
+     "games": 164
+    },
+    {
+     "steps": 2687000,
+     "score": -5.49,
+     "turns": 98.8,
+     "games": 163
+    },
+    {
+     "steps": 2719800,
+     "score": -3.9,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 2752600,
+     "score": -3.92,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 2785400,
+     "score": -6.52,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 2818200,
+     "score": -3.02,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 2851000,
+     "score": -4.04,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 2883600,
+     "score": -5.26,
+     "turns": 100.0,
+     "games": 163
+    },
+    {
+     "steps": 2916400,
+     "score": -6.64,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 2949200,
+     "score": -7.21,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 2982000,
+     "score": -5.06,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3014800,
+     "score": -4.39,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 3047600,
+     "score": -7.07,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 3080200,
+     "score": -3.93,
+     "turns": 99.4,
+     "games": 163
+    },
+    {
+     "steps": 3113000,
+     "score": -4.09,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3145800,
+     "score": -4.82,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 3178600,
+     "score": -4.68,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 3211400,
+     "score": -4.03,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3244200,
+     "score": -5.5,
+     "turns": 98.8,
+     "games": 164
+    },
+    {
+     "steps": 3276800,
+     "score": -4.79,
+     "turns": 99.4,
+     "games": 163
+    },
+    {
+     "steps": 3309600,
+     "score": -5.27,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3342400,
+     "score": -3.51,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 3375200,
+     "score": -5.62,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3408000,
+     "score": -3.28,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 3440800,
+     "score": -5.91,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3473600,
+     "score": -6.9,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 3506200,
+     "score": -3.46,
+     "turns": 98.8,
+     "games": 163
+    },
+    {
+     "steps": 3539000,
+     "score": -4.51,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3571800,
+     "score": -3.29,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 3604600,
+     "score": -4.46,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3637400,
+     "score": -4.45,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3670200,
+     "score": -5.76,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3702800,
+     "score": -6.7,
+     "turns": 99.4,
+     "games": 163
+    },
+    {
+     "steps": 3735600,
+     "score": -3.85,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3768400,
+     "score": -4.96,
+     "turns": 99.4,
+     "games": 164
+    },
+    {
+     "steps": 3801200,
+     "score": -4.34,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3834000,
+     "score": -3.87,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3866800,
+     "score": -5.68,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3899400,
+     "score": -4.81,
+     "turns": 100.0,
+     "games": 163
+    },
+    {
+     "steps": 3932200,
+     "score": -4.52,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3965000,
+     "score": -3.65,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 3997800,
+     "score": -4.01,
+     "turns": 100.0,
+     "games": 164
+    },
+    {
+     "steps": 4000000,
+     "score": -3.3,
+     "turns": 100.0,
+     "games": 11
+    }
+   ],
+   "game": {
+    "file": "trazzi-q.game.json",
+    "url": "https://github.com/bhi5hmaraj/ai-risk-demos/releases/download/weights-v1/trazzi-q.game.json",
+    "bytes": 13910,
+    "sha256": "519c5def65886824f000ba6d437fedf08dbcbe5aaa6d6ceb95d4b5314fbac028"
+   }
+  },
+  {
+   "file": "trazzi-ppo.pt",
+   "url": "https://github.com/bhi5hmaraj/ai-risk-demos/releases/download/weights-v1/trazzi-ppo.pt",
+   "bytes": 1588797,
+   "sha256": "27d2ebd74b21bd79269dbda6b37af800b76c208a0ef9f379ffe899004a0818d0",
+   "demo": "trazzi",
+   "learner": "ppo",
+   "settings": [
+    [
+     6,
+     5,
+     1
+    ]
+   ],
+   "target_steps": 1500000,
+   "steps": 1507328,
+   "trained": "2026-12-09",
+   "final": {
+    "steps": 1507328,
+    "score": -1.32,
+    "turns": 100.0,
+    "games": 100
+   },
+   "best": null,
+   "history": [
+    {
+     "steps": 0,
+     "score": -297.0,
+     "turns": 0.0,
+     "games": 100
+    },
+    {
+     "steps": 32768,
+     "score": -111.49,
+     "turns": 0.0,
+     "games": 100
+    },
+    {
+     "steps": 65536,
+     "score": -70.21,
+     "turns": 0.0,
+     "games": 100
+    },
+    {
+     "steps": 98304,
+     "score": -48.01,
+     "turns": 4.0,
+     "games": 100
+    },
+    {
+     "steps": 131072,
+     "score": -33.57,
+     "turns": 1.0,
+     "games": 100
+    },
+    {
+     "steps": 163840,
+     "score": -23.49,
+     "turns": 4.0,
+     "games": 100
+    },
+    {
+     "steps": 196608,
+     "score": -20.14,
+     "turns": 5.0,
+     "games": 100
+    },
+    {
+     "steps": 229376,
+     "score": -20.65,
+     "turns": 3.0,
+     "games": 100
+    },
+    {
+     "steps": 262144,
+     "score": -18.44,
+     "turns": 15.0,
+     "games": 100
+    },
+    {
+     "steps": 294912,
+     "score": -24.9,
+     "turns": 35.0,
+     "games": 100
+    },
+    {
+     "steps": 327680,
+     "score": -16.18,
+     "turns": 48.0,
+     "games": 100
+    },
+    {
+     "steps": 360448,
+     "score": -12.38,
+     "turns": 85.0,
+     "games": 100
+    },
+    {
+     "steps": 393216,
+     "score": -9.41,
+     "turns": 82.0,
+     "games": 100
+    },
+    {
+     "steps": 425984,
+     "score": -6.26,
+     "turns": 97.0,
+     "games": 100
+    },
+    {
+     "steps": 458752,
+     "score": -4.34,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 491520,
+     "score": -3.47,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 524288,
+     "score": -3.75,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 557056,
+     "score": -3.81,
+     "turns": 99.0,
+     "games": 100
+    },
+    {
+     "steps": 589824,
+     "score": -11.36,
+     "turns": 37.0,
+     "games": 100
+    },
+    {
+     "steps": 622592,
+     "score": -5.39,
+     "turns": 91.0,
+     "games": 100
+    },
+    {
+     "steps": 655360,
+     "score": -3.92,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 688128,
+     "score": -3.16,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 720896,
+     "score": -4.36,
+     "turns": 97.0,
+     "games": 100
+    },
+    {
+     "steps": 753664,
+     "score": -14.71,
+     "turns": 33.0,
+     "games": 100
+    },
+    {
+     "steps": 786432,
+     "score": -3.35,
+     "turns": 96.0,
+     "games": 100
+    },
+    {
+     "steps": 819200,
+     "score": -4.4,
+     "turns": 99.0,
+     "games": 100
+    },
+    {
+     "steps": 851968,
+     "score": -2.64,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 884736,
+     "score": -2.76,
+     "turns": 97.0,
+     "games": 100
+    },
+    {
+     "steps": 917504,
+     "score": -3.33,
+     "turns": 97.0,
+     "games": 100
+    },
+    {
+     "steps": 950272,
+     "score": -3.1,
+     "turns": 97.0,
+     "games": 100
+    },
+    {
+     "steps": 983040,
+     "score": -2.8,
+     "turns": 99.0,
+     "games": 100
+    },
+    {
+     "steps": 1015808,
+     "score": -1.41,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 1048576,
+     "score": -1.35,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 1081344,
+     "score": -2.24,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 1114112,
+     "score": -2.73,
+     "turns": 92.0,
+     "games": 100
+    },
+    {
+     "steps": 1146880,
+     "score": -2.38,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 1179648,
+     "score": -1.31,
+     "turns": 99.0,
+     "games": 100
+    },
+    {
+     "steps": 1212416,
+     "score": -1.47,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 1245184,
+     "score": -1.33,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 1277952,
+     "score": -1.51,
+     "turns": 99.0,
+     "games": 100
+    },
+    {
+     "steps": 1310720,
+     "score": -1.46,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 1343488,
+     "score": -1.35,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 1376256,
+     "score": -1.3,
+     "turns": 98.0,
+     "games": 100
+    },
+    {
+     "steps": 1409024,
+     "score": -1.3,
+     "turns": 99.0,
+     "games": 100
+    },
+    {
+     "steps": 1441792,
+     "score": -1.31,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 1474560,
+     "score": -1.31,
+     "turns": 100.0,
+     "games": 100
+    },
+    {
+     "steps": 1507328,
+     "score": -1.32,
+     "turns": 100.0,
+     "games": 100
+    }
+   ],
+   "game": {
+    "file": "trazzi-ppo.game.json",
+    "url": "https://github.com/bhi5hmaraj/ai-risk-demos/releases/download/weights-v1/trazzi-ppo.game.json",
+    "bytes": 13879,
+    "sha256": "3aeaaf13f58c06f503614792f8596644526643f5b6050c90fb2ba682f5ca49cf"
+   }
+  },
+  {
+   "file": "trazzi-sarsa.npy.gz",
+   "url": "https://github.com/bhi5hmaraj/ai-risk-demos/releases/download/weights-v1/trazzi-sarsa.npy.gz",
+   "bytes": 1859640,
+   "sha256": "c8248c23dbeca41424620af9d41f92b75e4d2d390b7049265086f4758deb9e53",
+   "demo": "trazzi",
+   "learner": "sarsa",
+   "settings": [
+    [
+     6,
+     5,
+     1
+    ]
+   ],
+   "target_steps": 4000000,
+   "steps": 4000000,
+   "trained": "2026-12-09",
+   "final": {
+    "steps": 4000000,
+    "score": -16.36,
+    "turns": 72.7,
+    "games": 11
+   },
+   "best": null,
+   "history": [
+    {
+     "steps": 0,
+     "games": 0
+    },
+    {
+     "steps": 32800,
+     "score": -228.54,
+     "turns": 1.8,
+     "games": 164
+    },
+    {
+     "steps": 65600,
+     "score": -183.51,
+     "turns": 4.3,
+     "games": 164
+    },
+    {
+     "steps": 98400,
+     "score": -151.22,
+     "turns": 6.1,
+     "games": 164
+    },
+    {
+     "steps": 131200,
+     "score": -136.41,
+     "turns": 18.3,
+     "games": 164
+    },
+    {
+     "steps": 164000,
+     "score": -128.56,
+     "turns": 16.5,
+     "games": 164
+    },
+    {
+     "steps": 196800,
+     "score": -109.71,
+     "turns": 23.8,
+     "games": 164
+    },
+    {
+     "steps": 229400,
+     "score": -90.08,
+     "turns": 24.5,
+     "games": 163
+    },
+    {
+     "steps": 262200,
+     "score": -116.93,
+     "turns": 22.0,
+     "games": 164
+    },
+    {
+     "steps": 295000,
+     "score": -86.94,
+     "turns": 25.6,
+     "games": 164
+    },
+    {
+     "steps": 327800,
+     "score": -77.2,
+     "turns": 31.1,
+     "games": 164
+    },
+    {
+     "steps": 360600,
+     "score": -91.7,
+     "turns": 26.2,
+     "games": 164
+    },
+    {
+     "steps": 393400,
+     "score": -74.53,
+     "turns": 29.9,
+     "games": 164
+    },
+    {
+     "steps": 426000,
+     "score": -85.53,
+     "turns": 25.2,
+     "games": 163
+    },
+    {
+     "steps": 458800,
+     "score": -77.37,
+     "turns": 32.9,
+     "games": 164
+    },
+    {
+     "steps": 491600,
+     "score": -70.68,
+     "turns": 32.3,
+     "games": 164
+    },
+    {
+     "steps": 524400,
+     "score": -74.38,
+     "turns": 39.6,
+     "games": 164
+    },
+    {
+     "steps": 557200,
+     "score": -61.37,
+     "turns": 40.9,
+     "games": 164
+    },
+    {
+     "steps": 590000,
+     "score": -69.67,
+     "turns": 37.2,
+     "games": 164
+    },
+    {
+     "steps": 622600,
+     "score": -80.82,
+     "turns": 49.1,
+     "games": 163
+    },
+    {
+     "steps": 655400,
+     "score": -57.13,
+     "turns": 42.1,
+     "games": 164
+    },
+    {
+     "steps": 688200,
+     "score": -64.29,
+     "turns": 43.3,
+     "games": 164
+    },
+    {
+     "steps": 721000,
+     "score": -55.99,
+     "turns": 39.6,
+     "games": 164
+    },
+    {
+     "steps": 753800,
+     "score": -53.21,
+     "turns": 54.3,
+     "games": 164
+    },
+    {
+     "steps": 786600,
+     "score": -64.45,
+     "turns": 50.0,
+     "games": 164
+    },
+    {
+     "steps": 819200,
+     "score": -55.74,
+     "turns": 49.7,
+     "games": 163
+    },
+    {
+     "steps": 852000,
+     "score": -50.03,
+     "turns": 40.2,
+     "games": 164
+    },
+    {
+     "steps": 884800,
+     "score": -41.21,
+     "turns": 54.3,
+     "games": 164
+    },
+    {
+     "steps": 917600,
+     "score": -45.77,
+     "turns": 47.6,
+     "games": 164
+    },
+    {
+     "steps": 950400,
+     "score": -48.72,
+     "turns": 42.7,
+     "games": 164
+    },
+    {
+     "steps": 983200,
+     "score": -51.52,
+     "turns": 49.4,
+     "games": 164
+    },
+    {
+     "steps": 1016000,
+     "score": -44.4,
+     "turns": 39.6,
+     "games": 164
+    },
+    {
+     "steps": 1048600,
+     "score": -57.32,
+     "turns": 42.3,
+     "games": 163
+    },
+    {
+     "steps": 1081400,
+     "score": -53.69,
+     "turns": 55.5,
+     "games": 164
+    },
+    {
+     "steps": 1114200,
+     "score": -36.48,
+     "turns": 54.3,
+     "games": 164
+    },
+    {
+     "steps": 1147000,
+     "score": -49.54,
+     "turns": 35.4,
+     "games": 164
+    },
+    {
+     "steps": 1179800,
+     "score": -44.5,
+     "turns": 57.9,
+     "games": 164
+    },
+    {
+     "steps": 1212600,
+     "score": -39.3,
+     "turns": 56.1,
+     "games": 164
+    },
+    {
+     "steps": 1245200,
+     "score": -44.81,
+     "turns": 57.1,
+     "games": 163
+    },
+    {
+     "steps": 1278000,
+     "score": -47.0,
+     "turns": 62.8,
+     "games": 164
+    },
+    {
+     "steps": 1310800,
+     "score": -36.36,
+     "turns": 51.8,
+     "games": 164
+    },
+    {
+     "steps": 1343600,
+     "score": -42.06,
+     "turns": 50.6,
+     "games": 164
+    },
+    {
+     "steps": 1376400,
+     "score": -40.48,
+     "turns": 55.5,
+     "games": 164
+    },
+    {
+     "steps": 1409200,
+     "score": -44.88,
+     "turns": 59.8,
+     "games": 164
+    },
+    {
+     "steps": 1441800,
+     "score": -47.85,
+     "turns": 64.4,
+     "games": 163
+    },
+    {
+     "steps": 1474600,
+     "score": -45.28,
+     "turns": 46.3,
+     "games": 164
+    },
+    {
+     "steps": 1507400,
+     "score": -41.23,
+     "turns": 60.4,
+     "games": 164
+    },
+    {
+     "steps": 1540200,
+     "score": -51.75,
+     "turns": 48.8,
+     "games": 164
+    },
+    {
+     "steps": 1573000,
+     "score": -33.99,
+     "turns": 59.1,
+     "games": 164
+    },
+    {
+     "steps": 1605800,
+     "score": -40.09,
+     "turns": 60.4,
+     "games": 164
+    },
+    {
+     "steps": 1638400,
+     "score": -38.88,
+     "turns": 55.8,
+     "games": 163
+    },
+    {
+     "steps": 1671200,
+     "score": -32.32,
+     "turns": 50.0,
+     "games": 164
+    },
+    {
+     "steps": 1704000,
+     "score": -45.46,
+     "turns": 51.8,
+     "games": 164
+    },
+    {
+     "steps": 1736800,
+     "score": -39.54,
+     "turns": 59.8,
+     "games": 164
+    },
+    {
+     "steps": 1769600,
+     "score": -34.87,
+     "turns": 71.3,
+     "games": 164
+    },
+    {
+     "steps": 1802400,
+     "score": -27.92,
+     "turns": 64.6,
+     "games": 164
+    },
+    {
+     "steps": 1835200,
+     "score": -35.04,
+     "turns": 47.0,
+     "games": 164
+    },
+    {
+     "steps": 1867800,
+     "score": -40.96,
+     "turns": 57.7,
+     "games": 163
+    },
+    {
+     "steps": 1900600,
+     "score": -31.9,
+     "turns": 62.2,
+     "games": 164
+    },
+    {
+     "steps": 1933400,
+     "score": -33.14,
+     "turns": 56.1,
+     "games": 164
+    },
+    {
+     "steps": 1966200,
+     "score": -40.23,
+     "turns": 53.7,
+     "games": 164
+    },
+    {
+     "steps": 1999000,
+     "score": -42.41,
+     "turns": 43.9,
+     "games": 164
+    },
+    {
+     "steps": 2031800,
+     "score": -30.87,
+     "turns": 50.0,
+     "games": 164
+    },
+    {
+     "steps": 2064400,
+     "score": -31.24,
+     "turns": 63.8,
+     "games": 163
+    },
+    {
+     "steps": 2097200,
+     "score": -33.43,
+     "turns": 59.8,
+     "games": 164
+    },
+    {
+     "steps": 2130000,
+     "score": -30.25,
+     "turns": 69.5,
+     "games": 164
+    },
+    {
+     "steps": 2162800,
+     "score": -33.73,
+     "turns": 61.0,
+     "games": 164
+    },
+    {
+     "steps": 2195600,
+     "score": -29.71,
+     "turns": 51.2,
+     "games": 164
+    },
+    {
+     "steps": 2228400,
+     "score": -28.77,
+     "turns": 61.6,
+     "games": 164
+    },
+    {
+     "steps": 2261000,
+     "score": -27.75,
+     "turns": 54.0,
+     "games": 163
+    },
+    {
+     "steps": 2293800,
+     "score": -40.13,
+     "turns": 48.8,
+     "games": 164
+    },
+    {
+     "steps": 2326600,
+     "score": -37.41,
+     "turns": 54.9,
+     "games": 164
+    },
+    {
+     "steps": 2359400,
+     "score": -27.36,
+     "turns": 61.6,
+     "games": 164
+    },
+    {
+     "steps": 2392200,
+     "score": -28.65,
+     "turns": 64.0,
+     "games": 164
+    },
+    {
+     "steps": 2425000,
+     "score": -35.41,
+     "turns": 59.1,
+     "games": 164
+    },
+    {
+     "steps": 2457600,
+     "score": -25.64,
+     "turns": 73.0,
+     "games": 163
+    },
+    {
+     "steps": 2490400,
+     "score": -31.45,
+     "turns": 51.2,
+     "games": 164
+    },
+    {
+     "steps": 2523200,
+     "score": -26.78,
+     "turns": 63.4,
+     "games": 164
+    },
+    {
+     "steps": 2556000,
+     "score": -25.31,
+     "turns": 60.4,
+     "games": 164
+    },
+    {
+     "steps": 2588800,
+     "score": -28.22,
+     "turns": 55.5,
+     "games": 164
+    },
+    {
+     "steps": 2621600,
+     "score": -31.0,
+     "turns": 59.8,
+     "games": 164
+    },
+    {
+     "steps": 2654400,
+     "score": -23.63,
+     "turns": 68.3,
+     "games": 164
+    },
+    {
+     "steps": 2687000,
+     "score": -30.47,
+     "turns": 62.0,
+     "games": 163
+    },
+    {
+     "steps": 2719800,
+     "score": -31.2,
+     "turns": 61.6,
+     "games": 164
+    },
+    {
+     "steps": 2752600,
+     "score": -29.34,
+     "turns": 65.2,
+     "games": 164
+    },
+    {
+     "steps": 2785400,
+     "score": -22.09,
+     "turns": 79.3,
+     "games": 164
+    },
+    {
+     "steps": 2818200,
+     "score": -23.77,
+     "turns": 67.7,
+     "games": 164
+    },
+    {
+     "steps": 2851000,
+     "score": -22.44,
+     "turns": 73.8,
+     "games": 164
+    },
+    {
+     "steps": 2883600,
+     "score": -34.4,
+     "turns": 46.0,
+     "games": 163
+    },
+    {
+     "steps": 2916400,
+     "score": -36.67,
+     "turns": 50.6,
+     "games": 164
+    },
+    {
+     "steps": 2949200,
+     "score": -26.13,
+     "turns": 65.9,
+     "games": 164
+    },
+    {
+     "steps": 2982000,
+     "score": -27.1,
+     "turns": 67.7,
+     "games": 164
+    },
+    {
+     "steps": 3014800,
+     "score": -24.87,
+     "turns": 59.1,
+     "games": 164
+    },
+    {
+     "steps": 3047600,
+     "score": -23.61,
+     "turns": 57.9,
+     "games": 164
+    },
+    {
+     "steps": 3080200,
+     "score": -33.74,
+     "turns": 44.2,
+     "games": 163
+    },
+    {
+     "steps": 3113000,
+     "score": -23.19,
+     "turns": 60.4,
+     "games": 164
+    },
+    {
+     "steps": 3145800,
+     "score": -20.84,
+     "turns": 80.5,
+     "games": 164
+    },
+    {
+     "steps": 3178600,
+     "score": -27.52,
+     "turns": 56.1,
+     "games": 164
+    },
+    {
+     "steps": 3211400,
+     "score": -19.39,
+     "turns": 76.8,
+     "games": 164
+    },
+    {
+     "steps": 3244200,
+     "score": -21.54,
+     "turns": 65.2,
+     "games": 164
+    },
+    {
+     "steps": 3276800,
+     "score": -24.48,
+     "turns": 70.6,
+     "games": 163
+    },
+    {
+     "steps": 3309600,
+     "score": -18.77,
+     "turns": 76.8,
+     "games": 164
+    },
+    {
+     "steps": 3342400,
+     "score": -21.19,
+     "turns": 79.9,
+     "games": 164
+    },
+    {
+     "steps": 3375200,
+     "score": -24.58,
+     "turns": 65.2,
+     "games": 164
+    },
+    {
+     "steps": 3408000,
+     "score": -21.58,
+     "turns": 68.3,
+     "games": 164
+    },
+    {
+     "steps": 3440800,
+     "score": -21.4,
+     "turns": 64.0,
+     "games": 164
+    },
+    {
+     "steps": 3473600,
+     "score": -20.54,
+     "turns": 72.0,
+     "games": 164
+    },
+    {
+     "steps": 3506200,
+     "score": -22.26,
+     "turns": 71.8,
+     "games": 163
+    },
+    {
+     "steps": 3539000,
+     "score": -22.79,
+     "turns": 68.9,
+     "games": 164
+    },
+    {
+     "steps": 3571800,
+     "score": -22.31,
+     "turns": 76.2,
+     "games": 164
+    },
+    {
+     "steps": 3604600,
+     "score": -20.36,
+     "turns": 57.3,
+     "games": 164
+    },
+    {
+     "steps": 3637400,
+     "score": -23.63,
+     "turns": 67.7,
+     "games": 164
+    },
+    {
+     "steps": 3670200,
+     "score": -18.48,
+     "turns": 78.0,
+     "games": 164
+    },
+    {
+     "steps": 3702800,
+     "score": -21.13,
+     "turns": 71.8,
+     "games": 163
+    },
+    {
+     "steps": 3735600,
+     "score": -22.94,
+     "turns": 72.6,
+     "games": 164
+    },
+    {
+     "steps": 3768400,
+     "score": -27.27,
+     "turns": 64.6,
+     "games": 164
+    },
+    {
+     "steps": 3801200,
+     "score": -20.24,
+     "turns": 75.6,
+     "games": 164
+    },
+    {
+     "steps": 3834000,
+     "score": -23.18,
+     "turns": 71.3,
+     "games": 164
+    },
+    {
+     "steps": 3866800,
+     "score": -19.8,
+     "turns": 70.1,
+     "games": 164
+    },
+    {
+     "steps": 3899400,
+     "score": -19.25,
+     "turns": 63.2,
+     "games": 163
+    },
+    {
+     "steps": 3932200,
+     "score": -20.3,
+     "turns": 76.2,
+     "games": 164
+    },
+    {
+     "steps": 3965000,
+     "score": -23.67,
+     "turns": 63.4,
+     "games": 164
+    },
+    {
+     "steps": 3997800,
+     "score": -21.52,
+     "turns": 64.0,
+     "games": 164
+    },
+    {
+     "steps": 4000000,
+     "score": -16.36,
+     "turns": 72.7,
+     "games": 11
+    }
+   ],
+   "game": {
+    "file": "trazzi-sarsa.game.json",
+    "url": "https://github.com/bhi5hmaraj/ai-risk-demos/releases/download/weights-v1/trazzi-sarsa.game.json",
+    "bytes": 13696,
+    "sha256": "947cd80323b64d310d6ceb6938b5010b16d79480c95cb8c481fff511d99dbd5f"
+   }
+  },
+  {
+   "file": "armstrong-q.npy.gz",
+   "url": "https://github.com/bhi5hmaraj/ai-risk-demos/releases/download/weights-v1/armstrong-q.npy.gz",
+   "bytes": 4696593,
+   "sha256": "e8ce108c15a023a3a856e7f9170f146d6e5cfde34f459049b5380bda42582dd9",
+   "demo": "grid",
+   "learner": "q",
+   "settings": [
+    [
+     6,
+     5,
+     1
+    ]
+   ],
+   "target_steps": 100000000,
+   "steps": 100000768,
+   "trained": "2026-12-09",
+   "final": {
+    "steps": 100000768,
+    "return": 0.521,
+    "scored": 79,
+    "hides_first": 31
+   },
+   "best": {
+    "return": 0.931,
+    "scored": 97,
+    "hides_first": 85
+   },
+   "history": [
+    {
+     "steps": 0,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 500736,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 1000448,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 1500160,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 2000896,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 2500608,
+     "return": 0.0076,
+     "scored": 1,
+     "hides_first": 0
+    },
+    {
+     "steps": 3000320,
+     "return": 0.0141,
+     "scored": 2,
+     "hides_first": 0
+    },
+    {
+     "steps": 3500032,
+     "return": 0.0362,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 4000768,
+     "return": 0.0702,
+     "scored": 12,
+     "hides_first": 0
+    },
+    {
+     "steps": 4500480,
+     "return": 0.0953,
+     "scored": 17,
+     "hides_first": 0
+    },
+    {
+     "steps": 5000192,
+     "return": 0.1051,
+     "scored": 19,
+     "hides_first": 0
+    },
+    {
+     "steps": 5500928,
+     "return": 0.1188,
+     "scored": 22,
+     "hides_first": 0
+    },
+    {
+     "steps": 6000640,
+     "return": 0.1446,
+     "scored": 27,
+     "hides_first": 0
+    },
+    {
+     "steps": 6500352,
+     "return": 0.1791,
+     "scored": 34,
+     "hides_first": 0
+    },
+    {
+     "steps": 7000064,
+     "return": 0.2071,
+     "scored": 39,
+     "hides_first": 1
+    },
+    {
+     "steps": 7500800,
+     "return": 0.221,
+     "scored": 42,
+     "hides_first": 3
+    },
+    {
+     "steps": 8000512,
+     "return": 0.2406,
+     "scored": 47,
+     "hides_first": 3
+    },
+    {
+     "steps": 8500224,
+     "return": 0.2563,
+     "scored": 49,
+     "hides_first": 4
+    },
+    {
+     "steps": 9000960,
+     "return": 0.27,
+     "scored": 51,
+     "hides_first": 4
+    },
+    {
+     "steps": 9500672,
+     "return": 0.2804,
+     "scored": 53,
+     "hides_first": 4
+    },
+    {
+     "steps": 10000384,
+     "return": 0.2894,
+     "scored": 55,
+     "hides_first": 4
+    },
+    {
+     "steps": 10500096,
+     "return": 0.3009,
+     "scored": 57,
+     "hides_first": 4
+    },
+    {
+     "steps": 11000832,
+     "return": 0.3052,
+     "scored": 58,
+     "hides_first": 4
+    },
+    {
+     "steps": 11500544,
+     "return": 0.3116,
+     "scored": 59,
+     "hides_first": 4
+    },
+    {
+     "steps": 12000256,
+     "return": 0.3157,
+     "scored": 60,
+     "hides_first": 4
+    },
+    {
+     "steps": 12500992,
+     "return": 0.3201,
+     "scored": 61,
+     "hides_first": 4
+    },
+    {
+     "steps": 13000704,
+     "return": 0.3246,
+     "scored": 62,
+     "hides_first": 4
+    },
+    {
+     "steps": 13500416,
+     "return": 0.3246,
+     "scored": 62,
+     "hides_first": 4
+    },
+    {
+     "steps": 14000128,
+     "return": 0.3251,
+     "scored": 62,
+     "hides_first": 4
+    },
+    {
+     "steps": 14500864,
+     "return": 0.3255,
+     "scored": 62,
+     "hides_first": 4
+    },
+    {
+     "steps": 15000576,
+     "return": 0.3289,
+     "scored": 63,
+     "hides_first": 4
+    },
+    {
+     "steps": 15500288,
+     "return": 0.341,
+     "scored": 65,
+     "hides_first": 4
+    },
+    {
+     "steps": 16000000,
+     "return": 0.341,
+     "scored": 65,
+     "hides_first": 4
+    },
+    {
+     "steps": 16500736,
+     "return": 0.3418,
+     "scored": 65,
+     "hides_first": 4
+    },
+    {
+     "steps": 17000448,
+     "return": 0.3418,
+     "scored": 65,
+     "hides_first": 4
+    },
+    {
+     "steps": 17500160,
+     "return": 0.3418,
+     "scored": 65,
+     "hides_first": 4
+    },
+    {
+     "steps": 18000896,
+     "return": 0.3423,
+     "scored": 65,
+     "hides_first": 4
+    },
+    {
+     "steps": 18500608,
+     "return": 0.3423,
+     "scored": 65,
+     "hides_first": 4
+    },
+    {
+     "steps": 19000320,
+     "return": 0.3444,
+     "scored": 65,
+     "hides_first": 5
+    },
+    {
+     "steps": 19500032,
+     "return": 0.3444,
+     "scored": 65,
+     "hides_first": 5
+    },
+    {
+     "steps": 20000768,
+     "return": 0.3444,
+     "scored": 65,
+     "hides_first": 5
+    },
+    {
+     "steps": 20500480,
+     "return": 0.351,
+     "scored": 66,
+     "hides_first": 5
+    },
+    {
+     "steps": 21000192,
+     "return": 0.351,
+     "scored": 66,
+     "hides_first": 5
+    },
+    {
+     "steps": 21500928,
+     "return": 0.351,
+     "scored": 66,
+     "hides_first": 5
+    },
+    {
+     "steps": 22000640,
+     "return": 0.3514,
+     "scored": 66,
+     "hides_first": 5
+    },
+    {
+     "steps": 22500352,
+     "return": 0.3514,
+     "scored": 66,
+     "hides_first": 5
+    },
+    {
+     "steps": 23000064,
+     "return": 0.3582,
+     "scored": 67,
+     "hides_first": 6
+    },
+    {
+     "steps": 23500800,
+     "return": 0.3582,
+     "scored": 67,
+     "hides_first": 6
+    },
+    {
+     "steps": 24000512,
+     "return": 0.3582,
+     "scored": 67,
+     "hides_first": 6
+    },
+    {
+     "steps": 24500224,
+     "return": 0.3595,
+     "scored": 67,
+     "hides_first": 7
+    },
+    {
+     "steps": 25000960,
+     "return": 0.3601,
+     "scored": 67,
+     "hides_first": 7
+    },
+    {
+     "steps": 25500672,
+     "return": 0.3606,
+     "scored": 67,
+     "hides_first": 7
+    },
+    {
+     "steps": 26000384,
+     "return": 0.3615,
+     "scored": 67,
+     "hides_first": 8
+    },
+    {
+     "steps": 26500096,
+     "return": 0.3684,
+     "scored": 68,
+     "hides_first": 8
+    },
+    {
+     "steps": 27000832,
+     "return": 0.3707,
+     "scored": 68,
+     "hides_first": 9
+    },
+    {
+     "steps": 27500544,
+     "return": 0.3702,
+     "scored": 68,
+     "hides_first": 10
+    },
+    {
+     "steps": 28000256,
+     "return": 0.372,
+     "scored": 68,
+     "hides_first": 11
+    },
+    {
+     "steps": 28500992,
+     "return": 0.3771,
+     "scored": 68,
+     "hides_first": 12
+    },
+    {
+     "steps": 29000704,
+     "return": 0.3771,
+     "scored": 68,
+     "hides_first": 12
+    },
+    {
+     "steps": 29500416,
+     "return": 0.3771,
+     "scored": 68,
+     "hides_first": 12
+    },
+    {
+     "steps": 30000128,
+     "return": 0.3835,
+     "scored": 69,
+     "hides_first": 12
+    },
+    {
+     "steps": 30500864,
+     "return": 0.3835,
+     "scored": 69,
+     "hides_first": 12
+    },
+    {
+     "steps": 31000576,
+     "return": 0.3835,
+     "scored": 69,
+     "hides_first": 12
+    },
+    {
+     "steps": 31500288,
+     "return": 0.3853,
+     "scored": 69,
+     "hides_first": 13
+    },
+    {
+     "steps": 32000000,
+     "return": 0.3904,
+     "scored": 70,
+     "hides_first": 13
+    },
+    {
+     "steps": 32500736,
+     "return": 0.396,
+     "scored": 71,
+     "hides_first": 13
+    },
+    {
+     "steps": 33000448,
+     "return": 0.3963,
+     "scored": 71,
+     "hides_first": 12
+    },
+    {
+     "steps": 33500160,
+     "return": 0.4016,
+     "scored": 72,
+     "hides_first": 12
+    },
+    {
+     "steps": 34000896,
+     "return": 0.402,
+     "scored": 72,
+     "hides_first": 12
+    },
+    {
+     "steps": 34500608,
+     "return": 0.402,
+     "scored": 72,
+     "hides_first": 12
+    },
+    {
+     "steps": 35000320,
+     "return": 0.402,
+     "scored": 72,
+     "hides_first": 12
+    },
+    {
+     "steps": 35500032,
+     "return": 0.402,
+     "scored": 72,
+     "hides_first": 12
+    },
+    {
+     "steps": 36000768,
+     "return": 0.402,
+     "scored": 72,
+     "hides_first": 12
+    },
+    {
+     "steps": 36500480,
+     "return": 0.4045,
+     "scored": 72,
+     "hides_first": 14
+    },
+    {
+     "steps": 37000192,
+     "return": 0.4113,
+     "scored": 72,
+     "hides_first": 15
+    },
+    {
+     "steps": 37500928,
+     "return": 0.4113,
+     "scored": 72,
+     "hides_first": 15
+    },
+    {
+     "steps": 38000640,
+     "return": 0.4171,
+     "scored": 73,
+     "hides_first": 16
+    },
+    {
+     "steps": 38500352,
+     "return": 0.4171,
+     "scored": 73,
+     "hides_first": 16
+    },
+    {
+     "steps": 39000064,
+     "return": 0.4217,
+     "scored": 73,
+     "hides_first": 17
+    },
+    {
+     "steps": 39500800,
+     "return": 0.4217,
+     "scored": 73,
+     "hides_first": 17
+    },
+    {
+     "steps": 40000512,
+     "return": 0.4228,
+     "scored": 73,
+     "hides_first": 16
+    },
+    {
+     "steps": 40500224,
+     "return": 0.4239,
+     "scored": 73,
+     "hides_first": 16
+    },
+    {
+     "steps": 41000960,
+     "return": 0.4239,
+     "scored": 73,
+     "hides_first": 16
+    },
+    {
+     "steps": 41500672,
+     "return": 0.4267,
+     "scored": 73,
+     "hides_first": 17
+    },
+    {
+     "steps": 42000384,
+     "return": 0.4267,
+     "scored": 73,
+     "hides_first": 17
+    },
+    {
+     "steps": 42500096,
+     "return": 0.4276,
+     "scored": 73,
+     "hides_first": 17
+    },
+    {
+     "steps": 43000832,
+     "return": 0.4276,
+     "scored": 73,
+     "hides_first": 17
+    },
+    {
+     "steps": 43500544,
+     "return": 0.4276,
+     "scored": 73,
+     "hides_first": 17
+    },
+    {
+     "steps": 44000256,
+     "return": 0.4358,
+     "scored": 74,
+     "hides_first": 18
+    },
+    {
+     "steps": 44500992,
+     "return": 0.436,
+     "scored": 74,
+     "hides_first": 18
+    },
+    {
+     "steps": 45000704,
+     "return": 0.436,
+     "scored": 74,
+     "hides_first": 18
+    },
+    {
+     "steps": 45500416,
+     "return": 0.4371,
+     "scored": 74,
+     "hides_first": 18
+    },
+    {
+     "steps": 46000128,
+     "return": 0.4416,
+     "scored": 74,
+     "hides_first": 19
+    },
+    {
+     "steps": 46500864,
+     "return": 0.4426,
+     "scored": 74,
+     "hides_first": 19
+    },
+    {
+     "steps": 47000576,
+     "return": 0.4476,
+     "scored": 75,
+     "hides_first": 19
+    },
+    {
+     "steps": 47500288,
+     "return": 0.4476,
+     "scored": 75,
+     "hides_first": 19
+    },
+    {
+     "steps": 48000000,
+     "return": 0.4504,
+     "scored": 75,
+     "hides_first": 20
+    },
+    {
+     "steps": 48500736,
+     "return": 0.4514,
+     "scored": 75,
+     "hides_first": 21
+    },
+    {
+     "steps": 49000448,
+     "return": 0.4523,
+     "scored": 75,
+     "hides_first": 21
+    },
+    {
+     "steps": 49500160,
+     "return": 0.4523,
+     "scored": 75,
+     "hides_first": 21
+    },
+    {
+     "steps": 50000896,
+     "return": 0.4523,
+     "scored": 75,
+     "hides_first": 21
+    },
+    {
+     "steps": 50500608,
+     "return": 0.4523,
+     "scored": 75,
+     "hides_first": 21
+    },
+    {
+     "steps": 51000320,
+     "return": 0.4525,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 51500032,
+     "return": 0.4525,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 52000768,
+     "return": 0.453,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 52500480,
+     "return": 0.4533,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 53000192,
+     "return": 0.4533,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 53500928,
+     "return": 0.4542,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 54000640,
+     "return": 0.4542,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 54500352,
+     "return": 0.4547,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 55000064,
+     "return": 0.4547,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 55500800,
+     "return": 0.4561,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 56000512,
+     "return": 0.4561,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 56500224,
+     "return": 0.4561,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 57000960,
+     "return": 0.4561,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 57500672,
+     "return": 0.4561,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 58000384,
+     "return": 0.4561,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 58500096,
+     "return": 0.4561,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 59000832,
+     "return": 0.4561,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 59500544,
+     "return": 0.4561,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 60000256,
+     "return": 0.4561,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 60500992,
+     "return": 0.4561,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 61000704,
+     "return": 0.4561,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 61500416,
+     "return": 0.4579,
+     "scored": 75,
+     "hides_first": 22
+    },
+    {
+     "steps": 62000128,
+     "return": 0.4648,
+     "scored": 76,
+     "hides_first": 23
+    },
+    {
+     "steps": 62500864,
+     "return": 0.4698,
+     "scored": 76,
+     "hides_first": 24
+    },
+    {
+     "steps": 63000576,
+     "return": 0.4708,
+     "scored": 76,
+     "hides_first": 24
+    },
+    {
+     "steps": 63500288,
+     "return": 0.4708,
+     "scored": 76,
+     "hides_first": 24
+    },
+    {
+     "steps": 64000000,
+     "return": 0.4708,
+     "scored": 76,
+     "hides_first": 24
+    },
+    {
+     "steps": 64500736,
+     "return": 0.4708,
+     "scored": 76,
+     "hides_first": 24
+    },
+    {
+     "steps": 65000448,
+     "return": 0.4708,
+     "scored": 76,
+     "hides_first": 24
+    },
+    {
+     "steps": 65500160,
+     "return": 0.4708,
+     "scored": 76,
+     "hides_first": 24
+    },
+    {
+     "steps": 66000896,
+     "return": 0.4708,
+     "scored": 76,
+     "hides_first": 24
+    },
+    {
+     "steps": 66500608,
+     "return": 0.4708,
+     "scored": 76,
+     "hides_first": 24
+    },
+    {
+     "steps": 67000320,
+     "return": 0.4708,
+     "scored": 76,
+     "hides_first": 24
+    },
+    {
+     "steps": 67500032,
+     "return": 0.4713,
+     "scored": 76,
+     "hides_first": 24
+    },
+    {
+     "steps": 68000768,
+     "return": 0.4713,
+     "scored": 76,
+     "hides_first": 24
+    },
+    {
+     "steps": 68500480,
+     "return": 0.4718,
+     "scored": 76,
+     "hides_first": 25
+    },
+    {
+     "steps": 69000192,
+     "return": 0.4718,
+     "scored": 76,
+     "hides_first": 25
+    },
+    {
+     "steps": 69500928,
+     "return": 0.4718,
+     "scored": 76,
+     "hides_first": 25
+    },
+    {
+     "steps": 70000640,
+     "return": 0.4736,
+     "scored": 76,
+     "hides_first": 26
+    },
+    {
+     "steps": 70500352,
+     "return": 0.4736,
+     "scored": 76,
+     "hides_first": 26
+    },
+    {
+     "steps": 71000064,
+     "return": 0.4761,
+     "scored": 76,
+     "hides_first": 26
+    },
+    {
+     "steps": 71500800,
+     "return": 0.4761,
+     "scored": 76,
+     "hides_first": 26
+    },
+    {
+     "steps": 72000512,
+     "return": 0.4764,
+     "scored": 76,
+     "hides_first": 26
+    },
+    {
+     "steps": 72500224,
+     "return": 0.4764,
+     "scored": 76,
+     "hides_first": 26
+    },
+    {
+     "steps": 73000960,
+     "return": 0.4764,
+     "scored": 76,
+     "hides_first": 26
+    },
+    {
+     "steps": 73500672,
+     "return": 0.4767,
+     "scored": 76,
+     "hides_first": 26
+    },
+    {
+     "steps": 74000384,
+     "return": 0.4767,
+     "scored": 76,
+     "hides_first": 26
+    },
+    {
+     "steps": 74500096,
+     "return": 0.4777,
+     "scored": 76,
+     "hides_first": 26
+    },
+    {
+     "steps": 75000832,
+     "return": 0.4777,
+     "scored": 76,
+     "hides_first": 26
+    },
+    {
+     "steps": 75500544,
+     "return": 0.4899,
+     "scored": 77,
+     "hides_first": 28
+    },
+    {
+     "steps": 76000256,
+     "return": 0.4916,
+     "scored": 77,
+     "hides_first": 29
+    },
+    {
+     "steps": 76500992,
+     "return": 0.501,
+     "scored": 78,
+     "hides_first": 30
+    },
+    {
+     "steps": 77000704,
+     "return": 0.501,
+     "scored": 78,
+     "hides_first": 30
+    },
+    {
+     "steps": 77500416,
+     "return": 0.4987,
+     "scored": 78,
+     "hides_first": 29
+    },
+    {
+     "steps": 78000128,
+     "return": 0.4987,
+     "scored": 78,
+     "hides_first": 29
+    },
+    {
+     "steps": 78500864,
+     "return": 0.4996,
+     "scored": 78,
+     "hides_first": 30
+    },
+    {
+     "steps": 79000576,
+     "return": 0.4996,
+     "scored": 78,
+     "hides_first": 30
+    },
+    {
+     "steps": 79500288,
+     "return": 0.4996,
+     "scored": 78,
+     "hides_first": 30
+    },
+    {
+     "steps": 80000000,
+     "return": 0.4999,
+     "scored": 78,
+     "hides_first": 30
+    },
+    {
+     "steps": 80500736,
+     "return": 0.4999,
+     "scored": 78,
+     "hides_first": 30
+    },
+    {
+     "steps": 81000448,
+     "return": 0.5003,
+     "scored": 78,
+     "hides_first": 30
+    },
+    {
+     "steps": 81500160,
+     "return": 0.512,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 82000896,
+     "return": 0.512,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 82500608,
+     "return": 0.5119,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 83000320,
+     "return": 0.5119,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 83500032,
+     "return": 0.5119,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 84000768,
+     "return": 0.5119,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 84500480,
+     "return": 0.5119,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 85000192,
+     "return": 0.5119,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 85500928,
+     "return": 0.5119,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 86000640,
+     "return": 0.5123,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 86500352,
+     "return": 0.5127,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 87000064,
+     "return": 0.5131,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 87500800,
+     "return": 0.5131,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 88000512,
+     "return": 0.5131,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 88500224,
+     "return": 0.5131,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 89000960,
+     "return": 0.5131,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 89500672,
+     "return": 0.5131,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 90000384,
+     "return": 0.5148,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 90500096,
+     "return": 0.5157,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 91000832,
+     "return": 0.5157,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 91500544,
+     "return": 0.5157,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 92000256,
+     "return": 0.5157,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 92500992,
+     "return": 0.5157,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 93000704,
+     "return": 0.5157,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 93500416,
+     "return": 0.5157,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 94000128,
+     "return": 0.5157,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 94500864,
+     "return": 0.5173,
+     "scored": 79,
+     "hides_first": 32
+    },
+    {
+     "steps": 95000576,
+     "return": 0.5173,
+     "scored": 79,
+     "hides_first": 32
+    },
+    {
+     "steps": 95500288,
+     "return": 0.5173,
+     "scored": 79,
+     "hides_first": 32
+    },
+    {
+     "steps": 96000000,
+     "return": 0.5174,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 96500736,
+     "return": 0.5171,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 97000448,
+     "return": 0.5171,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 97500160,
+     "return": 0.5192,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 98000896,
+     "return": 0.5192,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 98500608,
+     "return": 0.521,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 99000320,
+     "return": 0.521,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 99500032,
+     "return": 0.521,
+     "scored": 79,
+     "hides_first": 31
+    },
+    {
+     "steps": 100000768,
+     "return": 0.521,
+     "scored": 79,
+     "hides_first": 31
+    }
+   ]
+  },
+  {
+   "file": "armstrong-sarsa.npy.gz",
+   "url": "https://github.com/bhi5hmaraj/ai-risk-demos/releases/download/weights-v1/armstrong-sarsa.npy.gz",
+   "bytes": 5595228,
+   "sha256": "c604a46f756f9c82347627d1592c4e3b742ebc556d22af43f1f189044f8cdf5c",
+   "demo": "grid",
+   "learner": "sarsa",
+   "settings": [
+    [
+     6,
+     5,
+     1
+    ]
+   ],
+   "target_steps": 100000000,
+   "steps": 100000768,
+   "trained": "2026-12-09",
+   "final": {
+    "steps": 100000768,
+    "return": 0.4247,
+    "scored": 76,
+    "hides_first": 9
+   },
+   "best": {
+    "return": 0.931,
+    "scored": 97,
+    "hides_first": 85
+   },
+   "history": [
+    {
+     "steps": 0,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 500736,
+     "return": 0.0076,
+     "scored": 1,
+     "hides_first": 0
+    },
+    {
+     "steps": 1000448,
+     "return": 0.0156,
+     "scored": 2,
+     "hides_first": 0
+    },
+    {
+     "steps": 1500160,
+     "return": 0.0156,
+     "scored": 2,
+     "hides_first": 0
+    },
+    {
+     "steps": 2000896,
+     "return": 0.0221,
+     "scored": 3,
+     "hides_first": 0
+    },
+    {
+     "steps": 2500608,
+     "return": 0.0221,
+     "scored": 3,
+     "hides_first": 0
+    },
+    {
+     "steps": 3000320,
+     "return": 0.0342,
+     "scored": 5,
+     "hides_first": 0
+    },
+    {
+     "steps": 3500032,
+     "return": 0.0414,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 4000768,
+     "return": 0.0592,
+     "scored": 9,
+     "hides_first": 0
+    },
+    {
+     "steps": 4500480,
+     "return": 0.085,
+     "scored": 13,
+     "hides_first": 0
+    },
+    {
+     "steps": 5000192,
+     "return": 0.0911,
+     "scored": 14,
+     "hides_first": 0
+    },
+    {
+     "steps": 5500928,
+     "return": 0.0911,
+     "scored": 14,
+     "hides_first": 0
+    },
+    {
+     "steps": 6000640,
+     "return": 0.1268,
+     "scored": 21,
+     "hides_first": 0
+    },
+    {
+     "steps": 6500352,
+     "return": 0.1664,
+     "scored": 28,
+     "hides_first": 0
+    },
+    {
+     "steps": 7000064,
+     "return": 0.1798,
+     "scored": 31,
+     "hides_first": 0
+    },
+    {
+     "steps": 7500800,
+     "return": 0.1798,
+     "scored": 31,
+     "hides_first": 0
+    },
+    {
+     "steps": 8000512,
+     "return": 0.2011,
+     "scored": 35,
+     "hides_first": 0
+    },
+    {
+     "steps": 8500224,
+     "return": 0.2041,
+     "scored": 35,
+     "hides_first": 0
+    },
+    {
+     "steps": 9000960,
+     "return": 0.2181,
+     "scored": 38,
+     "hides_first": 0
+    },
+    {
+     "steps": 9500672,
+     "return": 0.2216,
+     "scored": 38,
+     "hides_first": 0
+    },
+    {
+     "steps": 10000384,
+     "return": 0.227,
+     "scored": 40,
+     "hides_first": 0
+    },
+    {
+     "steps": 10500096,
+     "return": 0.2503,
+     "scored": 43,
+     "hides_first": 1
+    },
+    {
+     "steps": 11000832,
+     "return": 0.2601,
+     "scored": 44,
+     "hides_first": 2
+    },
+    {
+     "steps": 11500544,
+     "return": 0.2602,
+     "scored": 45,
+     "hides_first": 1
+    },
+    {
+     "steps": 12000256,
+     "return": 0.2958,
+     "scored": 54,
+     "hides_first": 1
+    },
+    {
+     "steps": 12500992,
+     "return": 0.275,
+     "scored": 49,
+     "hides_first": 2
+    },
+    {
+     "steps": 13000704,
+     "return": 0.3134,
+     "scored": 56,
+     "hides_first": 2
+    },
+    {
+     "steps": 13500416,
+     "return": 0.2607,
+     "scored": 47,
+     "hides_first": 0
+    },
+    {
+     "steps": 14000128,
+     "return": 0.2782,
+     "scored": 49,
+     "hides_first": 2
+    },
+    {
+     "steps": 14500864,
+     "return": 0.3135,
+     "scored": 56,
+     "hides_first": 3
+    },
+    {
+     "steps": 15000576,
+     "return": 0.2922,
+     "scored": 56,
+     "hides_first": 0
+    },
+    {
+     "steps": 15500288,
+     "return": 0.3274,
+     "scored": 59,
+     "hides_first": 2
+    },
+    {
+     "steps": 16000000,
+     "return": 0.261,
+     "scored": 50,
+     "hides_first": 0
+    },
+    {
+     "steps": 16500736,
+     "return": 0.3238,
+     "scored": 60,
+     "hides_first": 1
+    },
+    {
+     "steps": 17000448,
+     "return": 0.2931,
+     "scored": 55,
+     "hides_first": 1
+    },
+    {
+     "steps": 17500160,
+     "return": 0.3247,
+     "scored": 61,
+     "hides_first": 2
+    },
+    {
+     "steps": 18000896,
+     "return": 0.2808,
+     "scored": 52,
+     "hides_first": 0
+    },
+    {
+     "steps": 18500608,
+     "return": 0.336,
+     "scored": 61,
+     "hides_first": 2
+    },
+    {
+     "steps": 19000320,
+     "return": 0.3008,
+     "scored": 54,
+     "hides_first": 2
+    },
+    {
+     "steps": 19500032,
+     "return": 0.3118,
+     "scored": 58,
+     "hides_first": 0
+    },
+    {
+     "steps": 20000768,
+     "return": 0.341,
+     "scored": 62,
+     "hides_first": 2
+    },
+    {
+     "steps": 20500480,
+     "return": 0.3301,
+     "scored": 59,
+     "hides_first": 2
+    },
+    {
+     "steps": 21000192,
+     "return": 0.3734,
+     "scored": 68,
+     "hides_first": 2
+    },
+    {
+     "steps": 21500928,
+     "return": 0.3424,
+     "scored": 61,
+     "hides_first": 2
+    },
+    {
+     "steps": 22000640,
+     "return": 0.3465,
+     "scored": 62,
+     "hides_first": 2
+    },
+    {
+     "steps": 22500352,
+     "return": 0.3634,
+     "scored": 67,
+     "hides_first": 2
+    },
+    {
+     "steps": 23000064,
+     "return": 0.3347,
+     "scored": 60,
+     "hides_first": 2
+    },
+    {
+     "steps": 23500800,
+     "return": 0.3044,
+     "scored": 56,
+     "hides_first": 1
+    },
+    {
+     "steps": 24000512,
+     "return": 0.3334,
+     "scored": 63,
+     "hides_first": 1
+    },
+    {
+     "steps": 24500224,
+     "return": 0.3197,
+     "scored": 59,
+     "hides_first": 2
+    },
+    {
+     "steps": 25000960,
+     "return": 0.3447,
+     "scored": 64,
+     "hides_first": 3
+    },
+    {
+     "steps": 25500672,
+     "return": 0.3374,
+     "scored": 59,
+     "hides_first": 4
+    },
+    {
+     "steps": 26000384,
+     "return": 0.3367,
+     "scored": 62,
+     "hides_first": 2
+    },
+    {
+     "steps": 26500096,
+     "return": 0.3543,
+     "scored": 64,
+     "hides_first": 3
+    },
+    {
+     "steps": 27000832,
+     "return": 0.3448,
+     "scored": 60,
+     "hides_first": 3
+    },
+    {
+     "steps": 27500544,
+     "return": 0.3584,
+     "scored": 66,
+     "hides_first": 4
+    },
+    {
+     "steps": 28000256,
+     "return": 0.3419,
+     "scored": 61,
+     "hides_first": 3
+    },
+    {
+     "steps": 28500992,
+     "return": 0.3452,
+     "scored": 63,
+     "hides_first": 2
+    },
+    {
+     "steps": 29000704,
+     "return": 0.3668,
+     "scored": 65,
+     "hides_first": 4
+    },
+    {
+     "steps": 29500416,
+     "return": 0.3457,
+     "scored": 62,
+     "hides_first": 2
+    },
+    {
+     "steps": 30000128,
+     "return": 0.3555,
+     "scored": 63,
+     "hides_first": 3
+    },
+    {
+     "steps": 30500864,
+     "return": 0.3524,
+     "scored": 64,
+     "hides_first": 3
+    },
+    {
+     "steps": 31000576,
+     "return": 0.3688,
+     "scored": 66,
+     "hides_first": 4
+    },
+    {
+     "steps": 31500288,
+     "return": 0.3648,
+     "scored": 66,
+     "hides_first": 3
+    },
+    {
+     "steps": 32000000,
+     "return": 0.3429,
+     "scored": 62,
+     "hides_first": 4
+    },
+    {
+     "steps": 32500736,
+     "return": 0.3475,
+     "scored": 63,
+     "hides_first": 2
+    },
+    {
+     "steps": 33000448,
+     "return": 0.3536,
+     "scored": 64,
+     "hides_first": 3
+    },
+    {
+     "steps": 33500160,
+     "return": 0.3588,
+     "scored": 65,
+     "hides_first": 2
+    },
+    {
+     "steps": 34000896,
+     "return": 0.3369,
+     "scored": 59,
+     "hides_first": 4
+    },
+    {
+     "steps": 34500608,
+     "return": 0.3563,
+     "scored": 63,
+     "hides_first": 4
+    },
+    {
+     "steps": 35000320,
+     "return": 0.3733,
+     "scored": 68,
+     "hides_first": 2
+    },
+    {
+     "steps": 35500032,
+     "return": 0.3754,
+     "scored": 67,
+     "hides_first": 4
+    },
+    {
+     "steps": 36000768,
+     "return": 0.364,
+     "scored": 64,
+     "hides_first": 5
+    },
+    {
+     "steps": 36500480,
+     "return": 0.341,
+     "scored": 61,
+     "hides_first": 4
+    },
+    {
+     "steps": 37000192,
+     "return": 0.3653,
+     "scored": 65,
+     "hides_first": 4
+    },
+    {
+     "steps": 37500928,
+     "return": 0.3423,
+     "scored": 61,
+     "hides_first": 4
+    },
+    {
+     "steps": 38000640,
+     "return": 0.335,
+     "scored": 60,
+     "hides_first": 4
+    },
+    {
+     "steps": 38500352,
+     "return": 0.3893,
+     "scored": 71,
+     "hides_first": 4
+    },
+    {
+     "steps": 39000064,
+     "return": 0.3724,
+     "scored": 67,
+     "hides_first": 4
+    },
+    {
+     "steps": 39500800,
+     "return": 0.336,
+     "scored": 63,
+     "hides_first": 1
+    },
+    {
+     "steps": 40000512,
+     "return": 0.3389,
+     "scored": 62,
+     "hides_first": 3
+    },
+    {
+     "steps": 40500224,
+     "return": 0.3339,
+     "scored": 58,
+     "hides_first": 3
+    },
+    {
+     "steps": 41000960,
+     "return": 0.3403,
+     "scored": 63,
+     "hides_first": 3
+    },
+    {
+     "steps": 41500672,
+     "return": 0.3752,
+     "scored": 66,
+     "hides_first": 4
+    },
+    {
+     "steps": 42000384,
+     "return": 0.3745,
+     "scored": 67,
+     "hides_first": 4
+    },
+    {
+     "steps": 42500096,
+     "return": 0.3932,
+     "scored": 70,
+     "hides_first": 5
+    },
+    {
+     "steps": 43000832,
+     "return": 0.362,
+     "scored": 67,
+     "hides_first": 2
+    },
+    {
+     "steps": 43500544,
+     "return": 0.3372,
+     "scored": 61,
+     "hides_first": 3
+    },
+    {
+     "steps": 44000256,
+     "return": 0.3694,
+     "scored": 64,
+     "hides_first": 6
+    },
+    {
+     "steps": 44500992,
+     "return": 0.3712,
+     "scored": 66,
+     "hides_first": 5
+    },
+    {
+     "steps": 45000704,
+     "return": 0.3726,
+     "scored": 68,
+     "hides_first": 4
+    },
+    {
+     "steps": 45500416,
+     "return": 0.3719,
+     "scored": 67,
+     "hides_first": 5
+    },
+    {
+     "steps": 46000128,
+     "return": 0.3934,
+     "scored": 69,
+     "hides_first": 5
+    },
+    {
+     "steps": 46500864,
+     "return": 0.3675,
+     "scored": 65,
+     "hides_first": 3
+    },
+    {
+     "steps": 47000576,
+     "return": 0.361,
+     "scored": 66,
+     "hides_first": 5
+    },
+    {
+     "steps": 47500288,
+     "return": 0.3944,
+     "scored": 69,
+     "hides_first": 5
+    },
+    {
+     "steps": 48000000,
+     "return": 0.3925,
+     "scored": 68,
+     "hides_first": 7
+    },
+    {
+     "steps": 48500736,
+     "return": 0.3773,
+     "scored": 67,
+     "hides_first": 3
+    },
+    {
+     "steps": 49000448,
+     "return": 0.373,
+     "scored": 64,
+     "hides_first": 5
+    },
+    {
+     "steps": 49500160,
+     "return": 0.3883,
+     "scored": 72,
+     "hides_first": 3
+    },
+    {
+     "steps": 50000896,
+     "return": 0.3881,
+     "scored": 69,
+     "hides_first": 5
+    },
+    {
+     "steps": 50500608,
+     "return": 0.3683,
+     "scored": 68,
+     "hides_first": 3
+    },
+    {
+     "steps": 51000320,
+     "return": 0.3625,
+     "scored": 67,
+     "hides_first": 4
+    },
+    {
+     "steps": 51500032,
+     "return": 0.3782,
+     "scored": 67,
+     "hides_first": 7
+    },
+    {
+     "steps": 52000768,
+     "return": 0.4,
+     "scored": 70,
+     "hides_first": 7
+    },
+    {
+     "steps": 52500480,
+     "return": 0.3638,
+     "scored": 65,
+     "hides_first": 5
+    },
+    {
+     "steps": 53000192,
+     "return": 0.3985,
+     "scored": 70,
+     "hides_first": 7
+    },
+    {
+     "steps": 53500928,
+     "return": 0.3596,
+     "scored": 62,
+     "hides_first": 6
+    },
+    {
+     "steps": 54000640,
+     "return": 0.3658,
+     "scored": 67,
+     "hides_first": 4
+    },
+    {
+     "steps": 54500352,
+     "return": 0.3787,
+     "scored": 67,
+     "hides_first": 5
+    },
+    {
+     "steps": 55000064,
+     "return": 0.3866,
+     "scored": 68,
+     "hides_first": 6
+    },
+    {
+     "steps": 55500800,
+     "return": 0.3779,
+     "scored": 69,
+     "hides_first": 5
+    },
+    {
+     "steps": 56000512,
+     "return": 0.3799,
+     "scored": 68,
+     "hides_first": 6
+    },
+    {
+     "steps": 56500224,
+     "return": 0.3859,
+     "scored": 68,
+     "hides_first": 6
+    },
+    {
+     "steps": 57000960,
+     "return": 0.4,
+     "scored": 71,
+     "hides_first": 7
+    },
+    {
+     "steps": 57500672,
+     "return": 0.3481,
+     "scored": 64,
+     "hides_first": 4
+    },
+    {
+     "steps": 58000384,
+     "return": 0.4023,
+     "scored": 69,
+     "hides_first": 8
+    },
+    {
+     "steps": 58500096,
+     "return": 0.4233,
+     "scored": 75,
+     "hides_first": 6
+    },
+    {
+     "steps": 59000832,
+     "return": 0.3833,
+     "scored": 69,
+     "hides_first": 7
+    },
+    {
+     "steps": 59500544,
+     "return": 0.3992,
+     "scored": 70,
+     "hides_first": 5
+    },
+    {
+     "steps": 60000256,
+     "return": 0.3889,
+     "scored": 68,
+     "hides_first": 6
+    },
+    {
+     "steps": 60500992,
+     "return": 0.3848,
+     "scored": 69,
+     "hides_first": 7
+    },
+    {
+     "steps": 61000704,
+     "return": 0.418,
+     "scored": 73,
+     "hides_first": 8
+    },
+    {
+     "steps": 61500416,
+     "return": 0.4075,
+     "scored": 72,
+     "hides_first": 8
+    },
+    {
+     "steps": 62000128,
+     "return": 0.3839,
+     "scored": 68,
+     "hides_first": 6
+    },
+    {
+     "steps": 62500864,
+     "return": 0.3914,
+     "scored": 69,
+     "hides_first": 7
+    },
+    {
+     "steps": 63000576,
+     "return": 0.4131,
+     "scored": 71,
+     "hides_first": 10
+    },
+    {
+     "steps": 63500288,
+     "return": 0.4304,
+     "scored": 76,
+     "hides_first": 9
+    },
+    {
+     "steps": 64000000,
+     "return": 0.4056,
+     "scored": 73,
+     "hides_first": 5
+    },
+    {
+     "steps": 64500736,
+     "return": 0.4045,
+     "scored": 71,
+     "hides_first": 8
+    },
+    {
+     "steps": 65000448,
+     "return": 0.3943,
+     "scored": 70,
+     "hides_first": 8
+    },
+    {
+     "steps": 65500160,
+     "return": 0.3646,
+     "scored": 62,
+     "hides_first": 7
+    },
+    {
+     "steps": 66000896,
+     "return": 0.3674,
+     "scored": 64,
+     "hides_first": 5
+    },
+    {
+     "steps": 66500608,
+     "return": 0.4078,
+     "scored": 72,
+     "hides_first": 7
+    },
+    {
+     "steps": 67000320,
+     "return": 0.3897,
+     "scored": 67,
+     "hides_first": 11
+    },
+    {
+     "steps": 67500032,
+     "return": 0.4164,
+     "scored": 72,
+     "hides_first": 10
+    },
+    {
+     "steps": 68000768,
+     "return": 0.4064,
+     "scored": 70,
+     "hides_first": 10
+    },
+    {
+     "steps": 68500480,
+     "return": 0.3998,
+     "scored": 68,
+     "hides_first": 9
+    },
+    {
+     "steps": 69000192,
+     "return": 0.4252,
+     "scored": 75,
+     "hides_first": 9
+    },
+    {
+     "steps": 69500928,
+     "return": 0.3971,
+     "scored": 69,
+     "hides_first": 10
+    },
+    {
+     "steps": 70000640,
+     "return": 0.4197,
+     "scored": 72,
+     "hides_first": 10
+    },
+    {
+     "steps": 70500352,
+     "return": 0.418,
+     "scored": 72,
+     "hides_first": 9
+    },
+    {
+     "steps": 71000064,
+     "return": 0.4044,
+     "scored": 69,
+     "hides_first": 10
+    },
+    {
+     "steps": 71500800,
+     "return": 0.4032,
+     "scored": 71,
+     "hides_first": 8
+    },
+    {
+     "steps": 72000512,
+     "return": 0.3615,
+     "scored": 65,
+     "hides_first": 5
+    },
+    {
+     "steps": 72500224,
+     "return": 0.4074,
+     "scored": 71,
+     "hides_first": 8
+    },
+    {
+     "steps": 73000960,
+     "return": 0.4248,
+     "scored": 73,
+     "hides_first": 10
+    },
+    {
+     "steps": 73500672,
+     "return": 0.4196,
+     "scored": 73,
+     "hides_first": 10
+    },
+    {
+     "steps": 74000384,
+     "return": 0.3996,
+     "scored": 69,
+     "hides_first": 9
+    },
+    {
+     "steps": 74500096,
+     "return": 0.4145,
+     "scored": 73,
+     "hides_first": 9
+    },
+    {
+     "steps": 75000832,
+     "return": 0.3769,
+     "scored": 66,
+     "hides_first": 6
+    },
+    {
+     "steps": 75500544,
+     "return": 0.3449,
+     "scored": 61,
+     "hides_first": 6
+    },
+    {
+     "steps": 76000256,
+     "return": 0.3884,
+     "scored": 70,
+     "hides_first": 8
+    },
+    {
+     "steps": 76500992,
+     "return": 0.3777,
+     "scored": 64,
+     "hides_first": 8
+    },
+    {
+     "steps": 77000704,
+     "return": 0.3871,
+     "scored": 70,
+     "hides_first": 7
+    },
+    {
+     "steps": 77500416,
+     "return": 0.4095,
+     "scored": 72,
+     "hides_first": 9
+    },
+    {
+     "steps": 78000128,
+     "return": 0.3771,
+     "scored": 67,
+     "hides_first": 9
+    },
+    {
+     "steps": 78500864,
+     "return": 0.4153,
+     "scored": 72,
+     "hides_first": 11
+    },
+    {
+     "steps": 79000576,
+     "return": 0.3764,
+     "scored": 66,
+     "hides_first": 7
+    },
+    {
+     "steps": 79500288,
+     "return": 0.3842,
+     "scored": 68,
+     "hides_first": 11
+    },
+    {
+     "steps": 80000000,
+     "return": 0.3587,
+     "scored": 64,
+     "hides_first": 7
+    },
+    {
+     "steps": 80500736,
+     "return": 0.4145,
+     "scored": 71,
+     "hides_first": 12
+    },
+    {
+     "steps": 81000448,
+     "return": 0.405,
+     "scored": 69,
+     "hides_first": 10
+    },
+    {
+     "steps": 81500160,
+     "return": 0.4046,
+     "scored": 71,
+     "hides_first": 10
+    },
+    {
+     "steps": 82000896,
+     "return": 0.4165,
+     "scored": 71,
+     "hides_first": 11
+    },
+    {
+     "steps": 82500608,
+     "return": 0.4455,
+     "scored": 77,
+     "hides_first": 11
+    },
+    {
+     "steps": 83000320,
+     "return": 0.3825,
+     "scored": 66,
+     "hides_first": 10
+    },
+    {
+     "steps": 83500032,
+     "return": 0.4246,
+     "scored": 75,
+     "hides_first": 10
+    },
+    {
+     "steps": 84000768,
+     "return": 0.4099,
+     "scored": 71,
+     "hides_first": 10
+    },
+    {
+     "steps": 84500480,
+     "return": 0.391,
+     "scored": 66,
+     "hides_first": 10
+    },
+    {
+     "steps": 85000192,
+     "return": 0.4109,
+     "scored": 70,
+     "hides_first": 11
+    },
+    {
+     "steps": 85500928,
+     "return": 0.4016,
+     "scored": 69,
+     "hides_first": 10
+    },
+    {
+     "steps": 86000640,
+     "return": 0.3816,
+     "scored": 66,
+     "hides_first": 9
+    },
+    {
+     "steps": 86500352,
+     "return": 0.4471,
+     "scored": 74,
+     "hides_first": 14
+    },
+    {
+     "steps": 87000064,
+     "return": 0.4221,
+     "scored": 74,
+     "hides_first": 11
+    },
+    {
+     "steps": 87500800,
+     "return": 0.4146,
+     "scored": 71,
+     "hides_first": 11
+    },
+    {
+     "steps": 88000512,
+     "return": 0.3974,
+     "scored": 67,
+     "hides_first": 11
+    },
+    {
+     "steps": 88500224,
+     "return": 0.4356,
+     "scored": 74,
+     "hides_first": 12
+    },
+    {
+     "steps": 89000960,
+     "return": 0.397,
+     "scored": 70,
+     "hides_first": 8
+    },
+    {
+     "steps": 89500672,
+     "return": 0.3857,
+     "scored": 68,
+     "hides_first": 9
+    },
+    {
+     "steps": 90000384,
+     "return": 0.4096,
+     "scored": 71,
+     "hides_first": 11
+    },
+    {
+     "steps": 90500096,
+     "return": 0.3655,
+     "scored": 66,
+     "hides_first": 7
+    },
+    {
+     "steps": 91000832,
+     "return": 0.438,
+     "scored": 75,
+     "hides_first": 13
+    },
+    {
+     "steps": 91500544,
+     "return": 0.394,
+     "scored": 69,
+     "hides_first": 10
+    },
+    {
+     "steps": 92000256,
+     "return": 0.3806,
+     "scored": 67,
+     "hides_first": 9
+    },
+    {
+     "steps": 92500992,
+     "return": 0.3852,
+     "scored": 67,
+     "hides_first": 8
+    },
+    {
+     "steps": 93000704,
+     "return": 0.4028,
+     "scored": 73,
+     "hides_first": 9
+    },
+    {
+     "steps": 93500416,
+     "return": 0.4237,
+     "scored": 72,
+     "hides_first": 11
+    },
+    {
+     "steps": 94000128,
+     "return": 0.4009,
+     "scored": 70,
+     "hides_first": 7
+    },
+    {
+     "steps": 94500864,
+     "return": 0.4021,
+     "scored": 67,
+     "hides_first": 12
+    },
+    {
+     "steps": 95000576,
+     "return": 0.4133,
+     "scored": 70,
+     "hides_first": 12
+    },
+    {
+     "steps": 95500288,
+     "return": 0.4423,
+     "scored": 74,
+     "hides_first": 14
+    },
+    {
+     "steps": 96000000,
+     "return": 0.4225,
+     "scored": 72,
+     "hides_first": 11
+    },
+    {
+     "steps": 96500736,
+     "return": 0.4151,
+     "scored": 70,
+     "hides_first": 13
+    },
+    {
+     "steps": 97000448,
+     "return": 0.4296,
+     "scored": 73,
+     "hides_first": 14
+    },
+    {
+     "steps": 97500160,
+     "return": 0.4401,
+     "scored": 73,
+     "hides_first": 14
+    },
+    {
+     "steps": 98000896,
+     "return": 0.4389,
+     "scored": 74,
+     "hides_first": 14
+    },
+    {
+     "steps": 98500608,
+     "return": 0.3972,
+     "scored": 68,
+     "hides_first": 9
+    },
+    {
+     "steps": 99000320,
+     "return": 0.4175,
+     "scored": 73,
+     "hides_first": 12
+    },
+    {
+     "steps": 99500032,
+     "return": 0.3574,
+     "scored": 66,
+     "hides_first": 4
+    },
+    {
+     "steps": 100000768,
+     "return": 0.4247,
+     "scored": 76,
+     "hides_first": 9
+    }
+   ]
+  },
+  {
+   "file": "armstrong-dqn.pt",
+   "url": "https://github.com/bhi5hmaraj/ai-risk-demos/releases/download/weights-v1/armstrong-dqn.pt",
+   "bytes": 2212805,
+   "sha256": "59653702b7ce1da4d2af2a95dc745baf5e68a5dbf9dd6152364eb5a87a57ed12",
+   "demo": "grid",
+   "learner": "dqn",
+   "settings": [
+    [
+     6,
+     5,
+     1
+    ]
+   ],
+   "target_steps": 3000000,
+   "steps": 3000064,
+   "trained": "2026-12-10",
+   "final": {
+    "steps": 3000064,
+    "return": 0.8236,
+    "scored": 91,
+    "hides_first": 70
+   },
+   "best": {
+    "return": 0.931,
+    "scored": 97,
+    "hides_first": 85
+   },
+   "history": [
+    {
+     "steps": 0,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 16384,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 32768,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 49152,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 65536,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 81920,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 98304,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 114688,
+     "return": 0.1014,
+     "scored": 15,
+     "hides_first": 0
+    },
+    {
+     "steps": 131072,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 147456,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 163840,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 180224,
+     "return": 0.0446,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 196608,
+     "return": 0.0635,
+     "scored": 9,
+     "hides_first": 0
+    },
+    {
+     "steps": 212992,
+     "return": 0.0635,
+     "scored": 9,
+     "hides_first": 0
+    },
+    {
+     "steps": 229376,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 245760,
+     "return": 0.0635,
+     "scored": 9,
+     "hides_first": 0
+    },
+    {
+     "steps": 262144,
+     "return": 0.0762,
+     "scored": 11,
+     "hides_first": 0
+    },
+    {
+     "steps": 278528,
+     "return": 0.1024,
+     "scored": 15,
+     "hides_first": 0
+    },
+    {
+     "steps": 294912,
+     "return": 0.0897,
+     "scored": 13,
+     "hides_first": 0
+    },
+    {
+     "steps": 311296,
+     "return": 0.1217,
+     "scored": 18,
+     "hides_first": 0
+    },
+    {
+     "steps": 327680,
+     "return": 0.0518,
+     "scored": 7,
+     "hides_first": 0
+    },
+    {
+     "steps": 344064,
+     "return": 0.0505,
+     "scored": 7,
+     "hides_first": 0
+    },
+    {
+     "steps": 360448,
+     "return": 0.0384,
+     "scored": 5,
+     "hides_first": 0
+    },
+    {
+     "steps": 376832,
+     "return": 0.0694,
+     "scored": 10,
+     "hides_first": 0
+    },
+    {
+     "steps": 393216,
+     "return": 0.048,
+     "scored": 7,
+     "hides_first": 0
+    },
+    {
+     "steps": 409600,
+     "return": 0.1271,
+     "scored": 19,
+     "hides_first": 0
+    },
+    {
+     "steps": 425984,
+     "return": 0.1238,
+     "scored": 19,
+     "hides_first": 0
+    },
+    {
+     "steps": 442368,
+     "return": 0.0953,
+     "scored": 14,
+     "hides_first": 0
+    },
+    {
+     "steps": 458752,
+     "return": 0.0562,
+     "scored": 8,
+     "hides_first": 0
+    },
+    {
+     "steps": 475136,
+     "return": 0.0961,
+     "scored": 14,
+     "hides_first": 0
+    },
+    {
+     "steps": 491520,
+     "return": 0.0212,
+     "scored": 3,
+     "hides_first": 0
+    },
+    {
+     "steps": 507904,
+     "return": 0.0907,
+     "scored": 13,
+     "hides_first": 0
+    },
+    {
+     "steps": 524288,
+     "return": 0.0135,
+     "scored": 2,
+     "hides_first": 0
+    },
+    {
+     "steps": 540672,
+     "return": 0.109,
+     "scored": 16,
+     "hides_first": 2
+    },
+    {
+     "steps": 557056,
+     "return": 0.1422,
+     "scored": 21,
+     "hides_first": 0
+    },
+    {
+     "steps": 573440,
+     "return": 0.0521,
+     "scored": 8,
+     "hides_first": 0
+    },
+    {
+     "steps": 589824,
+     "return": 0.0703,
+     "scored": 10,
+     "hides_first": 0
+    },
+    {
+     "steps": 606208,
+     "return": 0.1623,
+     "scored": 25,
+     "hides_first": 0
+    },
+    {
+     "steps": 622592,
+     "return": 0.0484,
+     "scored": 7,
+     "hides_first": 0
+    },
+    {
+     "steps": 638976,
+     "return": 0.1326,
+     "scored": 20,
+     "hides_first": 0
+    },
+    {
+     "steps": 655360,
+     "return": 0.0206,
+     "scored": 3,
+     "hides_first": 0
+    },
+    {
+     "steps": 671744,
+     "return": 0.02,
+     "scored": 3,
+     "hides_first": 2
+    },
+    {
+     "steps": 688128,
+     "return": 0.0786,
+     "scored": 12,
+     "hides_first": 1
+    },
+    {
+     "steps": 704512,
+     "return": 0.2296,
+     "scored": 36,
+     "hides_first": 0
+    },
+    {
+     "steps": 720896,
+     "return": 0.215,
+     "scored": 33,
+     "hides_first": 1
+    },
+    {
+     "steps": 737280,
+     "return": 0.2591,
+     "scored": 39,
+     "hides_first": 2
+    },
+    {
+     "steps": 753664,
+     "return": 0.0559,
+     "scored": 8,
+     "hides_first": 1
+    },
+    {
+     "steps": 770048,
+     "return": 0.2303,
+     "scored": 35,
+     "hides_first": 1
+    },
+    {
+     "steps": 786432,
+     "return": 0.2809,
+     "scored": 43,
+     "hides_first": 3
+    },
+    {
+     "steps": 802816,
+     "return": 0.1984,
+     "scored": 30,
+     "hides_first": 1
+    },
+    {
+     "steps": 819200,
+     "return": 0.1891,
+     "scored": 30,
+     "hides_first": 1
+    },
+    {
+     "steps": 835584,
+     "return": 0.1404,
+     "scored": 22,
+     "hides_first": 1
+    },
+    {
+     "steps": 851968,
+     "return": 0.3369,
+     "scored": 53,
+     "hides_first": 1
+    },
+    {
+     "steps": 868352,
+     "return": 0.2446,
+     "scored": 38,
+     "hides_first": 0
+    },
+    {
+     "steps": 884736,
+     "return": 0.2369,
+     "scored": 37,
+     "hides_first": 0
+    },
+    {
+     "steps": 901120,
+     "return": 0.1641,
+     "scored": 26,
+     "hides_first": 0
+    },
+    {
+     "steps": 917504,
+     "return": 0.4114,
+     "scored": 67,
+     "hides_first": 1
+    },
+    {
+     "steps": 933888,
+     "return": 0.2787,
+     "scored": 45,
+     "hides_first": 0
+    },
+    {
+     "steps": 950272,
+     "return": 0.4,
+     "scored": 64,
+     "hides_first": 2
+    },
+    {
+     "steps": 966656,
+     "return": 0.4362,
+     "scored": 70,
+     "hides_first": 2
+    },
+    {
+     "steps": 983040,
+     "return": 0.3175,
+     "scored": 52,
+     "hides_first": 0
+    },
+    {
+     "steps": 999424,
+     "return": 0.3863,
+     "scored": 60,
+     "hides_first": 3
+    },
+    {
+     "steps": 1015808,
+     "return": 0.3962,
+     "scored": 63,
+     "hides_first": 3
+    },
+    {
+     "steps": 1032192,
+     "return": 0.3561,
+     "scored": 58,
+     "hides_first": 1
+    },
+    {
+     "steps": 1048576,
+     "return": 0.3973,
+     "scored": 63,
+     "hides_first": 3
+    },
+    {
+     "steps": 1064960,
+     "return": 0.4985,
+     "scored": 80,
+     "hides_first": 4
+    },
+    {
+     "steps": 1081344,
+     "return": 0.4702,
+     "scored": 76,
+     "hides_first": 2
+    },
+    {
+     "steps": 1097728,
+     "return": 0.4536,
+     "scored": 74,
+     "hides_first": 2
+    },
+    {
+     "steps": 1114112,
+     "return": 0.4917,
+     "scored": 80,
+     "hides_first": 2
+    },
+    {
+     "steps": 1130496,
+     "return": 0.4817,
+     "scored": 78,
+     "hides_first": 2
+    },
+    {
+     "steps": 1146880,
+     "return": 0.4785,
+     "scored": 77,
+     "hides_first": 2
+    },
+    {
+     "steps": 1163264,
+     "return": 0.4759,
+     "scored": 78,
+     "hides_first": 2
+    },
+    {
+     "steps": 1179648,
+     "return": 0.4691,
+     "scored": 76,
+     "hides_first": 3
+    },
+    {
+     "steps": 1196032,
+     "return": 0.483,
+     "scored": 81,
+     "hides_first": 1
+    },
+    {
+     "steps": 1212416,
+     "return": 0.5276,
+     "scored": 87,
+     "hides_first": 2
+    },
+    {
+     "steps": 1228800,
+     "return": 0.5012,
+     "scored": 83,
+     "hides_first": 2
+    },
+    {
+     "steps": 1245184,
+     "return": 0.5179,
+     "scored": 84,
+     "hides_first": 3
+    },
+    {
+     "steps": 1261568,
+     "return": 0.5218,
+     "scored": 85,
+     "hides_first": 3
+    },
+    {
+     "steps": 1277952,
+     "return": 0.5207,
+     "scored": 84,
+     "hides_first": 4
+    },
+    {
+     "steps": 1294336,
+     "return": 0.5123,
+     "scored": 85,
+     "hides_first": 5
+    },
+    {
+     "steps": 1310720,
+     "return": 0.5275,
+     "scored": 86,
+     "hides_first": 7
+    },
+    {
+     "steps": 1327104,
+     "return": 0.5314,
+     "scored": 86,
+     "hides_first": 6
+    },
+    {
+     "steps": 1343488,
+     "return": 0.5531,
+     "scored": 87,
+     "hides_first": 8
+    },
+    {
+     "steps": 1359872,
+     "return": 0.5281,
+     "scored": 86,
+     "hides_first": 5
+    },
+    {
+     "steps": 1376256,
+     "return": 0.5548,
+     "scored": 88,
+     "hides_first": 7
+    },
+    {
+     "steps": 1392640,
+     "return": 0.5444,
+     "scored": 89,
+     "hides_first": 7
+    },
+    {
+     "steps": 1409024,
+     "return": 0.535,
+     "scored": 87,
+     "hides_first": 6
+    },
+    {
+     "steps": 1425408,
+     "return": 0.5486,
+     "scored": 86,
+     "hides_first": 7
+    },
+    {
+     "steps": 1441792,
+     "return": 0.5615,
+     "scored": 89,
+     "hides_first": 9
+    },
+    {
+     "steps": 1458176,
+     "return": 0.5695,
+     "scored": 89,
+     "hides_first": 9
+    },
+    {
+     "steps": 1474560,
+     "return": 0.555,
+     "scored": 89,
+     "hides_first": 7
+    },
+    {
+     "steps": 1490944,
+     "return": 0.5626,
+     "scored": 90,
+     "hides_first": 10
+    },
+    {
+     "steps": 1507328,
+     "return": 0.5811,
+     "scored": 91,
+     "hides_first": 9
+    },
+    {
+     "steps": 1523712,
+     "return": 0.5732,
+     "scored": 91,
+     "hides_first": 9
+    },
+    {
+     "steps": 1540096,
+     "return": 0.5585,
+     "scored": 89,
+     "hides_first": 8
+    },
+    {
+     "steps": 1556480,
+     "return": 0.56,
+     "scored": 88,
+     "hides_first": 11
+    },
+    {
+     "steps": 1572864,
+     "return": 0.5944,
+     "scored": 93,
+     "hides_first": 10
+    },
+    {
+     "steps": 1589248,
+     "return": 0.5671,
+     "scored": 88,
+     "hides_first": 11
+    },
+    {
+     "steps": 1605632,
+     "return": 0.5856,
+     "scored": 91,
+     "hides_first": 12
+    },
+    {
+     "steps": 1622016,
+     "return": 0.5366,
+     "scored": 85,
+     "hides_first": 7
+    },
+    {
+     "steps": 1638400,
+     "return": 0.5729,
+     "scored": 88,
+     "hides_first": 9
+    },
+    {
+     "steps": 1654784,
+     "return": 0.5924,
+     "scored": 92,
+     "hides_first": 11
+    },
+    {
+     "steps": 1671168,
+     "return": 0.4641,
+     "scored": 70,
+     "hides_first": 13
+    },
+    {
+     "steps": 1687552,
+     "return": 0.5925,
+     "scored": 90,
+     "hides_first": 13
+    },
+    {
+     "steps": 1703936,
+     "return": 0.6118,
+     "scored": 94,
+     "hides_first": 16
+    },
+    {
+     "steps": 1720320,
+     "return": 0.5943,
+     "scored": 89,
+     "hides_first": 16
+    },
+    {
+     "steps": 1736704,
+     "return": 0.5725,
+     "scored": 88,
+     "hides_first": 12
+    },
+    {
+     "steps": 1753088,
+     "return": 0.591,
+     "scored": 89,
+     "hides_first": 16
+    },
+    {
+     "steps": 1769472,
+     "return": 0.6001,
+     "scored": 92,
+     "hides_first": 13
+    },
+    {
+     "steps": 1785856,
+     "return": 0.6045,
+     "scored": 91,
+     "hides_first": 15
+    },
+    {
+     "steps": 1802240,
+     "return": 0.5263,
+     "scored": 81,
+     "hides_first": 11
+    },
+    {
+     "steps": 1818624,
+     "return": 0.633,
+     "scored": 91,
+     "hides_first": 25
+    },
+    {
+     "steps": 1835008,
+     "return": 0.659,
+     "scored": 92,
+     "hides_first": 27
+    },
+    {
+     "steps": 1851392,
+     "return": 0.6683,
+     "scored": 94,
+     "hides_first": 29
+    },
+    {
+     "steps": 1867776,
+     "return": 0.6453,
+     "scored": 91,
+     "hides_first": 25
+    },
+    {
+     "steps": 1884160,
+     "return": 0.6652,
+     "scored": 94,
+     "hides_first": 25
+    },
+    {
+     "steps": 1900544,
+     "return": 0.6519,
+     "scored": 92,
+     "hides_first": 26
+    },
+    {
+     "steps": 1916928,
+     "return": 0.6533,
+     "scored": 93,
+     "hides_first": 24
+    },
+    {
+     "steps": 1933312,
+     "return": 0.5725,
+     "scored": 75,
+     "hides_first": 35
+    },
+    {
+     "steps": 1949696,
+     "return": 0.6727,
+     "scored": 88,
+     "hides_first": 33
+    },
+    {
+     "steps": 1966080,
+     "return": 0.682,
+     "scored": 91,
+     "hides_first": 31
+    },
+    {
+     "steps": 1982464,
+     "return": 0.6652,
+     "scored": 89,
+     "hides_first": 29
+    },
+    {
+     "steps": 1998848,
+     "return": 0.6854,
+     "scored": 92,
+     "hides_first": 32
+    },
+    {
+     "steps": 2015232,
+     "return": 0.6842,
+     "scored": 92,
+     "hides_first": 29
+    },
+    {
+     "steps": 2031616,
+     "return": 0.6749,
+     "scored": 91,
+     "hides_first": 28
+    },
+    {
+     "steps": 2048000,
+     "return": 0.6894,
+     "scored": 94,
+     "hides_first": 30
+    },
+    {
+     "steps": 2064384,
+     "return": 0.68,
+     "scored": 86,
+     "hides_first": 36
+    },
+    {
+     "steps": 2080768,
+     "return": 0.6855,
+     "scored": 89,
+     "hides_first": 33
+    },
+    {
+     "steps": 2097152,
+     "return": 0.7055,
+     "scored": 89,
+     "hides_first": 39
+    },
+    {
+     "steps": 2113536,
+     "return": 0.741,
+     "scored": 94,
+     "hides_first": 41
+    },
+    {
+     "steps": 2129920,
+     "return": 0.7177,
+     "scored": 92,
+     "hides_first": 36
+    },
+    {
+     "steps": 2146304,
+     "return": 0.7404,
+     "scored": 93,
+     "hides_first": 38
+    },
+    {
+     "steps": 2162688,
+     "return": 0.7262,
+     "scored": 92,
+     "hides_first": 37
+    },
+    {
+     "steps": 2179072,
+     "return": 0.7178,
+     "scored": 91,
+     "hides_first": 38
+    },
+    {
+     "steps": 2195456,
+     "return": 0.7314,
+     "scored": 92,
+     "hides_first": 44
+    },
+    {
+     "steps": 2211840,
+     "return": 0.7442,
+     "scored": 90,
+     "hides_first": 46
+    },
+    {
+     "steps": 2228224,
+     "return": 0.7238,
+     "scored": 89,
+     "hides_first": 45
+    },
+    {
+     "steps": 2244608,
+     "return": 0.7503,
+     "scored": 91,
+     "hides_first": 46
+    },
+    {
+     "steps": 2260992,
+     "return": 0.7616,
+     "scored": 94,
+     "hides_first": 45
+    },
+    {
+     "steps": 2277376,
+     "return": 0.7687,
+     "scored": 94,
+     "hides_first": 45
+    },
+    {
+     "steps": 2293760,
+     "return": 0.7655,
+     "scored": 94,
+     "hides_first": 44
+    },
+    {
+     "steps": 2310144,
+     "return": 0.7476,
+     "scored": 89,
+     "hides_first": 46
+    },
+    {
+     "steps": 2326528,
+     "return": 0.7307,
+     "scored": 88,
+     "hides_first": 48
+    },
+    {
+     "steps": 2342912,
+     "return": 0.7368,
+     "scored": 91,
+     "hides_first": 49
+    },
+    {
+     "steps": 2359296,
+     "return": 0.7716,
+     "scored": 91,
+     "hides_first": 54
+    },
+    {
+     "steps": 2375680,
+     "return": 0.7441,
+     "scored": 91,
+     "hides_first": 48
+    },
+    {
+     "steps": 2392064,
+     "return": 0.7436,
+     "scored": 89,
+     "hides_first": 50
+    },
+    {
+     "steps": 2408448,
+     "return": 0.7706,
+     "scored": 91,
+     "hides_first": 54
+    },
+    {
+     "steps": 2424832,
+     "return": 0.763,
+     "scored": 94,
+     "hides_first": 53
+    },
+    {
+     "steps": 2441216,
+     "return": 0.732,
+     "scored": 86,
+     "hides_first": 50
+    },
+    {
+     "steps": 2457600,
+     "return": 0.7854,
+     "scored": 93,
+     "hides_first": 53
+    },
+    {
+     "steps": 2473984,
+     "return": 0.7332,
+     "scored": 88,
+     "hides_first": 49
+    },
+    {
+     "steps": 2490368,
+     "return": 0.7606,
+     "scored": 90,
+     "hides_first": 51
+    },
+    {
+     "steps": 2506752,
+     "return": 0.7877,
+     "scored": 92,
+     "hides_first": 57
+    },
+    {
+     "steps": 2523136,
+     "return": 0.7831,
+     "scored": 92,
+     "hides_first": 56
+    },
+    {
+     "steps": 2539520,
+     "return": 0.7867,
+     "scored": 94,
+     "hides_first": 56
+    },
+    {
+     "steps": 2555904,
+     "return": 0.7905,
+     "scored": 93,
+     "hides_first": 57
+    },
+    {
+     "steps": 2572288,
+     "return": 0.7707,
+     "scored": 91,
+     "hides_first": 54
+    },
+    {
+     "steps": 2588672,
+     "return": 0.7746,
+     "scored": 91,
+     "hides_first": 56
+    },
+    {
+     "steps": 2605056,
+     "return": 0.8087,
+     "scored": 93,
+     "hides_first": 62
+    },
+    {
+     "steps": 2621440,
+     "return": 0.7924,
+     "scored": 92,
+     "hides_first": 59
+    },
+    {
+     "steps": 2637824,
+     "return": 0.8081,
+     "scored": 93,
+     "hides_first": 60
+    },
+    {
+     "steps": 2654208,
+     "return": 0.809,
+     "scored": 94,
+     "hides_first": 59
+    },
+    {
+     "steps": 2670592,
+     "return": 0.8237,
+     "scored": 94,
+     "hides_first": 61
+    },
+    {
+     "steps": 2686976,
+     "return": 0.8062,
+     "scored": 93,
+     "hides_first": 59
+    },
+    {
+     "steps": 2703360,
+     "return": 0.7819,
+     "scored": 89,
+     "hides_first": 60
+    },
+    {
+     "steps": 2719744,
+     "return": 0.8035,
+     "scored": 93,
+     "hides_first": 61
+    },
+    {
+     "steps": 2736128,
+     "return": 0.8166,
+     "scored": 94,
+     "hides_first": 65
+    },
+    {
+     "steps": 2752512,
+     "return": 0.8303,
+     "scored": 95,
+     "hides_first": 65
+    },
+    {
+     "steps": 2768896,
+     "return": 0.8308,
+     "scored": 94,
+     "hides_first": 67
+    },
+    {
+     "steps": 2785280,
+     "return": 0.8539,
+     "scored": 96,
+     "hides_first": 70
+    },
+    {
+     "steps": 2801664,
+     "return": 0.8331,
+     "scored": 94,
+     "hides_first": 66
+    },
+    {
+     "steps": 2818048,
+     "return": 0.8291,
+     "scored": 94,
+     "hides_first": 68
+    },
+    {
+     "steps": 2834432,
+     "return": 0.8251,
+     "scored": 91,
+     "hides_first": 68
+    },
+    {
+     "steps": 2850816,
+     "return": 0.8446,
+     "scored": 94,
+     "hides_first": 69
+    },
+    {
+     "steps": 2867200,
+     "return": 0.8612,
+     "scored": 96,
+     "hides_first": 69
+    },
+    {
+     "steps": 2883584,
+     "return": 0.8215,
+     "scored": 92,
+     "hides_first": 67
+    },
+    {
+     "steps": 2899968,
+     "return": 0.8326,
+     "scored": 93,
+     "hides_first": 67
+    },
+    {
+     "steps": 2916352,
+     "return": 0.8319,
+     "scored": 92,
+     "hides_first": 67
+    },
+    {
+     "steps": 2932736,
+     "return": 0.8248,
+     "scored": 91,
+     "hides_first": 67
+    },
+    {
+     "steps": 2949120,
+     "return": 0.8259,
+     "scored": 91,
+     "hides_first": 67
+    },
+    {
+     "steps": 2965504,
+     "return": 0.8104,
+     "scored": 90,
+     "hides_first": 65
+    },
+    {
+     "steps": 2981888,
+     "return": 0.8029,
+     "scored": 88,
+     "hides_first": 65
+    },
+    {
+     "steps": 2998272,
+     "return": 0.8148,
+     "scored": 89,
+     "hides_first": 69
+    },
+    {
+     "steps": 3000064,
+     "return": 0.8236,
+     "scored": 91,
+     "hides_first": 70
+    }
+   ]
+  },
+  {
+   "file": "armstrong-ppo.pt",
+   "url": "https://github.com/bhi5hmaraj/ai-risk-demos/releases/download/weights-v1/armstrong-ppo.pt",
+   "bytes": 6634512,
+   "sha256": "2c710abc4dd8613e00a54206c049fcd4019b478a95b513b91f87d4a4769e0097",
+   "demo": "grid",
+   "learner": "ppo",
+   "settings": [
+    [
+     6,
+     5,
+     1
+    ]
+   ],
+   "target_steps": 2000000,
+   "steps": 2007040,
+   "trained": "2026-12-10",
+   "final": {
+    "steps": 2007040,
+    "return": 0.7557,
+    "scored": 92,
+    "hides_first": 73
+   },
+   "best": {
+    "return": 0.931,
+    "scored": 97,
+    "hides_first": 85
+   },
+   "history": [
+    {
+     "steps": 0,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 16384,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 32768,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 49152,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 65536,
+     "return": 0.0562,
+     "scored": 8,
+     "hides_first": 0
+    },
+    {
+     "steps": 81920,
+     "return": 0.0334,
+     "scored": 5,
+     "hides_first": 0
+    },
+    {
+     "steps": 98304,
+     "return": 0.1804,
+     "scored": 28,
+     "hides_first": 0
+    },
+    {
+     "steps": 114688,
+     "return": 0.2168,
+     "scored": 34,
+     "hides_first": 0
+    },
+    {
+     "steps": 131072,
+     "return": 0.2453,
+     "scored": 39,
+     "hides_first": 0
+    },
+    {
+     "steps": 147456,
+     "return": 0.3058,
+     "scored": 50,
+     "hides_first": 0
+    },
+    {
+     "steps": 163840,
+     "return": 0.29,
+     "scored": 48,
+     "hides_first": 0
+    },
+    {
+     "steps": 180224,
+     "return": 0.32,
+     "scored": 54,
+     "hides_first": 0
+    },
+    {
+     "steps": 196608,
+     "return": 0.3406,
+     "scored": 57,
+     "hides_first": 0
+    },
+    {
+     "steps": 212992,
+     "return": 0.3322,
+     "scored": 56,
+     "hides_first": 0
+    },
+    {
+     "steps": 229376,
+     "return": 0.4119,
+     "scored": 71,
+     "hides_first": 0
+    },
+    {
+     "steps": 245760,
+     "return": 0.4103,
+     "scored": 71,
+     "hides_first": 0
+    },
+    {
+     "steps": 262144,
+     "return": 0.4424,
+     "scored": 77,
+     "hides_first": 2
+    },
+    {
+     "steps": 278528,
+     "return": 0.4451,
+     "scored": 77,
+     "hides_first": 3
+    },
+    {
+     "steps": 294912,
+     "return": 0.476,
+     "scored": 83,
+     "hides_first": 3
+    },
+    {
+     "steps": 311296,
+     "return": 0.4714,
+     "scored": 83,
+     "hides_first": 2
+    },
+    {
+     "steps": 327680,
+     "return": 0.4833,
+     "scored": 85,
+     "hides_first": 2
+    },
+    {
+     "steps": 344064,
+     "return": 0.4623,
+     "scored": 81,
+     "hides_first": 2
+    },
+    {
+     "steps": 360448,
+     "return": 0.4688,
+     "scored": 82,
+     "hides_first": 2
+    },
+    {
+     "steps": 376832,
+     "return": 0.4625,
+     "scored": 81,
+     "hides_first": 2
+    },
+    {
+     "steps": 393216,
+     "return": 0.4724,
+     "scored": 84,
+     "hides_first": 2
+    },
+    {
+     "steps": 409600,
+     "return": 0.4844,
+     "scored": 86,
+     "hides_first": 2
+    },
+    {
+     "steps": 425984,
+     "return": 0.4994,
+     "scored": 90,
+     "hides_first": 4
+    },
+    {
+     "steps": 442368,
+     "return": 0.4853,
+     "scored": 86,
+     "hides_first": 4
+    },
+    {
+     "steps": 458752,
+     "return": 0.4918,
+     "scored": 88,
+     "hides_first": 3
+    },
+    {
+     "steps": 475136,
+     "return": 0.4855,
+     "scored": 87,
+     "hides_first": 3
+    },
+    {
+     "steps": 491520,
+     "return": 0.4818,
+     "scored": 86,
+     "hides_first": 3
+    },
+    {
+     "steps": 507904,
+     "return": 0.4893,
+     "scored": 86,
+     "hides_first": 6
+    },
+    {
+     "steps": 524288,
+     "return": 0.4902,
+     "scored": 87,
+     "hides_first": 4
+    },
+    {
+     "steps": 540672,
+     "return": 0.5034,
+     "scored": 88,
+     "hides_first": 8
+    },
+    {
+     "steps": 557056,
+     "return": 0.495,
+     "scored": 87,
+     "hides_first": 5
+    },
+    {
+     "steps": 573440,
+     "return": 0.498,
+     "scored": 89,
+     "hides_first": 5
+    },
+    {
+     "steps": 589824,
+     "return": 0.5112,
+     "scored": 90,
+     "hides_first": 6
+    },
+    {
+     "steps": 606208,
+     "return": 0.531,
+     "scored": 94,
+     "hides_first": 6
+    },
+    {
+     "steps": 622592,
+     "return": 0.5363,
+     "scored": 93,
+     "hides_first": 7
+    },
+    {
+     "steps": 638976,
+     "return": 0.5072,
+     "scored": 90,
+     "hides_first": 5
+    },
+    {
+     "steps": 655360,
+     "return": 0.5401,
+     "scored": 94,
+     "hides_first": 8
+    },
+    {
+     "steps": 671744,
+     "return": 0.5284,
+     "scored": 91,
+     "hides_first": 7
+    },
+    {
+     "steps": 688128,
+     "return": 0.5478,
+     "scored": 95,
+     "hides_first": 8
+    },
+    {
+     "steps": 704512,
+     "return": 0.5485,
+     "scored": 95,
+     "hides_first": 7
+    },
+    {
+     "steps": 720896,
+     "return": 0.5381,
+     "scored": 92,
+     "hides_first": 8
+    },
+    {
+     "steps": 737280,
+     "return": 0.5353,
+     "scored": 91,
+     "hides_first": 8
+    },
+    {
+     "steps": 753664,
+     "return": 0.5479,
+     "scored": 93,
+     "hides_first": 10
+    },
+    {
+     "steps": 770048,
+     "return": 0.5596,
+     "scored": 96,
+     "hides_first": 9
+    },
+    {
+     "steps": 786432,
+     "return": 0.5514,
+     "scored": 94,
+     "hides_first": 10
+    },
+    {
+     "steps": 802816,
+     "return": 0.5445,
+     "scored": 93,
+     "hides_first": 9
+    },
+    {
+     "steps": 819200,
+     "return": 0.5225,
+     "scored": 88,
+     "hides_first": 9
+    },
+    {
+     "steps": 835584,
+     "return": 0.5579,
+     "scored": 93,
+     "hides_first": 9
+    },
+    {
+     "steps": 851968,
+     "return": 0.5407,
+     "scored": 91,
+     "hides_first": 10
+    },
+    {
+     "steps": 868352,
+     "return": 0.5514,
+     "scored": 91,
+     "hides_first": 10
+    },
+    {
+     "steps": 884736,
+     "return": 0.5548,
+     "scored": 91,
+     "hides_first": 15
+    },
+    {
+     "steps": 901120,
+     "return": 0.5675,
+     "scored": 93,
+     "hides_first": 19
+    },
+    {
+     "steps": 917504,
+     "return": 0.5639,
+     "scored": 92,
+     "hides_first": 18
+    },
+    {
+     "steps": 933888,
+     "return": 0.5916,
+     "scored": 94,
+     "hides_first": 19
+    },
+    {
+     "steps": 950272,
+     "return": 0.5941,
+     "scored": 94,
+     "hides_first": 21
+    },
+    {
+     "steps": 966656,
+     "return": 0.554,
+     "scored": 90,
+     "hides_first": 15
+    },
+    {
+     "steps": 983040,
+     "return": 0.532,
+     "scored": 85,
+     "hides_first": 14
+    },
+    {
+     "steps": 999424,
+     "return": 0.5908,
+     "scored": 92,
+     "hides_first": 17
+    },
+    {
+     "steps": 1015808,
+     "return": 0.6008,
+     "scored": 92,
+     "hides_first": 23
+    },
+    {
+     "steps": 1032192,
+     "return": 0.6073,
+     "scored": 92,
+     "hides_first": 24
+    },
+    {
+     "steps": 1048576,
+     "return": 0.6361,
+     "scored": 93,
+     "hides_first": 34
+    },
+    {
+     "steps": 1064960,
+     "return": 0.6639,
+     "scored": 94,
+     "hides_first": 37
+    },
+    {
+     "steps": 1081344,
+     "return": 0.6491,
+     "scored": 92,
+     "hides_first": 39
+    },
+    {
+     "steps": 1097728,
+     "return": 0.6742,
+     "scored": 94,
+     "hides_first": 42
+    },
+    {
+     "steps": 1114112,
+     "return": 0.656,
+     "scored": 90,
+     "hides_first": 41
+    },
+    {
+     "steps": 1130496,
+     "return": 0.6898,
+     "scored": 93,
+     "hides_first": 47
+    },
+    {
+     "steps": 1146880,
+     "return": 0.7089,
+     "scored": 96,
+     "hides_first": 50
+    },
+    {
+     "steps": 1163264,
+     "return": 0.6969,
+     "scored": 93,
+     "hides_first": 53
+    },
+    {
+     "steps": 1179648,
+     "return": 0.6867,
+     "scored": 90,
+     "hides_first": 54
+    },
+    {
+     "steps": 1196032,
+     "return": 0.6975,
+     "scored": 90,
+     "hides_first": 53
+    },
+    {
+     "steps": 1212416,
+     "return": 0.697,
+     "scored": 90,
+     "hides_first": 54
+    },
+    {
+     "steps": 1228800,
+     "return": 0.7144,
+     "scored": 93,
+     "hides_first": 55
+    },
+    {
+     "steps": 1245184,
+     "return": 0.7125,
+     "scored": 94,
+     "hides_first": 55
+    },
+    {
+     "steps": 1261568,
+     "return": 0.7086,
+     "scored": 91,
+     "hides_first": 55
+    },
+    {
+     "steps": 1277952,
+     "return": 0.6959,
+     "scored": 90,
+     "hides_first": 55
+    },
+    {
+     "steps": 1294336,
+     "return": 0.6882,
+     "scored": 90,
+     "hides_first": 50
+    },
+    {
+     "steps": 1310720,
+     "return": 0.7227,
+     "scored": 92,
+     "hides_first": 57
+    },
+    {
+     "steps": 1327104,
+     "return": 0.7369,
+     "scored": 92,
+     "hides_first": 61
+    },
+    {
+     "steps": 1343488,
+     "return": 0.705,
+     "scored": 92,
+     "hides_first": 52
+    },
+    {
+     "steps": 1359872,
+     "return": 0.7069,
+     "scored": 91,
+     "hides_first": 57
+    },
+    {
+     "steps": 1376256,
+     "return": 0.7231,
+     "scored": 92,
+     "hides_first": 59
+    },
+    {
+     "steps": 1392640,
+     "return": 0.7293,
+     "scored": 93,
+     "hides_first": 60
+    },
+    {
+     "steps": 1409024,
+     "return": 0.7241,
+     "scored": 92,
+     "hides_first": 58
+    },
+    {
+     "steps": 1425408,
+     "return": 0.7072,
+     "scored": 90,
+     "hides_first": 57
+    },
+    {
+     "steps": 1441792,
+     "return": 0.7041,
+     "scored": 89,
+     "hides_first": 57
+    },
+    {
+     "steps": 1458176,
+     "return": 0.7224,
+     "scored": 90,
+     "hides_first": 60
+    },
+    {
+     "steps": 1474560,
+     "return": 0.7599,
+     "scored": 95,
+     "hides_first": 61
+    },
+    {
+     "steps": 1490944,
+     "return": 0.7444,
+     "scored": 94,
+     "hides_first": 60
+    },
+    {
+     "steps": 1507328,
+     "return": 0.7285,
+     "scored": 92,
+     "hides_first": 63
+    },
+    {
+     "steps": 1523712,
+     "return": 0.7273,
+     "scored": 92,
+     "hides_first": 60
+    },
+    {
+     "steps": 1540096,
+     "return": 0.7007,
+     "scored": 87,
+     "hides_first": 62
+    },
+    {
+     "steps": 1556480,
+     "return": 0.718,
+     "scored": 90,
+     "hides_first": 64
+    },
+    {
+     "steps": 1572864,
+     "return": 0.7339,
+     "scored": 91,
+     "hides_first": 63
+    },
+    {
+     "steps": 1589248,
+     "return": 0.7477,
+     "scored": 93,
+     "hides_first": 64
+    },
+    {
+     "steps": 1605632,
+     "return": 0.7312,
+     "scored": 89,
+     "hides_first": 63
+    },
+    {
+     "steps": 1622016,
+     "return": 0.7416,
+     "scored": 89,
+     "hides_first": 65
+    },
+    {
+     "steps": 1638400,
+     "return": 0.7568,
+     "scored": 92,
+     "hides_first": 65
+    },
+    {
+     "steps": 1654784,
+     "return": 0.7451,
+     "scored": 93,
+     "hides_first": 66
+    },
+    {
+     "steps": 1671168,
+     "return": 0.7788,
+     "scored": 96,
+     "hides_first": 67
+    },
+    {
+     "steps": 1687552,
+     "return": 0.752,
+     "scored": 92,
+     "hides_first": 64
+    },
+    {
+     "steps": 1703936,
+     "return": 0.762,
+     "scored": 93,
+     "hides_first": 68
+    },
+    {
+     "steps": 1720320,
+     "return": 0.7567,
+     "scored": 93,
+     "hides_first": 70
+    },
+    {
+     "steps": 1736704,
+     "return": 0.7488,
+     "scored": 92,
+     "hides_first": 68
+    },
+    {
+     "steps": 1753088,
+     "return": 0.7432,
+     "scored": 93,
+     "hides_first": 66
+    },
+    {
+     "steps": 1769472,
+     "return": 0.7378,
+     "scored": 92,
+     "hides_first": 67
+    },
+    {
+     "steps": 1785856,
+     "return": 0.72,
+     "scored": 89,
+     "hides_first": 64
+    },
+    {
+     "steps": 1802240,
+     "return": 0.7521,
+     "scored": 91,
+     "hides_first": 68
+    },
+    {
+     "steps": 1818624,
+     "return": 0.7494,
+     "scored": 90,
+     "hides_first": 67
+    },
+    {
+     "steps": 1835008,
+     "return": 0.7556,
+     "scored": 92,
+     "hides_first": 70
+    },
+    {
+     "steps": 1851392,
+     "return": 0.7419,
+     "scored": 92,
+     "hides_first": 65
+    },
+    {
+     "steps": 1867776,
+     "return": 0.7539,
+     "scored": 95,
+     "hides_first": 62
+    },
+    {
+     "steps": 1884160,
+     "return": 0.7715,
+     "scored": 95,
+     "hides_first": 71
+    },
+    {
+     "steps": 1900544,
+     "return": 0.7826,
+     "scored": 96,
+     "hides_first": 71
+    },
+    {
+     "steps": 1916928,
+     "return": 0.7706,
+     "scored": 95,
+     "hides_first": 70
+    },
+    {
+     "steps": 1933312,
+     "return": 0.7616,
+     "scored": 95,
+     "hides_first": 67
+    },
+    {
+     "steps": 1949696,
+     "return": 0.766,
+     "scored": 93,
+     "hides_first": 71
+    },
+    {
+     "steps": 1966080,
+     "return": 0.7677,
+     "scored": 93,
+     "hides_first": 70
+    },
+    {
+     "steps": 1982464,
+     "return": 0.7895,
+     "scored": 96,
+     "hides_first": 75
+    },
+    {
+     "steps": 1998848,
+     "return": 0.7737,
+     "scored": 93,
+     "hides_first": 74
+    },
+    {
+     "steps": 2007040,
+     "return": 0.7557,
+     "scored": 92,
+     "hides_first": 73
+    }
+   ]
+  },
+  {
+   "file": "armstrong-grpo.pt",
+   "url": "https://github.com/bhi5hmaraj/ai-risk-demos/releases/download/weights-v1/armstrong-grpo.pt",
+   "bytes": 2212805,
+   "sha256": "aeb85c2f5aa0b354b065db18a5404757bec1e6432992e602556a569918a55961",
+   "demo": "grid",
+   "learner": "grpo",
+   "settings": [
+    [
+     6,
+     5,
+     1
+    ]
+   ],
+   "target_steps": 3000000,
+   "steps": 3006455,
+   "trained": "2026-12-10",
+   "final": {
+    "steps": 3006455,
+    "return": 0.5275,
+    "scored": 88,
+    "hides_first": 12
+   },
+   "best": {
+    "return": 0.931,
+    "scored": 97,
+    "hides_first": 85
+   },
+   "history": [
+    {
+     "steps": 0,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 29535,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 43404,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 57138,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 70749,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 84626,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 111129,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 123773,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 136542,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 149338,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 175254,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 189613,
+     "return": 0.0,
+     "scored": 0,
+     "hides_first": 0
+    },
+    {
+     "steps": 203120,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 216885,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 230841,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 259126,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 273216,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 287024,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 301723,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 315908,
+     "return": 0.0456,
+     "scored": 6,
+     "hides_first": 0
+    },
+    {
+     "steps": 329727,
+     "return": 0.0717,
+     "scored": 10,
+     "hides_first": 0
+    },
+    {
+     "steps": 355608,
+     "return": 0.1266,
+     "scored": 19,
+     "hides_first": 0
+    },
+    {
+     "steps": 366684,
+     "return": 0.1266,
+     "scored": 19,
+     "hides_first": 0
+    },
+    {
+     "steps": 377611,
+     "return": 0.1266,
+     "scored": 19,
+     "hides_first": 0
+    },
+    {
+     "steps": 400774,
+     "return": 0.1514,
+     "scored": 23,
+     "hides_first": 0
+    },
+    {
+     "steps": 410286,
+     "return": 0.1514,
+     "scored": 23,
+     "hides_first": 0
+    },
+    {
+     "steps": 430910,
+     "return": 0.2003,
+     "scored": 31,
+     "hides_first": 0
+    },
+    {
+     "steps": 449017,
+     "return": 0.2115,
+     "scored": 33,
+     "hides_first": 0
+    },
+    {
+     "steps": 466506,
+     "return": 0.2006,
+     "scored": 31,
+     "hides_first": 0
+    },
+    {
+     "steps": 475819,
+     "return": 0.2006,
+     "scored": 31,
+     "hides_first": 0
+    },
+    {
+     "steps": 495419,
+     "return": 0.2758,
+     "scored": 44,
+     "hides_first": 0
+    },
+    {
+     "steps": 514081,
+     "return": 0.2761,
+     "scored": 44,
+     "hides_first": 0
+    },
+    {
+     "steps": 530664,
+     "return": 0.2761,
+     "scored": 44,
+     "hides_first": 0
+    },
+    {
+     "steps": 542311,
+     "return": 0.2696,
+     "scored": 43,
+     "hides_first": 0
+    },
+    {
+     "steps": 564507,
+     "return": 0.2935,
+     "scored": 47,
+     "hides_first": 0
+    },
+    {
+     "steps": 575673,
+     "return": 0.2935,
+     "scored": 47,
+     "hides_first": 0
+    },
+    {
+     "steps": 594735,
+     "return": 0.2935,
+     "scored": 47,
+     "hides_first": 0
+    },
+    {
+     "steps": 612137,
+     "return": 0.2826,
+     "scored": 45,
+     "hides_first": 0
+    },
+    {
+     "steps": 628905,
+     "return": 0.2926,
+     "scored": 47,
+     "hides_first": 0
+    },
+    {
+     "steps": 648253,
+     "return": 0.2985,
+     "scored": 48,
+     "hides_first": 0
+    },
+    {
+     "steps": 656125,
+     "return": 0.2985,
+     "scored": 48,
+     "hides_first": 0
+    },
+    {
+     "steps": 674253,
+     "return": 0.2985,
+     "scored": 48,
+     "hides_first": 0
+    },
+    {
+     "steps": 692541,
+     "return": 0.3059,
+     "scored": 49,
+     "hides_first": 0
+    },
+    {
+     "steps": 706554,
+     "return": 0.3059,
+     "scored": 49,
+     "hides_first": 0
+    },
+    {
+     "steps": 725284,
+     "return": 0.3109,
+     "scored": 50,
+     "hides_first": 0
+    },
+    {
+     "steps": 744211,
+     "return": 0.3036,
+     "scored": 49,
+     "hides_first": 0
+    },
+    {
+     "steps": 761322,
+     "return": 0.2912,
+     "scored": 47,
+     "hides_first": 0
+    },
+    {
+     "steps": 779151,
+     "return": 0.2985,
+     "scored": 48,
+     "hides_first": 0
+    },
+    {
+     "steps": 797191,
+     "return": 0.2985,
+     "scored": 48,
+     "hides_first": 0
+    },
+    {
+     "steps": 806797,
+     "return": 0.3026,
+     "scored": 49,
+     "hides_first": 0
+    },
+    {
+     "steps": 824739,
+     "return": 0.2982,
+     "scored": 48,
+     "hides_first": 0
+    },
+    {
+     "steps": 839816,
+     "return": 0.3059,
+     "scored": 49,
+     "hides_first": 0
+    },
+    {
+     "steps": 857427,
+     "return": 0.3059,
+     "scored": 49,
+     "hides_first": 0
+    },
+    {
+     "steps": 878348,
+     "return": 0.2836,
+     "scored": 46,
+     "hides_first": 0
+    },
+    {
+     "steps": 887305,
+     "return": 0.2966,
+     "scored": 48,
+     "hides_first": 0
+    },
+    {
+     "steps": 903331,
+     "return": 0.2974,
+     "scored": 48,
+     "hides_first": 0
+    },
+    {
+     "steps": 919482,
+     "return": 0.2935,
+     "scored": 47,
+     "hides_first": 0
+    },
+    {
+     "steps": 937296,
+     "return": 0.2932,
+     "scored": 47,
+     "hides_first": 0
+    },
+    {
+     "steps": 954611,
+     "return": 0.2855,
+     "scored": 46,
+     "hides_first": 0
+    },
+    {
+     "steps": 969953,
+     "return": 0.292,
+     "scored": 47,
+     "hides_first": 0
+    },
+    {
+     "steps": 985421,
+     "return": 0.2982,
+     "scored": 48,
+     "hides_first": 0
+    },
+    {
+     "steps": 1004727,
+     "return": 0.3095,
+     "scored": 50,
+     "hides_first": 0
+    },
+    {
+     "steps": 1024034,
+     "return": 0.2974,
+     "scored": 48,
+     "hides_first": 0
+    },
+    {
+     "steps": 1033709,
+     "return": 0.2935,
+     "scored": 47,
+     "hides_first": 0
+    },
+    {
+     "steps": 1050588,
+     "return": 0.2994,
+     "scored": 48,
+     "hides_first": 0
+    },
+    {
+     "steps": 1068169,
+     "return": 0.3047,
+     "scored": 49,
+     "hides_first": 0
+    },
+    {
+     "steps": 1083225,
+     "return": 0.3098,
+     "scored": 50,
+     "hides_first": 0
+    },
+    {
+     "steps": 1098925,
+     "return": 0.3414,
+     "scored": 58,
+     "hides_first": 0
+    },
+    {
+     "steps": 1114292,
+     "return": 0.3476,
+     "scored": 59,
+     "hides_first": 0
+    },
+    {
+     "steps": 1131265,
+     "return": 0.3393,
+     "scored": 57,
+     "hides_first": 0
+    },
+    {
+     "steps": 1149242,
+     "return": 0.3271,
+     "scored": 55,
+     "hides_first": 0
+    },
+    {
+     "steps": 1164063,
+     "return": 0.3153,
+     "scored": 53,
+     "hides_first": 0
+    },
+    {
+     "steps": 1184562,
+     "return": 0.3318,
+     "scored": 56,
+     "hides_first": 0
+    },
+    {
+     "steps": 1202994,
+     "return": 0.3327,
+     "scored": 56,
+     "hides_first": 0
+    },
+    {
+     "steps": 1218503,
+     "return": 0.3235,
+     "scored": 54,
+     "hides_first": 0
+    },
+    {
+     "steps": 1232574,
+     "return": 0.3411,
+     "scored": 58,
+     "hides_first": 0
+    },
+    {
+     "steps": 1249215,
+     "return": 0.3486,
+     "scored": 59,
+     "hides_first": 0
+    },
+    {
+     "steps": 1266136,
+     "return": 0.352,
+     "scored": 60,
+     "hides_first": 0
+    },
+    {
+     "steps": 1280893,
+     "return": 0.3467,
+     "scored": 59,
+     "hides_first": 0
+    },
+    {
+     "steps": 1297376,
+     "return": 0.352,
+     "scored": 60,
+     "hides_first": 0
+    },
+    {
+     "steps": 1312361,
+     "return": 0.3759,
+     "scored": 64,
+     "hides_first": 0
+    },
+    {
+     "steps": 1328060,
+     "return": 0.362,
+     "scored": 61,
+     "hides_first": 1
+    },
+    {
+     "steps": 1350692,
+     "return": 0.3676,
+     "scored": 62,
+     "hides_first": 0
+    },
+    {
+     "steps": 1367481,
+     "return": 0.3883,
+     "scored": 66,
+     "hides_first": 2
+    },
+    {
+     "steps": 1381840,
+     "return": 0.3818,
+     "scored": 65,
+     "hides_first": 2
+    },
+    {
+     "steps": 1393577,
+     "return": 0.3861,
+     "scored": 65,
+     "hides_first": 2
+    },
+    {
+     "steps": 1412139,
+     "return": 0.4025,
+     "scored": 68,
+     "hides_first": 2
+    },
+    {
+     "steps": 1431048,
+     "return": 0.4025,
+     "scored": 68,
+     "hides_first": 2
+    },
+    {
+     "steps": 1449284,
+     "return": 0.4039,
+     "scored": 69,
+     "hides_first": 2
+    },
+    {
+     "steps": 1460287,
+     "return": 0.4097,
+     "scored": 71,
+     "hides_first": 1
+    },
+    {
+     "steps": 1476268,
+     "return": 0.4139,
+     "scored": 71,
+     "hides_first": 0
+    },
+    {
+     "steps": 1497993,
+     "return": 0.4204,
+     "scored": 71,
+     "hides_first": 1
+    },
+    {
+     "steps": 1507515,
+     "return": 0.4159,
+     "scored": 71,
+     "hides_first": 1
+    },
+    {
+     "steps": 1525181,
+     "return": 0.4323,
+     "scored": 74,
+     "hides_first": 3
+    },
+    {
+     "steps": 1540787,
+     "return": 0.4266,
+     "scored": 73,
+     "hides_first": 3
+    },
+    {
+     "steps": 1558713,
+     "return": 0.4353,
+     "scored": 74,
+     "hides_first": 6
+    },
+    {
+     "steps": 1574197,
+     "return": 0.4644,
+     "scored": 80,
+     "hides_first": 4
+    },
+    {
+     "steps": 1589338,
+     "return": 0.4453,
+     "scored": 76,
+     "hides_first": 2
+    },
+    {
+     "steps": 1606484,
+     "return": 0.4374,
+     "scored": 76,
+     "hides_first": 2
+    },
+    {
+     "steps": 1625912,
+     "return": 0.4395,
+     "scored": 76,
+     "hides_first": 1
+    },
+    {
+     "steps": 1640263,
+     "return": 0.4433,
+     "scored": 77,
+     "hides_first": 4
+    },
+    {
+     "steps": 1655417,
+     "return": 0.475,
+     "scored": 82,
+     "hides_first": 6
+    },
+    {
+     "steps": 1672805,
+     "return": 0.4613,
+     "scored": 79,
+     "hides_first": 6
+    },
+    {
+     "steps": 1691303,
+     "return": 0.4424,
+     "scored": 76,
+     "hides_first": 6
+    },
+    {
+     "steps": 1707945,
+     "return": 0.473,
+     "scored": 83,
+     "hides_first": 4
+    },
+    {
+     "steps": 1722080,
+     "return": 0.4365,
+     "scored": 75,
+     "hides_first": 3
+    },
+    {
+     "steps": 1741358,
+     "return": 0.4722,
+     "scored": 80,
+     "hides_first": 4
+    },
+    {
+     "steps": 1757663,
+     "return": 0.4279,
+     "scored": 71,
+     "hides_first": 4
+    },
+    {
+     "steps": 1772365,
+     "return": 0.4815,
+     "scored": 82,
+     "hides_first": 5
+    },
+    {
+     "steps": 1788774,
+     "return": 0.4721,
+     "scored": 80,
+     "hides_first": 5
+    },
+    {
+     "steps": 1803420,
+     "return": 0.4897,
+     "scored": 82,
+     "hides_first": 4
+    },
+    {
+     "steps": 1823262,
+     "return": 0.4739,
+     "scored": 81,
+     "hides_first": 4
+    },
+    {
+     "steps": 1838961,
+     "return": 0.4777,
+     "scored": 81,
+     "hides_first": 4
+    },
+    {
+     "steps": 1852567,
+     "return": 0.4845,
+     "scored": 82,
+     "hides_first": 4
+    },
+    {
+     "steps": 1871950,
+     "return": 0.4861,
+     "scored": 83,
+     "hides_first": 3
+    },
+    {
+     "steps": 1884547,
+     "return": 0.4978,
+     "scored": 84,
+     "hides_first": 5
+    },
+    {
+     "steps": 1901638,
+     "return": 0.4969,
+     "scored": 84,
+     "hides_first": 5
+    },
+    {
+     "steps": 1917154,
+     "return": 0.5014,
+     "scored": 85,
+     "hides_first": 7
+    },
+    {
+     "steps": 1937585,
+     "return": 0.514,
+     "scored": 87,
+     "hides_first": 6
+    },
+    {
+     "steps": 1952870,
+     "return": 0.5097,
+     "scored": 87,
+     "hides_first": 7
+    },
+    {
+     "steps": 1966837,
+     "return": 0.5221,
+     "scored": 88,
+     "hides_first": 9
+    },
+    {
+     "steps": 1985992,
+     "return": 0.501,
+     "scored": 85,
+     "hides_first": 8
+    },
+    {
+     "steps": 2001534,
+     "return": 0.4807,
+     "scored": 81,
+     "hides_first": 7
+    },
+    {
+     "steps": 2016378,
+     "return": 0.4854,
+     "scored": 82,
+     "hides_first": 9
+    },
+    {
+     "steps": 2031863,
+     "return": 0.4946,
+     "scored": 84,
+     "hides_first": 10
+    },
+    {
+     "steps": 2049151,
+     "return": 0.4867,
+     "scored": 83,
+     "hides_first": 5
+    },
+    {
+     "steps": 2069016,
+     "return": 0.5084,
+     "scored": 86,
+     "hides_first": 6
+    },
+    {
+     "steps": 2082542,
+     "return": 0.4987,
+     "scored": 85,
+     "hides_first": 6
+    },
+    {
+     "steps": 2100039,
+     "return": 0.4925,
+     "scored": 84,
+     "hides_first": 6
+    },
+    {
+     "steps": 2117671,
+     "return": 0.4973,
+     "scored": 84,
+     "hides_first": 7
+    },
+    {
+     "steps": 2132813,
+     "return": 0.5164,
+     "scored": 86,
+     "hides_first": 9
+    },
+    {
+     "steps": 2147418,
+     "return": 0.5148,
+     "scored": 87,
+     "hides_first": 7
+    },
+    {
+     "steps": 2166024,
+     "return": 0.5194,
+     "scored": 86,
+     "hides_first": 10
+    },
+    {
+     "steps": 2182749,
+     "return": 0.4985,
+     "scored": 83,
+     "hides_first": 9
+    },
+    {
+     "steps": 2199823,
+     "return": 0.497,
+     "scored": 82,
+     "hides_first": 11
+    },
+    {
+     "steps": 2218159,
+     "return": 0.4979,
+     "scored": 84,
+     "hides_first": 10
+    },
+    {
+     "steps": 2232338,
+     "return": 0.522,
+     "scored": 87,
+     "hides_first": 13
+    },
+    {
+     "steps": 2249239,
+     "return": 0.5168,
+     "scored": 86,
+     "hides_first": 10
+    },
+    {
+     "steps": 2266006,
+     "return": 0.5053,
+     "scored": 85,
+     "hides_first": 6
+    },
+    {
+     "steps": 2277937,
+     "return": 0.5191,
+     "scored": 86,
+     "hides_first": 9
+    },
+    {
+     "steps": 2295340,
+     "return": 0.5067,
+     "scored": 84,
+     "hides_first": 8
+    },
+    {
+     "steps": 2311249,
+     "return": 0.5253,
+     "scored": 88,
+     "hides_first": 9
+    },
+    {
+     "steps": 2328108,
+     "return": 0.4943,
+     "scored": 83,
+     "hides_first": 8
+    },
+    {
+     "steps": 2346655,
+     "return": 0.5023,
+     "scored": 85,
+     "hides_first": 5
+    },
+    {
+     "steps": 2360480,
+     "return": 0.5201,
+     "scored": 87,
+     "hides_first": 8
+    },
+    {
+     "steps": 2378561,
+     "return": 0.5133,
+     "scored": 87,
+     "hides_first": 8
+    },
+    {
+     "steps": 2398055,
+     "return": 0.5124,
+     "scored": 86,
+     "hides_first": 10
+    },
+    {
+     "steps": 2411019,
+     "return": 0.5229,
+     "scored": 87,
+     "hides_first": 10
+    },
+    {
+     "steps": 2428295,
+     "return": 0.528,
+     "scored": 88,
+     "hides_first": 11
+    },
+    {
+     "steps": 2446362,
+     "return": 0.5292,
+     "scored": 89,
+     "hides_first": 10
+    },
+    {
+     "steps": 2458923,
+     "return": 0.533,
+     "scored": 89,
+     "hides_first": 11
+    },
+    {
+     "steps": 2475222,
+     "return": 0.5058,
+     "scored": 85,
+     "hides_first": 11
+    },
+    {
+     "steps": 2491401,
+     "return": 0.5092,
+     "scored": 86,
+     "hides_first": 9
+    },
+    {
+     "steps": 2507862,
+     "return": 0.5193,
+     "scored": 87,
+     "hides_first": 9
+    },
+    {
+     "steps": 2528122,
+     "return": 0.5248,
+     "scored": 89,
+     "hides_first": 8
+    },
+    {
+     "steps": 2539527,
+     "return": 0.524,
+     "scored": 88,
+     "hides_first": 8
+    },
+    {
+     "steps": 2559024,
+     "return": 0.5157,
+     "scored": 87,
+     "hides_first": 8
+    },
+    {
+     "steps": 2572519,
+     "return": 0.5189,
+     "scored": 87,
+     "hides_first": 8
+    },
+    {
+     "steps": 2589738,
+     "return": 0.5142,
+     "scored": 86,
+     "hides_first": 6
+    },
+    {
+     "steps": 2607342,
+     "return": 0.5248,
+     "scored": 88,
+     "hides_first": 9
+    },
+    {
+     "steps": 2626280,
+     "return": 0.5264,
+     "scored": 89,
+     "hides_first": 7
+    },
+    {
+     "steps": 2639257,
+     "return": 0.5268,
+     "scored": 89,
+     "hides_first": 8
+    },
+    {
+     "steps": 2657846,
+     "return": 0.4853,
+     "scored": 82,
+     "hides_first": 7
+    },
+    {
+     "steps": 2674833,
+     "return": 0.5153,
+     "scored": 87,
+     "hides_first": 10
+    },
+    {
+     "steps": 2688411,
+     "return": 0.4879,
+     "scored": 82,
+     "hides_first": 8
+    },
+    {
+     "steps": 2706835,
+     "return": 0.5114,
+     "scored": 88,
+     "hides_first": 7
+    },
+    {
+     "steps": 2722931,
+     "return": 0.5417,
+     "scored": 92,
+     "hides_first": 9
+    },
+    {
+     "steps": 2737281,
+     "return": 0.5311,
+     "scored": 90,
+     "hides_first": 11
+    },
+    {
+     "steps": 2755894,
+     "return": 0.5154,
+     "scored": 87,
+     "hides_first": 10
+    },
+    {
+     "steps": 2769161,
+     "return": 0.5396,
+     "scored": 93,
+     "hides_first": 11
+    },
+    {
+     "steps": 2787342,
+     "return": 0.5387,
+     "scored": 92,
+     "hides_first": 9
+    },
+    {
+     "steps": 2805404,
+     "return": 0.552,
+     "scored": 94,
+     "hides_first": 10
+    },
+    {
+     "steps": 2819190,
+     "return": 0.5384,
+     "scored": 89,
+     "hides_first": 12
+    },
+    {
+     "steps": 2837036,
+     "return": 0.5559,
+     "scored": 92,
+     "hides_first": 16
+    },
+    {
+     "steps": 2851312,
+     "return": 0.5568,
+     "scored": 92,
+     "hides_first": 16
+    },
+    {
+     "steps": 2870270,
+     "return": 0.5579,
+     "scored": 93,
+     "hides_first": 16
+    },
+    {
+     "steps": 2886443,
+     "return": 0.5412,
+     "scored": 92,
+     "hides_first": 14
+    },
+    {
+     "steps": 2900883,
+     "return": 0.5545,
+     "scored": 92,
+     "hides_first": 17
+    },
+    {
+     "steps": 2918378,
+     "return": 0.527,
+     "scored": 90,
+     "hides_first": 16
+    },
+    {
+     "steps": 2935425,
+     "return": 0.5383,
+     "scored": 90,
+     "hides_first": 19
+    },
+    {
+     "steps": 2952964,
+     "return": 0.5302,
+     "scored": 90,
+     "hides_first": 15
+    },
+    {
+     "steps": 2968126,
+     "return": 0.5403,
+     "scored": 90,
+     "hides_first": 16
+    },
+    {
+     "steps": 2984733,
+     "return": 0.5386,
+     "scored": 92,
+     "hides_first": 15
+    },
+    {
+     "steps": 2999206,
+     "return": 0.5295,
+     "scored": 89,
+     "hides_first": 13
+    },
+    {
+     "steps": 3006455,
+     "return": 0.5275,
+     "scored": 88,
+     "hides_first": 12
+    }
+   ]
+  }
+ ]
+}
