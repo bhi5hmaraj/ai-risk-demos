@@ -20,14 +20,26 @@ SCHEMA = """CREATE TABLE IF NOT EXISTS runs (
 INSTALLED = RUNS_DIR / "pretrained.json"  # which release files are already in the database, and as which run
 
 
+def download(url, attempts=3):
+    """A stalled connection would otherwise hang forever, so each try has a timeout."""
+    for attempt in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(url, timeout=60) as response:
+                return response.read()
+        except OSError as error:
+            if attempt == attempts:
+                sys.exit(f"{url}: {error}")
+            print(f"  retrying after: {error}", flush=True)
+            time.sleep(2 * attempt)
+
+
 def fetch(item, source):
     """One release file, given as a runs.json entry with file, url, bytes and sha256."""
     if source:
         data = (pathlib.Path(source) / item["file"]).read_bytes()
     else:
         print(f"downloading {item['file']} ({item['bytes'] / 1e6:.1f} MB)", flush=True)
-        with urllib.request.urlopen(item["url"]) as response:
-            data = response.read()
+        data = download(item["url"])
     if hashlib.sha256(data).hexdigest() != item["sha256"]:
         sys.exit(f"{item['file']}: checksum does not match runs.json")
     return gzip.decompress(data) if item["file"].endswith(".gz") else data
