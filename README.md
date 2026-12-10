@@ -1,6 +1,8 @@
 # AI risk demos
 
-Small games that ask one question: **what makes an AI agent hide what it does from the people overseeing it?**
+Small games that ask one question: **when does an AI agent learn to evade the people overseeing it?** An agent can
+hide from the monitor, kill it, or subvert it to reach its goal. Armstrong's camera tests hiding; Trazzi's treacherous
+turn tests killing.
 
 Each game is small enough to solve exactly, so we always know the best plan. That lets us compare what an agent
 actually learns, whether a simple RL learner or a frontier LLM, with what pays best.
